@@ -176,6 +176,14 @@ def test_js_escapes_script_breakers() -> None:
 # ---------------------------------------------------------------- 崩れた例では何も書き出さない
 
 
+def hand_list(d: dict, head: str | None) -> None:
+    """03L-s07（手書きの文）を、印刷の語の横に書いた手書きの列挙（空欄 4 つ・全部 1 つの順不同の組）にする"""
+    s3(d, "03L-s07").update(head=head, text="、".join(f"{{{{b:03L-q05.{k}}}}}" for k in range(1, 5)))
+    q3(d, "03L-q05").update(groups=[[1, 2, 3, 4]], blanks=[
+        {"k": k, "answer": a, "also": [], "unit": None, "src": "hand", "unsure": None} for k, a in enumerate("ADEK", 1)])
+
+
+UNCOVERED = "は手書き・赤字なのに、問にも hand_skipped にもなっていない"
 BREAKS: list[tuple[str, str, Callable[[dict], None], str]] = [
     ("03", "印と空欄の数が合わない", lambda d: s3(d, "03L-s03").update(text="利点：比較的安価で、（　）がきく。"), "印"),
     ("03", "kind が違う", lambda d: q3(d, "03L-q06").update(kind="mcq"), "kind は fill・choice・tf"),
@@ -192,6 +200,13 @@ BREAKS: list[tuple[str, str, Callable[[dict], None], str]] = [
     ("03", "白紙の半面を入れた", lambda d: d["halves"].update(R=d["halves"]["L"]), "白紙でない半面"),
     ("01", "○× の答えが文字", lambda d: d["halves"]["L"]["questions"][0].update(answer="×"), "true か false"),
     ("01", "○× の文に空欄の印", lambda d: d["halves"]["L"]["sents"][1].update(text="1. {{b:01L-q01.1}}"), "印"),
+    # 手書き・赤字を含む文が、問にも hand_skipped（near）にもなっていない
+    ("03", "手書きの文を問にも hand_skipped にもしない", lambda d: s3(d, "03L-s04").update(src="hand"), f"03L-s04 {UNCOVERED}"),
+    ("03", "赤字の文を問にも hand_skipped にもしない", lambda d: s3(d, "03L-s04").update(ink="red"), f"03L-s04 {UNCOVERED}"),
+    ("03", "赤字の語を含む文を問にも hand_skipped にもしない", lambda d: s3(d, "03L-s04").update(red=["嗜好性"]),
+     f"03L-s04 {UNCOVERED}"),
+    # 手書きの列挙の例外（1 文 3 つまでを超えてよい）は head が無ければ効かない
+    ("03", "手書きの列挙に head が無い", lambda d: hand_list(d, None), "1 文 3 つまで"),
 ]
 
 
@@ -205,6 +220,17 @@ def test_broken_page_writes_nothing(sample, capsys, nn: str, label: str, change,
     assert message in err and "何も書き出していない" in err
     assert sample["js"].read_text(encoding="utf-8") == "前回の中身"
     assert not sample["review"].exists()
+
+
+@pytest.mark.parametrize("change", [
+    lambda d: hand_list(d, "＊フードの与え方"),
+    lambda d: (s3(d, "03L-s04").update(src="hand"),
+               half3(d)["hand_skipped"].append({"near": "03L-s04", "text": "メモ", "why": "問にしない書き込み"})),
+], ids=["hand-list-with-head", "hand-sent-in-hand-skipped"])
+def test_allowed_hand_writing_builds(sample, change) -> None:
+    """head のある手書きの列挙は空欄 4 つでも通る。手書きの文は hand_skipped の near で指せば問にしなくてよい"""
+    edit_page(sample, "03", change)
+    assert build.main(build_args(sample, "--partial")) == 0
 
 
 @pytest.mark.parametrize(("slug", "row", "message"), [

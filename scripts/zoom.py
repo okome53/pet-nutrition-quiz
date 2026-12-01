@@ -15,7 +15,6 @@ import argparse
 import re
 import subprocess
 import sys
-from pathlib import Path
 
 from common import PAGE_COUNT
 from render_pages import (PAGE_MAP_PATH, PDF_PATH, WORK, crop, display_box, find_tool, half_size, load_page_map,

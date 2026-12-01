@@ -193,6 +193,13 @@ def _unit_follows(text: str, ref: str, unit: str) -> bool:
     return rest.startswith(unit)
 
 
+def _is_hand_list(q: dict, sent: dict, whole_group: bool) -> bool:
+    """印刷の語の横に書いた手書きの列挙（手書きの文・head あり・空欄が全部手書きで 1 つの順不同の組）。
+    「1 文 3 つまで」の例外（data/SCHEMA.md 3.）。head が無ければ例外にしない"""
+    return (sent.get("src") == "hand" and is_text(sent.get("head")) and whole_group
+            and all(b["src"] == "hand" for b in q["blanks"]))
+
+
 def check_fill(where: str, q: dict, sent: dict) -> list[str]:
     blanks = q["blanks"]
     if not isinstance(blanks, list) or not blanks:
@@ -209,8 +216,9 @@ def check_fill(where: str, q: dict, sent: dict) -> list[str]:
     if len(blanks) > limit:
         errors.append(f"{where}: 空欄が {len(blanks)} 個（{limit} 個まで。文の区切りで分ける）")
     chosen = [b for b in blanks if b["src"] in ("red", "hand")]
-    if len(chosen) > MAX_CHOSEN:
-        errors.append(f"{where}: 赤字・手書きから選んだ空欄が {len(chosen)} 個（1 文 {MAX_CHOSEN} つまで）")
+    if len(chosen) > MAX_CHOSEN and not _is_hand_list(q, sent, whole_group):
+        errors.append(f"{where}: 赤字・手書きから選んだ空欄が {len(chosen)} 個（1 文 {MAX_CHOSEN} つまで。"
+                      "印刷の語の横の手書きの列挙だけは、文の head にその語を書き、空欄を全部 1 つの順不同の組にすれば例外）")
     want = [f"{q['id']}.{k}" for k in ks]
     if is_text(sent.get("text")) and MARKER_RE.findall(sent["text"]) != want:
         errors.append(f"{where}: 文 {sent['id']} の空欄の印 {MARKER_RE.findall(sent['text'])} が {want} と合わない（順も含めて）")
@@ -296,15 +304,20 @@ def _check_notes(where: str, half: dict, sent_ids: set[str]) -> list[str]:
     return errors
 
 
-def _cross_errors(where: str, sents: list[dict], questions: list[dict]) -> list[str]:
-    """文と問の対応: 1 つの文を指す問は 1 つまで。文の中の空欄の印は、その文を指す fill の問のもの"""
+def _cross_errors(where: str, sents: list[dict], questions: list[dict], skipped: list[dict]) -> list[str]:
+    """文と問の対応: 1 つの文を指す問は 1 つまで。文の中の空欄の印は、その文を指す fill の問のもの。
+    手書き・赤字を含む文（src: hand・ink: red・red が空でない）は、問にするか hand_skipped の near で指す"""
     errors = []
     owner: dict[str, str] = {}
     for q in questions:
         if q["sent"] in owner:
             errors.append(f"{where}: 文 {q['sent']} を {owner[q['sent']]} と {q['id']} の 2 つの問が指している（1 問 = 1 文）")
         owner[q["sent"]] = q["id"]
+    noted = {x["near"] for x in skipped}
     for s in sents:
+        if (s["src"] == "hand" or s["ink"] == "red" or s["red"]) and s["id"] not in owner and s["id"] not in noted:
+            errors.append(f"{where}: 文 {s['id']} は手書き・赤字なのに、問にも hand_skipped にもなっていない"
+                          f"（問にするか、hand_skipped に near: {s['id']} と理由を書く）")
         for ref in MARKER_RE.findall(s["text"]):
             m = BLANK_REF_RE.fullmatch(ref)
             if not m:
@@ -346,7 +359,8 @@ def check_half(where: str, hid: str, half, entry: dict) -> list[str]:
     ids = [q["id"] for q in half["questions"]]
     if len(set(ids)) != len(ids):
         errors.append(f"{where}: 問の ID が重複している")
-    return errors + _cross_errors(where, half["sents"], half["questions"]) + _red_errors(where, half["sents"], half["questions"])
+    return (errors + _cross_errors(where, half["sents"], half["questions"], half["hand_skipped"])
+            + _red_errors(where, half["sents"], half["questions"]))
 
 
 def check_page(name: str, data, page_map: dict) -> list[str]:

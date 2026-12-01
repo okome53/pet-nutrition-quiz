@@ -262,10 +262,26 @@ const chapters = () => document.querySelectorAll('input[name="chapter"]');
 chapters().forEach(c => { c.checked = c.value === 's6'; });
 byId('settings-form').ev.submit({ preventDefault() {} });
 const t = app.test, at = id => t.ids.indexOf(id);
-const fill = (id, values) => { moveTest(at(id), false); scr().querySelectorAll('input.answer').forEach((inp, k) => type(inp, values[k])); };
-fill('03L-q01', ['１０％']);
-fill('03L-q04', ['定時', '1-2']);
-fill('03L-q05', ['ジユウサイショク']);
+/* 入れたあとも同じ入力欄の要素が画面に残っているか（描き直すと変換中の字が消える） */
+const fill = (id, values) => {
+  moveTest(at(id), false);
+  const before = scr().querySelectorAll('input.answer');
+  before.forEach((inp, k) => type(inp, values[k]));
+  const after = scr().querySelectorAll('input.answer');
+  return after.length === before.length && after.every((inp, k) => inp === before[k]);
+};
+const kept = [fill('03L-q01', ['１０％']), fill('03L-q04', ['定時', '1-2']), fill('03L-q05', ['ジユウサイショク'])];
+const head = scr().querySelector('p.sent-head').textContent;   // 解答の画面に文の見出し（head）が出る
+/* 日本語変換の確定の Enter では問を進めない（変換中でない Enter なら次の問へ進む） */
+const fi = t.ids.findIndex((id, i) => i < t.ids.length - 1 && app.qById.get(id).kind === 'fill');
+moveTest(fi, false);
+const qno = () => scr().querySelector('h2.q-no').textContent;
+const enter = isComposing => {
+  const inputs = scr().querySelectorAll('input.answer'), last = inputs[inputs.length - 1];
+  last.ev.keydown({ key: 'Enter', isComposing, preventDefault() {}, target: last });
+  return qno();
+};
+const enters = [qno(), enter(true), enter(false)];
 /* 問を出した直後の押下は受け付けない（前の画面の二度押し） */
 tick = 100; moveTest(at('03L-q06'), false); click(scr().querySelectorAll('.pick')[1]); tick = 1000;
 const guarded = t.answers[at('03L-q06')];
@@ -294,19 +310,24 @@ byId('to-top').ev.click();
 const leave1 = [byId('to-top').textContent, byId('leave-note').textContent, byId('screen-test').hidden];
 byId('to-top').ev.click();
 const leave2 = [app.test === null, byId('screen-top').hidden];
-console.log(JSON.stringify({ bad, n: t.ids.length, guarded, picked, progress, confirmText, gradedEarly, head1, graded,
-  emptyButtons, okButtons, head2, accepted, head3, undone, stat, summary, leave1, leave2 }));
+console.log(JSON.stringify({ bad, n: t.ids.length, kept, head, fi, enters, guarded, picked, progress, confirmText,
+  gradedEarly, head1, graded, emptyButtons, okButtons, head2, accepted, head3, undone, stat, summary, leave1, leave2 }));
 """
 BROKEN_RECORDS = ("saved['pet-nutrition-quiz:v1:records'] = JSON.stringify("
                   "{ '01L-q01': { n: 2, ok: 1, last: false, at: 5 }, '03L-q01': { n: 'x' } });")
 
 
 def test_answer_grade_accept_undo_and_records(tmp_path: Path, sample_build: dict) -> None:
-    """見本（s6 の 5 問）を解いて、未入力の確かめ・採点・「合っていた」と取り消し・記録・章の正答率・途中で戻る を一通り動かす"""
+    """見本（s6 の 5 問）を解いて、入力で描き直さないこと・変換の確定の Enter・未入力の確かめ・採点・「合っていた」と取り消し・
+    記録・章の正答率・途中で戻る を一通り動かす"""
     data_js = sample_build["paths"]["js"].read_text(encoding="utf-8")
     got = run_screen(tmp_path, data_js, FLOW, BROKEN_RECORDS)
     assert got["bad"] == [{"id": "03L-q01", "value": {"n": "x"}}]          # 形の違う記録は退避して、消さない
     assert got["n"] == 5 and got["guarded"] is None
+    assert got["kept"] == [True, True, True]                                 # 入力しても描き直さない
+    assert got["head"] == "＊フードの与え方"                                 # 03L-q05 の文の head が解答の画面に出る
+    fi = got["fi"]
+    assert got["enters"] == [f"問 {fi + 1}", f"問 {fi + 1}", f"問 {fi + 2}"]  # 変換の確定の Enter では進まない
     assert got["picked"] == "A　ヒト（選んだ答え）" and got["progress"].endswith(" / 5（答えた問 4 / 5）")
     assert got["confirmText"].startswith("未入力が 1 問あります。") and got["gradedEarly"] is False
     assert got["head1"] == "5 問中 3 問正解"                               # 全角・カタカナ・1-2 は ○、未入力と「定時」は ×

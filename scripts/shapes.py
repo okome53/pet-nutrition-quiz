@@ -19,9 +19,3 @@ def key_errors(where: str, obj, keys: set[str], optional: set[str] = frozenset()
         missing, extra = sorted(keys - set(obj)), sorted(set(obj) - keys - optional)
         return [f"{where}: 項目の過不足（足りない {missing}・余分 {extra}）"]
     return []
-
-
-def text_list_errors(where: str, label: str, v) -> list[str]:
-    if not isinstance(v, list) or not all(is_text(x) for x in v):
-        return [f"{where}: {label} は空でない文の配列にする"]
-    return []
