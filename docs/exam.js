@@ -83,7 +83,7 @@ function renderSentence(sid) {
 }
 
 /* 問の文と前後の文（build が選んだ同じ見出しのまとまり。見出しは上に 1 回だけ出す）。
-   解く画面（solving）: 前後の文は括弧の問だけに出し、ほかの問の空欄を埋めた全文から今の問の答えを伏せる。問の文は空欄を枠で出す
+   解く画面（solving）: 前後の文は括弧の問だけに出し、ほかの問の空欄を埋めた全文から、同じテストのすべての問の答え（活用だけ違う形も）を伏せる。問の文は空欄を枠で出す
    （前後の文があれば問の文全体も枠で囲む。app.css の .card .has-ctx）。
    解説: どの文も答えで埋め、今の問の答えを <mark> で強調する。前後の文の範囲は解く画面と同じ（○× と選択問題はすぐ前とすぐ後） */
 function renderPassage(q, solving) {
@@ -91,7 +91,7 @@ function renderPassage(q, solving) {
   const after = solving && q.kind !== 'fill' ? [] : q.after;
   const box = el('div', `sentence passage${before.length + after.length ? ' has-ctx' : ''}`);
   if (SENTS[q.sent].head) box.appendChild(el('p', 'sent-head', SENTS[q.sent].head));
-  const forms = answerForms(q);
+  const forms = testForms(app.test.ids.map(id => app.qById.get(id)));
   const ctx = sid => textLine(solving ? contextParts(SENTS[sid].text, ANSWERS, forms)
     : fillParts(SENTS[sid].text, ANSWERS, null), 'sent-text is-ctx');
   before.forEach(sid => box.appendChild(ctx(sid)));

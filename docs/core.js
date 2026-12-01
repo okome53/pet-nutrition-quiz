@@ -145,31 +145,52 @@ function groupNotes(q) {
   }).filter(Boolean);
 }
 
-/* 今の問の答えとして認める形（normalize 済み）。前後の文で伏せる語 */
+/* 1 つの問の答えとして認める形（normalize 済み）。前後の文で伏せる語は testForms がテストの全問分をまとめる */
 function answerForms(q) {
   return q.kind === 'fill' ? q.blanks.concat(q.extra || []).flatMap(acceptedOf) : [];
 }
 
-/* 前後の文で text[i] から始まる、今の問の答え（forms）の終わりの位置。無ければ i。
-   一番長いものを選び、末尾の句点・空白は伏せない。数の一部（すぐ前・すぐ後が数字）は伏せない（「16」の中の「6」） */
+/* 同じテストに出るすべての問の答えの形。解く画面の前後の文では、これを全部伏せる（ほかの問の答えも見せない） */
+function testForms(questions) {
+  return Array.from(new Set(questions.flatMap(answerForms)));
+}
+
+/* 形容詞の終わりの活用。長いものから当てる */
+const ADJ_ENDINGS = ['くなかった', 'くなく', 'くない', 'かった', 'ければ', 'くて', 'さ', 'い', 'く'];
+
+/* 終わりの活用だけが違う形も同じ語とみなす（「溶けにくく」→「溶けにくい」「溶けにくさ」など）。
+   漢字を含む語で、形容詞の活用で終わるものだけ広げる（かなだけの語・漢字で終わる語は広げない） */
+function inflectForms(form) {
+  const end = ADJ_ENDINGS.find(e => form.endsWith(e) && form.length > e.length);
+  if (!end) return [form];
+  const stem = form.slice(0, -end.length);
+  if (!/[\u4e00-\u9fff々]/.test(stem)) return [form];
+  return [form].concat(ADJ_ENDINGS.map(e => stem + e));
+}
+
+/* 前後の文で text[i] から始まる、伏せる語（forms）の終わりの位置。無ければ i。
+   一番長いものを選び、末尾の句点・空白は伏せない。数・英字の語の一部（すぐ前・すぐ後が数字／英字）は伏せない（「16」の中の「6」、「kcal」の中の「k」） */
 function maskEnd(text, i, forms, longest) {
-  if (normalize(text[i]) === '' || (/\d/.test(normalize(text[i])) && i > 0 && /\d/.test(normalize(text[i - 1])))) return i;
+  const prev = i > 0 ? normalize(text[i - 1]) : '';
+  const head = normalize(text[i]);
+  if (head === '' || (/\d/.test(head) && /\d$/.test(prev)) || (/[a-z]/.test(head) && /[a-z]$/.test(prev))) return i;
   /* 元の文字数は normalize の後と違いうる（空白・3 桁区切りで長く、「㎏」などで短く）ので、長めの範囲から探す */
   // SIMPLIFIED(2026-12-02): 探すのは答えの長さの 2 倍＋2 文字まで（語の中の空白・区切りが答えの長さを超えると伏せ漏れる） — 引き上げ条件: 伏せ漏れが 1 件でも見つかったら、normalize が元の文字の位置の対応を返す形にして一度で探す
   for (let j = Math.min(text.length, i + longest * 2 + 2); j > i; j--) {
     const form = normalize(text.slice(i, j));
     if (!forms.has(form)) continue;
     while (j - 1 > i && normalize(text.slice(i, j - 1)) === form) j -= 1;
-    const digitAfter = j < text.length && /\d$/.test(form) && /\d/.test(normalize(text[j]));
-    if (!digitAfter) return j;
+    const next = j < text.length ? normalize(text[j]) : '';
+    const joined = (/\d$/.test(form) && /^\d/.test(next)) || (/[a-z]$/.test(form) && /^[a-z]/.test(next));
+    if (!joined) return j;
   }
   return i;
 }
 
-/* 前後の文の、今の問の答えを伏せた並び: [{t:'text', s}, {t:'mask'}] */
+/* 前後の文の、答え（forms と、その活用だけが違う形）を伏せた並び: [{t:'text', s}, {t:'mask'}] */
 function maskAnswers(text, forms) {
   const src = String(text);
-  const want = new Set(forms.filter(f => f !== ''));
+  const want = new Set(forms.filter(f => f !== '').flatMap(inflectForms));
   const longest = Math.max(0, ...Array.from(want, f => f.length));
   const out = [];
   let plain = '';
@@ -189,7 +210,7 @@ function maskAnswers(text, forms) {
   return out;
 }
 
-/* 解く画面の前後の文: ほかの問の空欄を答えで埋めた全文から、今の問の答え（forms）を伏せる */
+/* 解く画面の前後の文: ほかの問の空欄を答えで埋めた全文から、forms（解く画面では同じテストのすべての問の答え）を伏せる */
 function contextParts(text, answers, forms) {
   return maskAnswers(fillParts(text, answers, null).map(p => p.s).join(''), forms);
 }
@@ -347,7 +368,7 @@ function isCommitEnter(ev) {
 if (typeof module !== 'undefined') {
   module.exports = {
     TEST_SIZES, FILTERS, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
-    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, maskAnswers, contextParts,
+    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, testForms, inflectForms, maskAnswers, contextParts,
     gradeQuestion, gradeTest, isQuestionOk, acceptBlank, isRecordOk, splitRecords, isWrong, recordAnswer, overrideRecord,
     withRecord, stats, chapterStats, testPool, buildTest, normalizeSettings, isCommitEnter,
   };

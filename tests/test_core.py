@@ -167,6 +167,68 @@ def test_context_parts_fill_other_blanks_and_hide_the_current_answers(tmp_path: 
     assert got[1] == [] and got[2] == []
 
 
+def test_inflect_forms(tmp_path: Path) -> None:
+    """活用だけが違う形を足すのは、漢字を含み形容詞の活用で終わる語だけ"""
+    got = run_core(tmp_path, "['溶けにくく', '溶けやすい', '少ない', 'はい', '総合栄養食', 'B群'].map(inflectForms)")
+    assert "溶けにくい" in got[0] and "溶けにくく" in got[0]
+    assert "溶けやすく" in got[1]
+    assert "少なく" in got[2]
+    assert got[3:] == [["はい"], ["総合栄養食"], ["B群"]]
+
+
+def test_mask_answers_hides_other_inflections(tmp_path: Path) -> None:
+    """06R-q02 の形: 答え「溶けにくく」「溶けやすい」に対し、前後の文の「溶けやすく」「溶けにくい」も伏せる"""
+    q = {"kind": "fill", "blanks": [{"k": 1, "answer": "溶けにくく", "also": [], "unit": None},
+                                    {"k": 2, "answer": "溶けやすい", "also": [], "unit": None}]}
+    got = run_core(tmp_path, f"maskAnswers('水に溶けやすく、油脂には溶けにくい', answerForms({js(q)}))")
+    assert got == [{"t": "text", "s": "水に"}, {"t": "mask"}, {"t": "text", "s": "、油脂には"}, {"t": "mask"}]
+
+
+def test_mask_answers_skip_letters_inside_words(tmp_path: Path) -> None:
+    """1 文字の英字の答え（ビタミン K）は、kcal・kg の中の字を伏せない。独立した K は伏せる"""
+    q = {"kind": "fill", "blanks": [{"k": 1, "answer": "K", "also": [], "unit": None}]}
+    got = run_core(tmp_path, f"maskAnswers('463kcal、15㎏、ビタミンK', answerForms({js(q)}))")
+    assert got == [{"t": "text", "s": "463kcal、15㎏、ビタミン"}, {"t": "mask"}]
+
+
+def test_test_forms_join_every_question(tmp_path: Path) -> None:
+    """同じテストの問の答えをまとめる（○× と選択問題は伏せる語が無い）"""
+    got = run_core(tmp_path, f"testForms([{FORMS}, {js(TF)}, {js(CHOICE)}])")
+    assert sorted(got) == sorted(set(run_core(tmp_path, f"answerForms({FORMS})")))
+
+
+def test_real_data_vitamin_pair_masked(tmp_path: Path, real_build: dict) -> None:
+    """実データの 06R-q02・q03: 前後の文に「溶け」の後ろの活用が見えたまま残らない"""
+    got = run_core(tmp_path, f"""(() => {{ const D = {js(real_build)};
+      return ['06R-q02', '06R-q03'].map(id => {{ const q = D.QUESTIONS.find(x => x.id === id);
+        return q.before.concat(q.after).map(sid => contextParts(D.SENTS[sid].text, D.ANSWERS, answerForms(q))
+          .map(p => (p.t === 'mask' ? '＿' : p.s)).join('')); }}); }})()""")
+    texts = [t for ts in got for t in ts]
+    assert texts, "06R-q02・q03 に前後の文がある"
+    assert not any(w in t for t in texts for w in ("溶けにく", "溶けやす", "とけにく", "とけやす"))
+
+
+def test_real_data_whole_test_masks_every_answer(tmp_path: Path, real_build: dict) -> None:
+    """実データの全問を 1 つのテストにしたとき、どの前後の文にもどの問の答えの形も残らない（数・英字の語の一部を除く）"""
+    got = run_core(tmp_path, f"""(() => {{ const D = {js(real_build)}; const forms = testForms(D.QUESTIONS);
+      return [forms.flatMap(inflectForms).map(normalize), D.QUESTIONS.filter(q => q.kind === 'fill').flatMap(q => q.before.concat(q.after))
+        .map(sid => contextParts(D.SENTS[sid].text, D.ANSWERS, forms).map(p => (p.t === 'mask' ? '\u0000' : p.s)).join(''))]; }})()""")
+    forms, texts = got
+    left = []
+    for text in texts:
+        norm = normalize(text)
+        for form in forms:
+            at = norm.find(form)
+            while form and at >= 0:
+                end = at + len(form)
+                in_word = any(f(form[0]) and at > 0 and f(norm[at - 1]) or f(form[-1]) and end < len(norm) and f(norm[end])
+                              for f in (str.isdigit, lambda c: "a" <= c <= "z"))
+                if not in_word:
+                    left.append((form, text))
+                at = norm.find(form, at + 1)
+    assert texts and left == []
+
+
 def test_grade_tf_and_choice(tmp_path: Path) -> None:
     got = run_core(tmp_path, f"[[false, true, null].map(a => gradeQuestion({js(TF)}, a).ok),"
                              f" ['B', 'A', null, 'Z'].map(a => gradeQuestion({js(CHOICE)}, a)),"

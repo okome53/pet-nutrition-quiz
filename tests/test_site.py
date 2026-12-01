@@ -327,7 +327,8 @@ def test_answer_grade_accept_undo_and_records(tmp_path: Path, sample_build: dict
     assert got["kept"] == [True, True, True]                                 # 入力しても描き直さない
     assert got["head"] == "＊フードの与え方"                                 # 03L-q05 の文の head が解答の画面に出る
     ctx = ["利点：比較的安価で、（保存）がきく。", "欠点：ウェットフードよりも嗜好性が低い。"]
-    assert got["solveCtx"] == [ctx, ["水分が（①）%以下"], "sentence passage has-ctx"]   # 同じ見出しの文・空欄は答えで埋める
+    solve = ["利点：比較的安価で、（＿＿＿）がきく。", ctx[1]]   # 「保存」は同じテストの問（03L-q02）の答えなので伏せる
+    assert got["solveCtx"] == [solve, ["水分が（①）%以下"], "sentence passage has-ctx"]   # 同じ見出しの文
     assert got["choiceCtx"] == []                                            # 選択問題の解く画面には出さない
     assert got["explCtx"] == [ctx, ["添加物の役割：美しく、（　）する。"]]   # 解説は解く画面と同じ範囲（選択問題はすぐ後の 1 文）
     fi = got["fi"]

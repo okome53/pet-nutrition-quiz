@@ -1,4 +1,4 @@
-"""解く画面の前後の文（今の問の答えを伏せる）と、組の追加の正解の解説を、画面の流れ（DOM の代わり）の上で確かめる。
+"""解く画面の前後の文（同じテストの問の答えを伏せる）と、組の追加の正解の解説を、画面の流れ（DOM の代わり）の上で確かめる。
 
 データは見本の build ではなく、ここで組み立てた questions.js の中身（伏せる語・組の追加の正解を含む 2 問）を使う。
 """
@@ -51,7 +51,7 @@ console.log(JSON.stringify({ solve, groupCtx, expl: texts(item('04R-q01'), 'p.is
 
 
 def test_context_hides_the_current_answers_and_group_extra_is_explained(tmp_path: Path) -> None:
-    """解く画面の前後の文では、今の問の答え（別表記のカタカナ・全角の数と単位も）を ＿＿＿ で伏せ、ほかの問の答えは埋める。
+    """解く画面の前後の文では、今の問の答え（別表記のカタカナ・全角の数と単位も）を ＿＿＿ で伏せ、テストに入っていない問の答えは埋める。
     解説では伏せない。組の追加の正解がある問の解説には、候補のうちどれでもよいことを出す"""
     data_js = "".join(f"const {k} = {json.dumps(v, ensure_ascii=False)};\n" for k, v in MASK_DATA.items())
     got = run_screen(tmp_path, data_js, MASK_FLOW)
