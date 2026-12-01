@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>犬猫栄養学 予想問題</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="site-head">
+  <p class="site-title">犬猫栄養学 予想問題</p>
+  <button type="button" id="to-top" class="ghost" hidden>トップへ戻る</button>
+</header>
+<p id="leave-note" class="leave-note" aria-live="polite"></p>
+
+<main id="main">
+  <noscript><p class="notice">このページは JavaScript で動きます。ブラウザの設定で JavaScript を有効にしてください。</p></noscript>
+  <p id="fatal" class="notice" role="alert" hidden></p>
+
+  <section id="screen-top" aria-labelledby="top-heading" hidden>
+    <h1 id="top-heading" tabindex="-1">テストを始める</h1>
+    <p id="empty-note" class="notice" hidden>まだ問題がありません。資料の転記がそろった章から順に入ります。</p>
+
+    <form id="settings-form" novalidate>
+      <fieldset id="chapter-field">
+        <legend>章（正答率は最後に解いた答えで数えます）</legend>
+      </fieldset>
+
+      <fieldset>
+        <legend>出す問</legend>
+        <label class="option"><input type="radio" name="filter" value="all" checked> すべて</label>
+        <label class="option"><input type="radio" name="filter" value="wrong"> 間違えた問だけ（最後の答えが ×）</label>
+        <label class="option"><input type="radio" name="filter" value="unsolved"> まだ解いていない問だけ</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>問数</legend>
+        <div class="size-row">
+          <label class="option"><input type="radio" name="size" value="10" checked> 10 問</label>
+          <label class="option"><input type="radio" name="size" value="20"> 20 問</label>
+          <label class="option"><input type="radio" name="size" value="all"> 全問</label>
+        </div>
+      </fieldset>
+
+      <p id="storage-note" class="hint" hidden>このブラウザでは記録と設定を保存できません。ページを閉じると元に戻ります。</p>
+      <p id="start-error" class="error" tabindex="-1" aria-live="polite" hidden></p>
+      <button type="submit" id="start" class="primary">はじめる</button>
+    </form>
+
+    <section id="records" class="records" aria-labelledby="records-heading">
+      <h2 id="records-heading" tabindex="-1">記録</h2>
+      <p id="records-summary"></p>
+      <button type="button" id="reset-open" class="ghost">記録を消す</button>
+      <div id="reset-confirm" class="reset-confirm" hidden>
+        <p id="reset-text"></p>
+        <div class="button-row">
+          <button type="button" id="reset-yes" class="danger" aria-describedby="reset-text">消す</button>
+          <button type="button" id="reset-no" aria-describedby="reset-text">やめる</button>
+        </div>
+      </div>
+      <p id="reset-done" class="hint" aria-live="polite"></p>
+    </section>
+
+    <p class="source-note">講座のプリントから転記した問題です。正確さは原本で確かめてください。記録はこのブラウザの中にだけ保存します。</p>
+  </section>
+
+  <section id="screen-test" aria-label="テスト" hidden></section>
+  <section id="screen-score" aria-label="採点と解説" hidden></section>
+</main>
+
+<script src="questions.js"></script>
+<script src="core.js"></script>
+<script src="exam.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

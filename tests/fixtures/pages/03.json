@@ -1,0 +1,41 @@
+{
+  "page": 3,
+  "halves": {
+    "L": {
+      "sents": [
+        {"id": "03L-s01", "head": null, "src": "print", "ink": "black", "text": "動物看護学Ⅱ 試験対策プリント", "red": []},
+        {"id": "03L-s02", "head": "＊ドライフード", "src": "print", "ink": "black", "text": "水分が（{{b:03L-q01.1}}）%以下", "red": []},
+        {"id": "03L-s03", "head": "＊ドライフード", "src": "print", "ink": "black", "text": "利点：比較的安価で、（{{b:03L-q02.1}}）がきく。", "red": []},
+        {"id": "03L-s04", "head": "＊ドライフード", "src": "print", "ink": "black", "text": "欠点：ウェットフードよりも嗜好性が低い。", "red": []},
+        {"id": "03L-s05", "head": "＊五大栄養素", "src": "print", "ink": "black", "text": "五大栄養素を答えよう。：{{b:03L-q03.1}}・{{b:03L-q03.2}}・{{b:03L-q03.3}}", "red": [], "chapter": "s1"},
+        {"id": "03L-s06", "head": "＊フードの与え方", "src": "print", "ink": "black", "text": "決まった量を与えるのは（{{b:03L-q04.1}}）給与で、体重の{{b:03L-q04.2}}%を目安にする。", "red": ["1〜2%"]},
+        {"id": "03L-s07", "head": "＊フードの与え方", "src": "hand", "ink": "black", "text": "{{b:03L-q05.1}}：好きな時に好きなだけ与える", "red": []},
+        {"id": "03L-s08", "head": "＊どちらが多い", "src": "print", "ink": "black", "text": "唾液の量が多いのはどちら？", "red": []},
+        {"id": "03L-s09", "head": "＊どちらが多い", "src": "print", "ink": "black", "text": "添加物の役割：美しく、（　）する。", "red": []}
+      ],
+      "questions": [
+        {"kind": "fill", "id": "03L-q01", "sent": "03L-s02", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "10", "also": [], "unit": "%", "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q02", "sent": "03L-s03", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "保存", "also": [], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q03", "sent": "03L-s05", "groups": [[1, 2, 3]], "unsure": null,
+         "blanks": [{"k": 1, "answer": "炭水化物", "also": ["たんすいかぶつ"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "タンパク質", "also": [], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 3, "answer": "脂質", "also": [], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q04", "sent": "03L-s06", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "定量", "also": [], "unit": null, "src": "paren", "unsure": "「定量」か「定時」。2 字目に横線が 3 本あるので量とした"},
+                    {"k": 2, "answer": "1〜2", "also": [], "unit": "%", "src": "red", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q05", "sent": "03L-s07", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "自由採食", "also": ["じゆうさいしょく"], "unit": null, "src": "hand", "unsure": null}]},
+        {"kind": "choice", "id": "03L-q06", "sent": "03L-s08", "choices": [{"k": "A", "t": "ヒト"}, {"k": "B", "t": "犬"}],
+         "answer": "A", "unsure": null}
+      ],
+      "hand_skipped": [
+        {"near": null, "text": "30×5+70=220", "why": "計算の途中"}
+      ],
+      "no_answer": [
+        {"sent": "03L-s09", "why": "括弧に何も書かれていない"}
+      ]
+    }
+  }
+}

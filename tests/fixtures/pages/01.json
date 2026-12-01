@@ -1,0 +1,22 @@
+{
+  "page": 1,
+  "halves": {
+    "L": {
+      "sents": [
+        {"id": "01L-s01", "head": null, "src": "print", "ink": "black", "text": "犬猫の疾患別栄養管理 ○×問題（全30問）", "red": []},
+        {"id": "01L-s02", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "1. 慢性腎臓病では、タンパク質はできるだけ多く与える方が良い。", "red": [], "chapter": "s17"},
+        {"id": "01L-s03", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "2. 腎臓病ではリンを制限した食事が推奨される。", "red": [], "chapter": "s17"},
+        {"id": "01L-s04", "head": "〈11〜15：心疾患〉", "src": "print", "ink": "black", "text": "11. 心疾患ではナトリウム制限が基本である。", "red": [], "chapter": "s13"}
+      ],
+      "questions": [
+        {"kind": "tf", "id": "01L-q01", "sent": "01L-s02", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "01L-q02", "sent": "01L-s03", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q03", "sent": "01L-s04", "answer": true, "unsure": "○ の線が薄い。× の交差が無いので ○ とした"}
+      ],
+      "hand_skipped": [
+        {"near": "01L-s02", "text": "多く", "why": "赤の下線と × の印（○× の答えの根拠の書き込み）"}
+      ],
+      "no_answer": []
+    }
+  }
+}
