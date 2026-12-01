@@ -208,7 +208,7 @@ def run_screen(tmp_path: Path, data_js: str, scenario: str, before: str = "") ->
     return json.loads(run_js(tmp_path, [*parts, scenario], "screen.js"))
 
 
-EMPTY_DATA = "const CHAPTERS = []; const SENTS = {}; const ANSWERS = {}; const QUESTIONS = [];"
+EMPTY_DATA = "const CHAPTERS = []; const CHAPTER_STATUS = {}; const SENTS = {}; const ANSWERS = {}; const QUESTIONS = [];"
 TOP_STATE = """console.log(JSON.stringify({
   fatal: byId('fatal').textContent, top: !byId('screen-top').hidden,
   empty: !byId('empty-note').hidden, form: !byId('settings-form').hidden, records: !byId('records').hidden,
@@ -216,14 +216,41 @@ TOP_STATE = """console.log(JSON.stringify({
 
 
 def test_empty_data_shows_the_empty_note(tmp_path: Path) -> None:
-    """転記がまだ 1 章もそろっていないときは、止まらずに「まだ問題がありません」を出す"""
+    """出せる問がまだ 1 つも無いときは、止まらずに「まだ問題がありません」を出す"""
     got = run_screen(tmp_path, EMPTY_DATA, TOP_STATE)
     assert got == {"fatal": "", "top": True, "empty": True, "form": False, "records": False}
 
 
-def test_missing_data_shows_fatal(tmp_path: Path) -> None:
-    got = run_screen(tmp_path, "", TOP_STATE)
+@pytest.mark.parametrize("data_js", ["", EMPTY_DATA.replace("const CHAPTER_STATUS = {}; ", "")],
+                         ids=["no-data", "no-chapter-status"])
+def test_missing_data_shows_fatal(tmp_path: Path, data_js: str) -> None:
+    got = run_screen(tmp_path, data_js, TOP_STATE)
     assert got["fatal"].startswith("問題データを読み込めませんでした") and not got["top"]
+
+
+CHAPTER_TOOLS = """
+const chapters = () => document.querySelectorAll('input[name="chapter"]');
+const label = slug => chapters().find(c => c.value === slug).parent.textContent;
+const tool = text => buttonOf(byId('chapter-field'), text);
+const badges = document.querySelectorAll('span.chapter-badge').map(b => b.textContent);
+click(tool('すべて外す'));
+const none = chapters().filter(c => c.checked).length;
+byId('settings-form').ev.submit({ preventDefault() {} });
+const err = byId('start-error').textContent, started = !byId('screen-test').hidden;
+click(tool('すべて選ぶ'));
+console.log(JSON.stringify({ s1: label('s1'), s6: label('s6'), badges, none, err, started,
+  errAfter: byId('start-error').textContent, all: chapters().filter(c => c.checked).length, total: chapters().length }));
+"""
+
+
+def test_partial_chapter_label_and_select_all(tmp_path: Path, sample_build: dict) -> None:
+    """転記中の章（見本の s1）の行に「転記中」を出し、正答率は今ある問で数える。章は「すべて選ぶ／すべて外す」でまとめて付け外しできる"""
+    data_js = sample_build["paths"]["js"].read_text(encoding="utf-8")
+    got = run_screen(tmp_path, data_js, CHAPTER_TOOLS)
+    assert got["s1"] == "栄養と栄養素転記中正答率 —・解いた数 0 / 1"
+    assert "転記中" not in got["s6"] and got["badges"] == ["転記中"]
+    assert got["none"] == 0 and got["err"] == "章を 1 つ以上選んでください。" and got["started"] is False
+    assert got["errAfter"] == "" and got["all"] == got["total"] == 5
 
 
 FLOW = """
@@ -289,6 +316,6 @@ def test_answer_grade_accept_undo_and_records(tmp_path: Path, sample_build: dict
     assert got["accepted"] == {**got["graded"], "ok": 1, "last": True}       # 解いた回数は増やさない
     assert got["head3"] == "5 問中 3 問正解" and got["undone"] == got["graded"]
     assert got["stat"].endswith("正答率 60%・解いた数 5 / 5")
-    assert got["summary"] == "解いた問 6 / 8・最後の答えが ○ の問 3"
+    assert got["summary"] == "解いた問 6 / 9・最後の答えが ○ の問 3"
     assert got["leave1"] == ["答えを捨てて戻る", "まだ採点していません。もう一度押すと答えを捨ててトップへ戻ります。", False]
     assert got["leave2"] == [True, False]

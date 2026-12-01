@@ -1,0 +1,52 @@
+{
+  "page": 3,
+  "halves": {
+    "L": {
+      "sents": [
+        {"id": "03L-s01", "head": null, "src": "print", "ink": "black", "text": "動物看護学Ⅱ　試験対策プリント", "red": []},
+        {"id": "03L-s02", "head": null, "src": "print", "ink": "black", "text": "そのフードと水だけで健康を維持できるフードを（{{b:03L-q01.1}}）という。", "red": []},
+        {"id": "03L-s03", "head": "＊ドライフード", "src": "print", "ink": "black", "text": "水分が（{{b:03L-q02.1}}）%以下", "red": []},
+        {"id": "03L-s04", "head": "＊ドライフード", "src": "print", "ink": "black", "text": "利点：比較的安価で、（{{b:03L-q03.1}}）がきく。\nカリカリとした触感で、（{{b:03L-q03.2}}）の予防に役立つ。", "red": []},
+        {"id": "03L-s05", "head": "＊ドライフード", "src": "print", "ink": "black", "text": "欠点：ウェットフードよりも嗜好性が悪い。\n食べた後、胃の中で（{{b:03L-q04.1}}）。", "red": []},
+        {"id": "03L-s06", "head": "＊セミモイスト、ソフトドライ", "src": "print", "ink": "black", "text": "水分が（{{b:03L-q05.1}}）%程度。\n水分保持のため、湿潤剤が添加されている。", "red": []},
+        {"id": "03L-s07", "head": "＊セミモイスト、ソフトドライ", "src": "print", "ink": "black", "text": "利点：ドライフードよりも嗜好性が高い。\n水分が多く取れる。\n歯の弱い（{{b:03L-q06.1}}）期の動物に向く。\nウェットフードよりも開封後の保存がきく。", "red": []},
+        {"id": "03L-s08", "head": "＊セミモイスト、ソフトドライ", "src": "print", "ink": "black", "text": "欠点：水分が多いため、品質保持のために、砂糖や防カビ剤などの（{{b:03L-q07.1}}）が多い。", "red": []},
+        {"id": "03L-s09", "head": "＊ウェットフード（モイスト）", "src": "print", "ink": "black", "text": "水分が（{{b:03L-q08.1}}）%程度。", "red": []},
+        {"id": "03L-s10", "head": "＊ウェットフード（モイスト）", "src": "print", "ink": "black", "text": "利点：嗜好性が高い。\n（{{b:03L-q09.1}}）をより多く摂取できる。", "red": []},
+        {"id": "03L-s11", "head": "＊ウェットフード（モイスト）", "src": "print", "ink": "black", "text": "欠点：（{{b:03L-q10.1}}）の保存がきかない。\n保存料などは含まれていない。", "red": []},
+        {"id": "03L-s12", "head": null, "src": "print", "ink": "black", "text": "五大栄養素を答えよう。：{{b:03L-q11.1}}・{{b:03L-q11.2}}・{{b:03L-q11.3}}・{{b:03L-q11.4}}・{{b:03L-q11.5}}", "red": [], "chapter": "s1"}
+      ],
+      "questions": [
+        {"kind": "fill", "id": "03L-q01", "sent": "03L-s02", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "総合栄養食", "also": ["そうごうえいようしょく"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q02", "sent": "03L-s03", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "10", "also": [], "unit": "%", "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q03", "sent": "03L-s04", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "保存", "also": ["ほぞん"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "歯周病", "also": ["ししゅうびょう"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q04", "sent": "03L-s05", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "膨らむ", "also": ["ふくらむ"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q05", "sent": "03L-s06", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "25〜35", "also": [], "unit": "%", "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q06", "sent": "03L-s07", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "高齢", "also": ["こうれい"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q07", "sent": "03L-s08", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "添加物", "also": ["てんかぶつ"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q08", "sent": "03L-s09", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "75", "also": [], "unit": "%", "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q09", "sent": "03L-s10", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "水分", "also": ["すいぶん"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q10", "sent": "03L-s11", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "開封後", "also": ["かいふうご"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "03L-q11", "sent": "03L-s12", "groups": [[1, 2, 3, 4, 5]], "unsure": null,
+         "blanks": [{"k": 1, "answer": "炭水化物", "also": ["たんすいかぶつ"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "タンパク質", "also": ["たんぱくしつ"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 3, "answer": "脂質", "also": ["ししつ"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 4, "answer": "ビタミン", "also": [], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 5, "answer": "ミネラル", "also": [], "unit": null, "src": "paren", "unsure": null}]}
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}

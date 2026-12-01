@@ -9,7 +9,7 @@ from typing import Callable
 import pytest
 
 import build
-from conftest import REPO_ROOT, build_args, fixture_page_map, read_questions_js
+from conftest import BLANK, REPO_ROOT, build_args, fixture_page_map, read_questions_js
 
 
 def load(path: Path) -> dict:
@@ -45,17 +45,43 @@ def s3(d: dict, sid: str) -> dict:
 def test_sample_builds(sample_build: dict) -> None:
     assert sample_build["code"] == 0
     data = sample_build["data"]
-    assert set(data) == {"CHAPTERS", "SENTS", "ANSWERS", "QUESTIONS"}
+    assert set(data) == {"CHAPTERS", "CHAPTER_STATUS", "SENTS", "ANSWERS", "QUESTIONS"}
 
 
-def test_only_complete_chapters_are_output(sample_build: dict) -> None:
-    """s1 は 04R を転記していないので出ない。○× の問は内容の章と s18 の両方に入る"""
+def test_questions_of_partial_chapters_are_output(sample_build: dict) -> None:
+    """関連文の行がある問はすべて出る。s1 は 04R を転記していない（転記中）が、03L にある s1 の問は出る。
+    ○× の問は内容の章と s18 の両方に入る"""
     data = sample_build["data"]
-    assert [c["slug"] for c in data["CHAPTERS"]] == ["s6", "s13", "s17", "s18"]
+    assert [c["slug"] for c in data["CHAPTERS"]] == ["s1", "s6", "s13", "s17", "s18"]
+    assert data["CHAPTER_STATUS"] == {"s1": "partial", "s6": "complete", "s13": "complete", "s17": "complete",
+                                      "s18": "complete"}
     chapters = {q["id"]: q["chapters"] for q in data["QUESTIONS"]}
-    assert "03L-q03" not in chapters
+    assert len(chapters) == 9 and chapters["03L-q03"] == ["s1"]
     assert chapters["01L-q01"] == ["s17", "s18"] and chapters["01L-q03"] == ["s13", "s18"]
     assert chapters["03L-q01"] == ["s6"]
+
+
+def test_partial_chapters_are_reported(sample, capsys) -> None:
+    assert build.main(build_args(sample, "--partial")) == 0
+    out = capsys.readouterr().out
+    assert "転記中の章: s1 栄養と栄養素 — 転記していない半面 1（04R）" in out
+    assert "章 5・うち転記中 1" in out and "出さない問" not in out
+
+
+@pytest.mark.parametrize(("half", "entry", "status"), [
+    # 転記していない半面の others にある章も転記中
+    ("04R", {"doc": "B", "page": None, "layout": "print", "chapter": "s1", "others": ["s6"]},
+     {"s1": "partial", "s6": "partial"}),
+    # 白紙の半面は数えない（04R を白紙にすると、s1 に属しうる半面は 03L だけになる）
+    ("04R", dict(BLANK), {"s1": "complete", "s6": "complete"}),
+])
+def test_chapter_status_follows_page_map(sample, half: str, entry: dict, status: dict) -> None:
+    page_map = load(sample["page_map"])
+    page_map[half] = entry
+    save(sample["page_map"], page_map)
+    assert build.main(build_args(sample, "--partial")) == 0
+    got = read_questions_js(sample["js"])["CHAPTER_STATUS"]
+    assert {c: got[c] for c in status} == status and got["s18"] == "complete"
 
 
 def test_question_shape_and_explanation_sentences(sample_build: dict) -> None:
@@ -68,27 +94,47 @@ def test_question_shape_and_explanation_sentences(sample_build: dict) -> None:
     assert q4["unsure"] is True and q4["prev"] is None   # 見出しの違う前の文は出さない
     tf = next(q for q in data["QUESTIONS"] if q["id"] == "01L-q01")
     assert tf["related"] == {"sent": "03L-s05", "via": "タンパク質"}
-    # 関連文の空欄（s1 の問で、出さない章のもの）も答えで埋められる
+    # 関連文の空欄も答えで埋められる
     assert "03L-s05" in data["SENTS"] and data["ANSWERS"]["03L-q03.2"] == "タンパク質"
     assert data["SENTS"]["03L-s03"] == {"head": "＊ドライフード", "text": "利点：比較的安価で、（{{b:03L-q02.1}}）がきく。",
                                         "page": 3, "side": "L"}
 
 
-def test_all_flag_outputs_incomplete_chapters(sample, capsys) -> None:
-    assert build.main(build_args(sample, "--all")) == 0
-    data = read_questions_js(sample["js"])
-    assert [c["slug"] for c in data["CHAPTERS"]] == ["s1", "s6", "s13", "s17", "s18"]
-    assert "コミットしない" in capsys.readouterr().err
+def drop_rows(paths: dict, slug: str, *qids: str) -> None:
+    rel = load(paths["related"] / f"{slug}.json")
+    for qid in qids:
+        del rel[qid]
+    save(paths["related"] / f"{slug}.json", rel)
 
 
-def test_missing_related_row_withholds_the_chapter(sample, capsys) -> None:
-    rel = load(sample["related"] / "s6.json")
-    del rel["03L-q06"]
-    save(sample["related"] / "s6.json", rel)
+def test_question_without_related_row_is_withheld(sample, capsys) -> None:
+    """関連文の行が無い問だけを出さない（同じ章のほかの問は出る）。review.md には「まだ行が無い」で出る"""
+    drop_rows(sample, "s6", "03L-q06")
     assert build.main(build_args(sample, "--partial")) == 0
     data = read_questions_js(sample["js"])
-    assert "s6" not in [c["slug"] for c in data["CHAPTERS"]]
-    assert "関連文の行が無い問 1（03L-q06）" in capsys.readouterr().out
+    ids = {q["id"] for q in data["QUESTIONS"]}
+    assert "03L-q06" not in ids and "03L-q01" in ids
+    assert "s6" in [c["slug"] for c in data["CHAPTERS"]] and data["CHAPTER_STATUS"]["s6"] == "complete"
+    assert "出さない問: s6 フードの種類・与え方・添加物 — 関連文の行が無い問 1（03L-q06）" in capsys.readouterr().out
+    assert "`03L-q06`（PDF 3 ページ（左）・フードの種類・与え方・添加物） → まだ行が無い" in sample["review"].read_text(encoding="utf-8")
+
+
+def test_chapter_with_no_rows_is_not_listed(sample) -> None:
+    """問が 0 の章（s1 の行を消すと s1 の問が出ない）はトップに出さない"""
+    drop_rows(sample, "s1", "03L-q03")
+    assert build.main(build_args(sample, "--partial")) == 0
+    data = read_questions_js(sample["js"])
+    assert "s1" not in [c["slug"] for c in data["CHAPTERS"]] and "s1" not in data["CHAPTER_STATUS"]
+
+
+def test_all_flag_also_outputs_questions_without_rows(sample, capsys) -> None:
+    drop_rows(sample, "s6", "03L-q06")
+    assert build.main(build_args(sample, "--all")) == 0
+    data = read_questions_js(sample["js"])
+    q = next(q for q in data["QUESTIONS"] if q["id"] == "03L-q06")
+    assert q["related"] is None
+    captured = capsys.readouterr()
+    assert "--all で出した問: s6" in captured.out and "コミットしない" in captured.err
 
 
 def test_empty_data_writes_empty_questions(tmp_path: Path) -> None:
@@ -98,7 +144,7 @@ def test_empty_data_writes_empty_questions(tmp_path: Path) -> None:
     code = build.main(["--partial", "--src", str(tmp_path / "none"), "--related", str(tmp_path / "none2"), "--page-map", str(pm),
                        "--doubled-allow", str(tmp_path / "no.json"), "--out-js", str(out), "--review", str(tmp_path / "r.md")])
     assert code == 0
-    assert read_questions_js(out) == {"CHAPTERS": [], "SENTS": {}, "ANSWERS": {}, "QUESTIONS": []}
+    assert read_questions_js(out) == {"CHAPTERS": [], "CHAPTER_STATUS": {}, "SENTS": {}, "ANSWERS": {}, "QUESTIONS": []}
 
 
 def test_strict_mode_requires_all_pages(sample, capsys) -> None:

@@ -1,0 +1,47 @@
+{
+  "page": 1,
+  "halves": {
+    "L": {
+      "sents": [
+        {"id": "01L-s01", "head": null, "src": "print", "ink": "black", "text": "犬猫の疾患別栄養管理 ○×問題（全30問）", "red": []},
+        {"id": "01L-s02", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "1. 慢性腎臓病では、タンパク質はできるだけ多く与える方が良い。", "red": [], "chapter": "s17"},
+        {"id": "01L-s03", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "2. 腎臓病ではリンを制限した食事が推奨される。", "red": [], "chapter": "s17"},
+        {"id": "01L-s04", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "3. 腎臓病の犬猫ではナトリウムを多く与えて血圧を保つ。", "red": [], "chapter": "s17"},
+        {"id": "01L-s05", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "4. 腎臓病の進行を抑えるには、脱水の予防も重要である。", "red": [], "chapter": "s17"},
+        {"id": "01L-s06", "head": "〈1〜5：腎疾患〉", "src": "print", "ink": "black", "text": "5. 腎疾患用フードは、通常の総合栄養食に比べてオメガ3脂肪酸が多く配合されていることがある。", "red": [], "chapter": "s17"},
+        {"id": "01L-s07", "head": "〈6〜10：肝疾患〉", "src": "print", "ink": "black", "text": "6. 肝疾患では、タンパク質はすべて厳しく制限するのが基本である。", "red": [], "chapter": "s17"},
+        {"id": "01L-s08", "head": "〈6〜10：肝疾患〉", "src": "print", "ink": "black", "text": "7. 肝疾患では、分岐鎖アミノ酸（BCAA）を多く含むフードが有用なことがある。", "red": [], "chapter": "s17"},
+        {"id": "01L-s09", "head": "〈6〜10：肝疾患〉", "src": "print", "ink": "black", "text": "8. 肝臓病の動物では、脂溶性ビタミンの吸収障害が起こることがある。", "red": [], "chapter": "s17"},
+        {"id": "01L-s10", "head": "〈6〜10：肝疾患〉", "src": "print", "ink": "black", "text": "9. ネコの肝リピドーシスでは、早期の栄養補給が生命予後を左右する。", "red": [], "chapter": "s17"},
+        {"id": "01L-s11", "head": "〈6〜10：肝疾患〉", "src": "print", "ink": "black", "text": "10. 肝疾患の食事では、過剰な脂肪摂取が肝負担を増やす場合がある。", "red": [], "chapter": "s17"},
+        {"id": "01L-s12", "head": "〈11〜15：心疾患〉", "src": "print", "ink": "black", "text": "11. 心疾患ではナトリウム制限が基本である。", "red": [], "chapter": "s13"},
+        {"id": "01L-s13", "head": "〈11〜15：心疾患〉", "src": "print", "ink": "black", "text": "12. 心不全の犬猫では、カリウムとマグネシウムの補給が必要なことがある。", "red": [], "chapter": "s13"},
+        {"id": "01L-s14", "head": "〈11〜15：心疾患〉", "src": "print", "ink": "black", "text": "13. 心疾患の犬では、体液貯留を防ぐために水分摂取を制限する。", "red": [], "chapter": "s13"},
+        {"id": "01L-s15", "head": "〈11〜15：心疾患〉", "src": "print", "ink": "black", "text": "14. タウリン欠乏は、特に犬で心筋症の原因になりやすい。", "red": [], "chapter": "s13"},
+        {"id": "01L-s16", "head": "〈11〜15：心疾患〉", "src": "print", "ink": "black", "text": "15. 心疾患では体重管理も重要である。", "red": [], "chapter": "s13"}
+      ],
+      "questions": [
+        {"kind": "tf", "id": "01L-q01", "sent": "01L-s02", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "01L-q02", "sent": "01L-s03", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q03", "sent": "01L-s04", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "01L-q04", "sent": "01L-s05", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q05", "sent": "01L-s06", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q06", "sent": "01L-s07", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "01L-q07", "sent": "01L-s08", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q08", "sent": "01L-s09", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q09", "sent": "01L-s10", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q10", "sent": "01L-s11", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q11", "sent": "01L-s12", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q12", "sent": "01L-s13", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "01L-q13", "sent": "01L-s14", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "01L-q14", "sent": "01L-s15", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "01L-q15", "sent": "01L-s16", "answer": true, "unsure": null}
+      ],
+      "hand_skipped": [
+        {"near": "01L-s02", "text": "多く", "why": "赤ペンで「多く」に下線を引き、下線の終わりのすぐ下に小さな赤の ×。手書きの答えは ×（誤りの箇所を示した書き込みと読めるが、意図は本人に確認）。語の空欄にはしない（○× の問のため）"},
+        {"near": "01L-s04", "text": "多く", "why": "赤ペンで「多く」に下線を引き、下線の終わりのすぐ下に小さな赤の ×。手書きの答えは ×（誤りの箇所を示した書き込みと読めるが、意図は本人に確認）。語の空欄にはしない（○× の問のため）"}
+      ],
+      "no_answer": []
+    }
+  }
+}

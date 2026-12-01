@@ -65,7 +65,12 @@ legend { font-weight: 700; padding: 0 .35rem; }
 .chapter-option { align-items: flex-start; padding: .35rem 0; border-top: 1px solid var(--line); }
 .chapter-option:first-of-type { border-top: 0; }
 .chapter-option input { margin-top: .3rem; }
+.chapter-tools { margin: .25rem 0 .5rem; }
 .chapter-text { display: flex; flex-direction: column; }
+.chapter-badge {
+  display: inline-block; margin-left: .5rem; font-size: .8125rem; font-weight: 700; line-height: 1.6; color: var(--warn);
+  background: var(--warn-soft); border: 1px solid var(--warn); border-radius: 8px; padding: 0 .5rem;
+}
 .chapter-stat { color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; }
 .size-row { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .hint { color: var(--muted); font-size: .9375rem; margin-top: .5rem; }

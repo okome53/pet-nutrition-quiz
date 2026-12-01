@@ -2,7 +2,7 @@
 
 見本のデータは tests/fixtures/（01.json＝○× の半面・03.json＝括弧・単位・順不同・赤字・手書き・選択の半面）。
 data/pages/ がどれだけ増えても、build の確かめは見本で行うので結果が変わらない。
-見本の page_map は fixture_page_map() で作る（01L・03L・04R だけが白紙でない。04R は転記していないので s1 はそろわない）。
+見本の page_map は fixture_page_map() で作る（01L・03L・04R だけが白紙でない。04R は転記していないので s1 は転記中）。
 """
 
 from __future__ import annotations

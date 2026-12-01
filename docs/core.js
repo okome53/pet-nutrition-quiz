@@ -2,7 +2,7 @@
 /* 犬猫栄養学 予想問題の純関数。
    このファイルには画面・保存・現在時刻・乱数に触れない関数だけを置く（tests/test_core.py が node でそのまま読み込んで試す）。
    乱数は呼び出し側が rng（0 以上 1 未満を返す関数）として渡す。時刻も呼び出し側が渡す。
-   データの形は data/SCHEMA.md、問題データは questions.js（CHAPTERS・SENTS・ANSWERS・QUESTIONS）。 */
+   データの形は data/SCHEMA.md、問題データは questions.js（CHAPTERS・CHAPTER_STATUS・SENTS・ANSWERS・QUESTIONS）。 */
 
 const TEST_SIZES = [10, 20, 'all'];
 const FILTERS = ['all', 'wrong', 'unsolved'];

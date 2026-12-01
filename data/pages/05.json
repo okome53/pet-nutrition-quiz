@@ -1,0 +1,44 @@
+{
+  "page": 5,
+  "halves": {
+    "L": {
+      "sents": [
+        {"id": "05L-s01", "head": null, "src": "print", "ink": "black", "text": "試験対策プリント②", "red": []},
+        {"id": "05L-s02", "head": null, "src": "print", "ink": "black", "text": "＊避妊済みの5Kg の2歳のイヌに、代謝エネルギー100g あたり 371kcal のフードを与えたい。一日に必要なフード量は何ｇか。：{{b:05L-q01.1}}", "red": []},
+        {"id": "05L-s03", "head": null, "src": "print", "ink": "black", "text": "＊未去勢の4kg の12歳のネコに代謝エネルギー100g あたり 370kcal のフードを与えたい。一日に必要なフード量は何ｇか。：{{b:05L-q02.1}}", "red": []},
+        {"id": "05L-s04", "head": null, "src": "print", "ink": "black", "text": "＊去勢済みの15㎏の3歳のイヌに、代謝エネルギー100gあたり463kcalのフードを与えたい。一日に必要なフード量は何gか。：{{b:05L-q03.1}}", "red": []},
+        {"id": "05L-s05", "head": null, "src": "print", "ink": "black", "text": "成犬（去勢・避妊済み）　1．6", "red": []},
+        {"id": "05L-s06", "head": null, "src": "print", "ink": "black", "text": "高齢ネコ　1．1", "red": []},
+        {"id": "05L-s07", "head": "＊脂肪について答えよう。", "src": "print", "ink": "black", "text": "＊脂肪について答えよう。", "red": [], "chapter": "s4"},
+        {"id": "05L-s08", "head": "＊脂肪について答えよう。", "src": "print", "ink": "black", "text": "脂肪組織に取り込まれた（{{b:05L-q04.1}}）は、必要に応じて脂肪酸とグリセロールに分解され、（{{b:05L-q04.2}}）として使われる。", "red": [], "chapter": "s4"},
+        {"id": "05L-s09", "head": "＊フードの与え方について答えよう。", "src": "print", "ink": "black", "text": "＊フードの与え方について答えよう。", "red": [], "chapter": "s6"},
+        {"id": "05L-s10", "head": "＊フードの与え方について答えよう。", "src": "print", "ink": "black", "text": "・（{{b:05L-q05.1}}）：好きな時に、好きなだけ与える。", "red": [], "chapter": "s6"},
+        {"id": "05L-s11", "head": "＊フードの与え方について答えよう。", "src": "print", "ink": "black", "text": "・（{{b:05L-q06.1}}）：決まった量を与える。", "red": [], "chapter": "s6"},
+        {"id": "05L-s12", "head": "＊フードの与え方について答えよう。", "src": "print", "ink": "black", "text": "・（{{b:05L-q07.1}}）：決まった時間に与える。", "red": [], "chapter": "s6"}
+      ],
+      "questions": [
+        {"kind": "fill", "id": "05L-q01", "sent": "05L-s02", "groups": [], "unsure": "印字の「5Kg」は K が大文字。誤字の可能性はあるが印字のまま写した",
+         "blanks": [{"k": 1, "answer": "94", "also": ["94g"], "unit": null, "src": "paren", "unsure": "読みは確か（「A.94g」）。計算し直すと 352÷3.71＝94.88… で、四捨五入なら 95。書かれた答えは小数点以下を切り捨てた 94（途中の式も 94.87 と切り捨て）なので、書き換えずに写した"}]},
+        {"kind": "fill", "id": "05L-q02", "sent": "05L-s03", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "56", "also": ["56g"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "05L-q03", "sent": "05L-s04", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "179", "also": ["179g"], "unit": null, "src": "paren", "unsure": "読みは確か（「A.179g」）。計算し直すと 832÷4.63＝179.70… で、四捨五入なら 180。書かれた答えは小数点以下を切り捨てた 179（途中の式も 179.69… と切り捨て）なので、書き換えずに写した"}]},
+        {"kind": "fill", "id": "05L-q04", "sent": "05L-s08", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "中性脂肪", "also": ["ちゅうせいしぼう"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "エネルギー源", "also": ["エネルギーげん"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "05L-q05", "sent": "05L-s10", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "自由採食", "also": ["じゆうさいしょく"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "05L-q06", "sent": "05L-s11", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "定量給餌法", "also": ["ていりょうきゅうじほう"], "unit": null, "src": "paren", "unsure": "4 字目が「餌」か「飼」で迷った。右側に「司」の折れ曲がりが見えず、縦線が下へ長く伸びる「耳」の形なので「餌」とした"}]},
+        {"kind": "fill", "id": "05L-q07", "sent": "05L-s12", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "定時給餌法", "also": ["ていじきゅうじほう"], "unit": null, "src": "paren", "unsure": "4 字目が「餌」か「飼」で迷った。すぐ上の行（定量給餌法）と同じ字形で、右側が「耳」の形なので「餌」とした"}]}
+      ],
+      "hand_skipped": [
+        {"near": "05L-s02", "text": "30×5＋70＝220／220×1.6＝352／352÷3.71＝94.87（ほかに左の余白と右に筆算）", "why": "計算の途中（最後の答え「A.94g」を問にした）"},
+        {"near": "05L-s03", "text": "30×4＋70＝190／190×1.1＝209／209÷3.70＝56.486（ほかに左の余白と右に筆算）", "why": "計算の途中（最後の答え「A.56g」を問にした）"},
+        {"near": "05L-s04", "text": "30×15＋70＝520／520×1.6＝832／832÷4.63＝179.69…（ほかに左の余白・式の下・右に筆算）", "why": "計算の途中（最後の答え「A.179g」を問にした）"}
+      ],
+      "no_answer": []
+    }
+  }
+}

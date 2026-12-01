@@ -1,0 +1,50 @@
+{
+  "page": 6,
+  "halves": {
+    "R": {
+      "sents": [
+        {"id": "06R-s01", "head": null, "src": "print", "ink": "black", "text": "＊3.　栄養とはどういうものか、イラストに描きこもう。：{{b:06R-q01.1}}→{{b:06R-q01.2}}→{{b:06R-q01.3}}・{{b:06R-q01.4}}→{{b:06R-q01.5}}", "red": []},
+        {"id": "06R-s02", "head": "＊ビタミンについて答えよう。", "src": "print", "ink": "black", "text": "＊ビタミンについて答えよう。", "red": [], "chapter": "s5"},
+        {"id": "06R-s03", "head": "＊ビタミンについて答えよう。", "src": "hand", "ink": "black", "text": "A、D、E、K", "red": [], "chapter": "s5"},
+        {"id": "06R-s04", "head": "＊ビタミンについて答えよう。", "src": "print", "ink": "black", "text": "・脂溶性ビタミン・・・水に（{{b:06R-q02.1}}）油（脂）に（{{b:06R-q02.2}}）性質を持つビタミン。", "red": [], "chapter": "s5"},
+        {"id": "06R-s05", "head": "＊ビタミンについて答えよう。", "src": "hand", "ink": "black", "text": "B群、C群", "red": [], "chapter": "s5"},
+        {"id": "06R-s06", "head": "＊ビタミンについて答えよう。", "src": "print", "ink": "black", "text": "・水溶性ビタミン・・・水に（{{b:06R-q03.1}}）、油脂には（{{b:06R-q03.2}}）ビタミン。", "red": [], "chapter": "s5"},
+        {"id": "06R-s07", "head": "＊添加物の役割について答えよう。", "src": "print", "ink": "black", "text": "＊添加物の役割について答えよう。", "red": [], "chapter": "s6"},
+        {"id": "06R-s08", "head": "＊添加物の役割について答えよう。", "src": "print", "ink": "black", "text": "1.（{{b:06R-q04.1}}）を整える。", "red": [], "chapter": "s6"},
+        {"id": "06R-s09", "head": "＊添加物の役割について答えよう。", "src": "print", "ink": "black", "text": "2.フードの（{{b:06R-q05.1}}）を保つ。", "red": [], "chapter": "s6"},
+        {"id": "06R-s10", "head": "＊添加物の役割について答えよう。", "src": "print", "ink": "black", "text": "3.美しく、（{{b:06R-q06.1}}）する。", "red": [], "chapter": "s6"},
+        {"id": "06R-s11", "head": null, "src": "print", "ink": "black", "text": "＊イヌとネコの妊娠期間はおよそ（{{b:06R-q07.1}}）日間。", "red": [], "chapter": "s10"},
+        {"id": "06R-s12", "head": null, "src": "print", "ink": "black", "text": "＊イヌとネコの避妊・去勢手術の適正時期は（{{b:06R-q08.1}}）ヵ月齢。", "red": [], "chapter": "s10"}
+      ],
+      "questions": [
+        {"kind": "fill", "id": "06R-q01", "sent": "06R-s01", "groups": [[3, 4]], "unsure": "イラストへの書き込み（吹き出しの語と矢印）を、矢印の向きのとおり → でつないだ。矢印は首から消化吸収へ・消化吸収から代謝へ・体の後ろから排泄へ。分解合成は代謝の吹き出しの真上（背中の上）に矢印なしで書かれているので、代謝と順不同の組にして「・」でつないだ",
+         "blanks": [{"k": 1, "answer": "食べもの", "also": ["たべもの"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "消化吸収", "also": ["しょうかきゅうしゅう"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 3, "answer": "代謝", "also": ["たいしゃ"], "unit": null, "src": "paren", "unsure": "「代謝」の字と吹き出しはほかの書き込みより薄い灰色（消化の「化」も同じ薄さ）。消しゴムで消した跡か薄く書いただけかは画像で区別できない。消化吸収からの矢印がこの吹き出しに向いているので答えに入れた"},
+                    {"k": 4, "answer": "分解合成", "also": ["ぶんかいごうせい"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 5, "answer": "排泄", "also": ["はいせつ"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q02", "sent": "06R-s04", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "溶けにくく", "also": ["とけにくく"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "溶けやすい", "also": ["とけやすい"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q03", "sent": "06R-s06", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "溶けやすく", "also": ["とけやすく"], "unit": null, "src": "paren", "unsure": null},
+                    {"k": 2, "answer": "溶けにくい", "also": ["とけにくい"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q04", "sent": "06R-s08", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "栄養バランス", "also": ["えいようバランス"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q05", "sent": "06R-s09", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "品質", "also": ["ひんしつ"], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q06", "sent": "06R-s10", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "おいしく", "also": [], "unit": null, "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q07", "sent": "06R-s11", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "63", "also": [], "unit": "日", "src": "paren", "unsure": null}]},
+        {"kind": "fill", "id": "06R-q08", "sent": "06R-s12", "groups": [], "unsure": null,
+         "blanks": [{"k": 1, "answer": "6〜7", "also": [], "unit": "ヵ月", "src": "paren", "unsure": null}]}
+      ],
+      "hand_skipped": [
+        {"near": "06R-s04", "text": "（水に）（油）", "why": "1 つ目の括弧の上に丸で囲んだ「水に」、2 つ目の括弧の上に丸で囲んだ「油」。印字の「水に」「油（脂）に」を指す目印で、答えではない"},
+        {"near": "06R-s06", "text": "（水に）（油）", "why": "1 つ目の括弧の下に丸で囲んだ「水に」、2 つ目の括弧の下に丸で囲んだ「油」。印字の「水に」「油脂には」を指す目印で、答えではない"}
+      ],
+      "no_answer": []
+    }
+  }
+}

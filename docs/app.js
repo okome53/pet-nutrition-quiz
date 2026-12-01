@@ -1,5 +1,5 @@
 'use strict';
-/* 画面の部品・保存・トップ・起動。テストと採点の画面は exam.js、純関数は core.js、問題データは questions.js（CHAPTERS・SENTS・ANSWERS・QUESTIONS）にある。
+/* 画面の部品・保存・トップ・起動。テストと採点の画面は exam.js、純関数は core.js、問題データは questions.js（CHAPTERS・CHAPTER_STATUS・SENTS・ANSWERS・QUESTIONS）にある。
    文字はすべて textContent で入れる（データの文を HTML として解釈させない）。
    ブラウザ内に保存するのは設定と解答の記録だけ。解いている途中の答えは保存しない。 */
 
@@ -13,6 +13,7 @@ const ANSWER_GUARD_MS = 400;
 
 const app = {
   chapters: [], questions: [], qById: new Map(), names: {},
+  status: {},      // 章ごとの状態。'partial'＝転記中（questions.js の CHAPTER_STATUS）
   settings: null,
   records: {},     // core.js の splitRecords を通した記録
   test: null,      // { ids, answers, index, shownAt, confirmAt, confirmLeft, jumps, progress, graded, results, before }
@@ -122,7 +123,7 @@ function chapterNames(q) { return q.chapters.map(c => app.names[c] || c).join('�
 function renderTop() {
   const per = chapterStats(app.records, app.questions);
   const field = byId('chapter-field');
-  field.replaceChildren(field.querySelector('legend'));
+  field.replaceChildren(field.querySelector('legend'), chapterTools());
   for (const c of app.chapters) {
     const st = per[c.slug];
     const input = el('input');
@@ -130,8 +131,10 @@ function renderTop() {
     input.name = 'chapter';
     input.value = c.slug;
     input.checked = app.settings.chapters.includes(c.slug);
+    const name = el('span', 'chapter-name', c.name);
+    if (app.status[c.slug] === 'partial') name.appendChild(el('span', 'chapter-badge', '転記中'));
     const text = el('span', 'chapter-text');
-    text.append(el('span', 'chapter-name', c.name),
+    text.append(name,
       el('span', 'chapter-stat', `正答率 ${st.rate === null ? '—' : `${st.rate}%`}・解いた数 ${st.solved} / ${st.total}`));
     const label = el('label', 'option chapter-option');
     label.append(input, text);
@@ -144,6 +147,17 @@ function renderTop() {
   byId('reset-open').disabled = Object.keys(app.records).length === 0;
   closeReset();
   showStartError('');
+}
+
+/* 章のチェックをまとめて付け外しするボタン（章が最大 18 並ぶため） */
+function chapterTools() {
+  const setAll = on => {
+    for (const input of document.querySelectorAll('input[name="chapter"]')) input.checked = on;
+    showStartError('');
+  };
+  const row = el('div', 'button-row chapter-tools');
+  row.append(button('', 'すべて選ぶ', () => setAll(true)), button('', 'すべて外す', () => setAll(false)));
+  return row;
 }
 
 function showStartError(message) {
@@ -233,8 +247,9 @@ function disarmLeave() {
 /* ---- 起動 ---- */
 function dataOk() {
   const obj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
-  return typeof CHAPTERS !== 'undefined' && typeof QUESTIONS !== 'undefined' && typeof SENTS !== 'undefined'
-    && typeof ANSWERS !== 'undefined' && Array.isArray(CHAPTERS) && Array.isArray(QUESTIONS) && obj(SENTS) && obj(ANSWERS);
+  return typeof CHAPTERS !== 'undefined' && typeof CHAPTER_STATUS !== 'undefined' && typeof QUESTIONS !== 'undefined'
+    && typeof SENTS !== 'undefined' && typeof ANSWERS !== 'undefined'
+    && Array.isArray(CHAPTERS) && obj(CHAPTER_STATUS) && Array.isArray(QUESTIONS) && obj(SENTS) && obj(ANSWERS);
 }
 
 function init() {
@@ -244,6 +259,7 @@ function init() {
   }
   app.chapters = CHAPTERS;
   app.names = Object.fromEntries(CHAPTERS.map(c => [c.slug, c.name]));
+  app.status = CHAPTER_STATUS;
   app.questions = QUESTIONS;
   app.qById = new Map(QUESTIONS.map(q => [q.id, q]));
   app.records = loadRecords();

@@ -4,12 +4,14 @@
 使い方:
   python3 scripts/build.py              # 本番。34 ページがそろっていること
   python3 scripts/build.py --partial    # ある分だけ（転記の途中）
-  python3 scripts/build.py --all        # 手元確認用。そろっていない章も出す（この questions.js はコミットしない）
+  python3 scripts/build.py --all        # 手元確認用。関連文の行が無い問も出す（この questions.js はコミットしない）
   python3 scripts/build.py --partial --pages 1-6   # 読むページを選ぶ
 
 - 全件を検査し、1 件でも崩れていれば見つけた問題をすべて標準エラーに出して終了コード 1。そのときは何も書き出さない
-- アプリに入れるのは、転記と関連文がそろった章だけ。そろった＝その章に属する半面（data/page_map.json の chapter と
-  others）がすべて data/pages にあり、その章の全問に data/related の行がある（行の中身は null でもよい）
+- アプリに入れるのは、転記の済んだページの問のうち、data/related に行がある問（行の中身は null でもよい）。
+  行の無い問は出さず、data/review.md と標準出力に出す
+- 章ごとの状態（CHAPTER_STATUS）も書く。その章に属しうる半面（白紙でなく、data/page_map.json の chapter か others に
+  その章がある半面）のうち、まだ読み込んでいないものがあれば partial（転記中）、無ければ complete
 - 前回の docs/questions.js にあった問 ID が無くなったら警告する（記録はこの ID で残るため）
 決まりの正は data/SCHEMA.md。
 """
@@ -174,32 +176,31 @@ def check_related(related: dict[str, dict], model: dict, on_disk: set[int]) -> t
     return rows, unchecked, errors
 
 
-def chapter_status(model: dict, page_map: dict, rows: dict) -> dict[str, str | None]:
-    """章ごとに、そろっていれば None、そろっていなければ理由。問が 0 の章は入れない"""
+def missing_halves(model: dict, page_map: dict) -> dict[str, list[str]]:
+    """章ごとの、まだ読み込んでいない半面。その章に属しうる半面＝白紙でなく、page_map の chapter か others にその章がある。
+    1 つでもあれば、その章は転記中（--pages で読まなかったページの半面も数える）"""
     have = {h["hid"] for h in model["halves"]}
-    out = {}
-    for slug in CHAPTER_SLUGS:
-        qs = [r for r in model["questions"] if slug in r["chapters"]]
-        if not qs:
-            continue
-        halves = [hid for hid, e in sorted(page_map.items()) if e["layout"] != "blank"
-                  and (e["chapter"] == slug or slug in e["others"])]
-        missing = [hid for hid in halves if hid not in have]
-        no_row = [r["q"]["id"] for r in qs if r["q"]["id"] not in rows]
-        out[slug] = (f"転記していない半面 {'・'.join(missing)}" if missing
-                     else f"関連文の行が無い問 {len(no_row)}（{'・'.join(no_row[:5])}{' …' if len(no_row) > 5 else ''}）"
-                     if no_row else None)
+    out: dict[str, list[str]] = {slug: [] for slug in CHAPTER_SLUGS}
+    for hid, e in sorted(page_map.items()):
+        if e["layout"] != "blank" and hid not in have:
+            for slug in (e["chapter"], *e["others"]):
+                out[slug].append(hid)
     return out
+
+
+def _some(ids: list[str]) -> str:
+    """「3（03L-q01・03L-q02・03L-q04）」。6 つ目からは … にする"""
+    return f"{len(ids)}（{'・'.join(ids[:5])}{' …' if len(ids) > 5 else ''}）"
 
 
 # ---------------------------------------------------------------- 書き出し
 
 
-def _question_out(rec: dict, chapters: list[str], model: dict, rows: dict) -> dict:
+def _question_out(rec: dict, model: dict, rows: dict) -> dict:
     q, h = rec["q"], rec["half"]
     prev, nxt = neighbors(model, q["sent"])
     unsure = bool(q["unsure"]) or any(b["unsure"] for b in q.get("blanks", []))
-    out = {"id": q["id"], "kind": q["kind"], "chapters": chapters, "sent": q["sent"], "prev": prev, "next": nxt,
+    out = {"id": q["id"], "kind": q["kind"], "chapters": rec["chapters"], "sent": q["sent"], "prev": prev, "next": nxt,
            "page": h["page"], "side": h["side"], "unsure": unsure, "related": rows.get(q["id"])}
     if q["kind"] == "fill":
         out["blanks"] = [{k: b[k] for k in ("k", "answer", "also", "unit")} for b in q["blanks"]]
@@ -211,13 +212,10 @@ def _question_out(rec: dict, chapters: list[str], model: dict, rows: dict) -> di
     return out
 
 
-def app_data(model: dict, shown: set[str], rows: dict) -> dict:
-    """アプリに渡すもの。問は出す章に 1 つでも入っていれば出し、章は出す章だけに絞る。文は問・前後・関連文の分だけ"""
-    questions = []
-    for rec in model["questions"]:
-        chapters = [c for c in rec["chapters"] if c in shown]
-        if chapters:
-            questions.append(_question_out(rec, chapters, model, rows))
+def app_data(model: dict, rows: dict, missing: dict[str, list[str]], show_all: bool) -> dict:
+    """アプリに渡すもの。問は関連文の行があるものだけ（show_all なら全部）。章は問が 1 つ以上ある章だけで、
+    状態は転記中（partial）か済み（complete）。文は問・前後・関連文の分だけ"""
+    questions = [_question_out(rec, model, rows) for rec in model["questions"] if show_all or rec["q"]["id"] in rows]
     need = {sid for q in questions for sid in (q["sent"], q["prev"], q["next"], (q["related"] or {}).get("sent")) if sid}
     sents = {}
     for sid in sorted(need):
@@ -225,8 +223,23 @@ def app_data(model: dict, shown: set[str], rows: dict) -> dict:
         sents[sid] = {"head": at["s"]["head"], "text": at["s"]["text"], "page": at["half"]["page"], "side": at["half"]["side"]}
     refs = {ref for s in sents.values() for ref in MARKER_RE.findall(s["text"])}
     used = [c for c in CHAPTER_SLUGS if any(c in q["chapters"] for q in questions)]
-    return {"CHAPTERS": [{"slug": c, "name": CHAPTER_NAMES[c]} for c in used], "SENTS": sents,
+    return {"CHAPTERS": [{"slug": c, "name": CHAPTER_NAMES[c]} for c in used],
+            "CHAPTER_STATUS": {c: "partial" if missing[c] else "complete" for c in used}, "SENTS": sents,
             "ANSWERS": {ref: model["answers"][ref] for ref in sorted(refs)}, "QUESTIONS": questions}
+
+
+def report(model: dict, rows: dict, data: dict, missing: dict[str, list[str]], show_all: bool) -> None:
+    """標準出力に、転記中の章と、関連文の行が無いので出さない問（問の主の章ごと）を出す"""
+    for slug, state in data["CHAPTER_STATUS"].items():
+        if state == "partial":
+            print(f"転記中の章: {slug} {CHAPTER_NAMES[slug]} — 転記していない半面 {_some(missing[slug])}")
+    held: dict[str, list[str]] = {}
+    for rec in model["questions"]:
+        if rec["q"]["id"] not in rows:
+            held.setdefault(rec["primary"], []).append(rec["q"]["id"])
+    for slug in (c for c in CHAPTER_SLUGS if c in held):
+        label = "--all で出した問" if show_all else "出さない問"
+        print(f"{label}: {slug} {CHAPTER_NAMES[slug]} — 関連文の行が無い問 {_some(held[slug])}")
 
 
 def _js_value(value) -> str:
@@ -279,7 +292,7 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
     parser.add_argument("--out-js", type=Path, default=REPO_ROOT / "docs" / "questions.js")
     parser.add_argument("--review", type=Path, default=REPO_ROOT / "data" / "review.md")
     parser.add_argument("--partial", action="store_true", help="34 ページがそろっていなくても通す")
-    parser.add_argument("--all", action="store_true", help="手元確認用。そろっていない章も出す（--partial を含む）")
+    parser.add_argument("--all", action="store_true", help="手元確認用。関連文の行が無い問も出す（--partial を含む）")
     parser.add_argument("--pages", help="読むページ（例: 1-6）。省くと全部")
     return parser.parse_args(argv)
 
@@ -325,25 +338,23 @@ def main(argv: list[str] | None = None) -> int:
     model, rows, unchecked, errors = load(args, wanted)
     if errors:
         return fail(errors)
-    status = chapter_status(model, model["page_map"], rows)
-    shown = set(status) if args.all else {c for c, why in status.items() if why is None}
-    data = app_data(model, shown, rows)
+    missing = missing_halves(model, model["page_map"])
+    data = app_data(model, rows, missing, args.all)
     review, counts = render_review(model, rows)
     for x in vanished_ids(args.out_js, {q["id"] for q in data["QUESTIONS"]}, wanted):
         print(f"警告: 前回の {args.out_js.name} にあった問 {x} が無くなった（その ID の記録は使われなくなる）", file=sys.stderr)
     for qid in sorted(unchecked):
         print(f"警告: {qid} の関連文は読み込んでいないページの文なので確かめていない（今回は出さない）", file=sys.stderr)
-    for slug, why in status.items():
-        if why and slug not in shown:
-            print(f"出さない章: {slug} {CHAPTER_NAMES[slug]} — {why}")
+    report(model, rows, data, missing, args.all)
     if args.all:
-        print("注意: --all はそろっていない章も出す。この docs/questions.js はコミットしない", file=sys.stderr)
+        print("注意: --all は関連文の行が無い問も出す。この docs/questions.js はコミットしない", file=sys.stderr)
     try:
         write_outputs([(args.out_js, to_js(data)), (args.review, review)])
     except OSError as exc:
         return fail([f"書き出しに失敗した: {exc}"])
+    partial = sum(s == "partial" for s in data["CHAPTER_STATUS"].values())
     print(f"{len(model['halves'])} 半面・問 {len(model['questions'])}（アプリに入れた問 {len(data['QUESTIONS'])}・"
-          f"章 {len(data['CHAPTERS'])}）・{counts} を書き出した: {args.out_js} / {args.review}")
+          f"章 {len(data['CHAPTERS'])}・うち転記中 {partial}）・{counts} を書き出した: {args.out_js} / {args.review}")
     return 0
 
 

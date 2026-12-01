@@ -1,0 +1,43 @@
+{
+  "page": 2,
+  "halves": {
+    "R": {
+      "sents": [
+        {"id": "02R-s01", "head": "〈16〜20：糖尿病〉", "src": "print", "ink": "black", "text": "16. 糖尿病では食事の時間とインスリン投与のタイミングを一定にすることが重要である。", "red": [], "chapter": "s14"},
+        {"id": "02R-s02", "head": "〈16〜20：糖尿病〉", "src": "print", "ink": "black", "text": "17. 糖尿病では、食物繊維を全く含まない食事が勧められる。", "red": [], "chapter": "s14"},
+        {"id": "02R-s03", "head": "〈16〜20：糖尿病〉", "src": "print", "ink": "black", "text": "18. ネコの糖尿病では、高タンパク・低炭水化物食が有効な場合がある。", "red": [], "chapter": "s14"},
+        {"id": "02R-s04", "head": "〈16〜20：糖尿病〉", "src": "print", "ink": "black", "text": "19. 犬の糖尿病では、急激な血糖変動を避けるために一定量の炭水化物を含む食事がよい。", "red": [], "chapter": "s14"},
+        {"id": "02R-s05", "head": "〈16〜20：糖尿病〉", "src": "print", "ink": "black", "text": "20. 糖尿病ではおやつや間食を多く与えると血糖管理がしやすくなる。", "red": [], "chapter": "s14"},
+        {"id": "02R-s06", "head": "〈21〜25：消化器疾患〉", "src": "print", "ink": "black", "text": "21. 急性胃腸炎では、絶食よりも少量ずつの水分補給が優先される。", "red": [], "chapter": "s15"},
+        {"id": "02R-s07", "head": "〈21〜25：消化器疾患〉", "src": "print", "ink": "black", "text": "22. 慢性下痢では、高脂肪食が消化を助ける。", "red": [], "chapter": "s15"},
+        {"id": "02R-s08", "head": "〈21〜25：消化器疾患〉", "src": "print", "ink": "black", "text": "23. 消化器疾患では、炭水化物よりも消化しやすいタンパク源を選ぶことが大切。", "red": [], "chapter": "s15"},
+        {"id": "02R-s09", "head": "〈21〜25：消化器疾患〉", "src": "print", "ink": "black", "text": "24. 膵外分泌不全では、脂肪を増やすことで消化吸収を改善できる。", "red": [], "chapter": "s15"},
+        {"id": "02R-s10", "head": "〈21〜25：消化器疾患〉", "src": "print", "ink": "black", "text": "25. 膵外分泌不全では、酵素補給と低脂肪食が基本である。", "red": [], "chapter": "s15"},
+        {"id": "02R-s11", "head": "〈26〜30：肥満・その他〉", "src": "print", "ink": "black", "text": "26. 肥満の主な原因は、摂取エネルギーが消費エネルギーを上回ること。", "red": [], "chapter": "s12"},
+        {"id": "02R-s12", "head": "〈26〜30：肥満・その他〉", "src": "print", "ink": "black", "text": "27. 減量期には、タンパク質を極端に減らすのが望ましい。", "red": [], "chapter": "s12"},
+        {"id": "02R-s13", "head": "〈26〜30：肥満・その他〉", "src": "print", "ink": "black", "text": "28. 減量用フードは、低脂肪・高繊維で満腹感を得やすくしてある。", "red": [], "chapter": "s12"},
+        {"id": "02R-s14", "head": "〈26〜30：肥満・その他〉", "src": "print", "ink": "black", "text": "29. 肥満動物の減量は、1週間で体重の10%減を目標にする。", "red": [], "chapter": "s12"},
+        {"id": "02R-s15", "head": "〈26〜30：肥満・その他〉", "src": "print", "ink": "black", "text": "30. 栄養管理は疾患治療の補助ではなく、治療そのものの一部と考えるべきである。", "red": [], "chapter": "s12"}
+      ],
+      "questions": [
+        {"kind": "tf", "id": "02R-q01", "sent": "02R-s01", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q02", "sent": "02R-s02", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "02R-q03", "sent": "02R-s03", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q04", "sent": "02R-s04", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q05", "sent": "02R-s05", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "02R-q06", "sent": "02R-s06", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q07", "sent": "02R-s07", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "02R-q08", "sent": "02R-s08", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q09", "sent": "02R-s09", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "02R-q10", "sent": "02R-s10", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q11", "sent": "02R-s11", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q12", "sent": "02R-s12", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "02R-q13", "sent": "02R-s13", "answer": true, "unsure": null},
+        {"kind": "tf", "id": "02R-q14", "sent": "02R-s14", "answer": false, "unsure": null},
+        {"kind": "tf", "id": "02R-q15", "sent": "02R-s15", "answer": true, "unsure": null}
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}
