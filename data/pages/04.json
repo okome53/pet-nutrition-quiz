@@ -38,7 +38,7 @@
                     {"k": 2, "answer": "免疫", "also": ["めんえき"], "unit": null, "src": "paren", "unsure": null},
                     {"k": 3, "answer": "栄養素と酸素の輸送", "also": ["えいようそとさんそのゆそう"], "unit": null, "src": "paren", "unsure": null}],
          "extra": [{"group": 1, "answer": "体液浸透圧", "also": ["たいえきしんとうあつ"], "src": "hand", "unsure": null},
-                   {"group": 1, "answer": "酸塩基平衡", "also": ["さんえんきへいこう"], "src": "hand", "unsure": null}]},
+                   {"group": 1, "answer": "酸塩基平衡", "also": ["さんえんきへいこう"], "src": "hand", "unsure": "3 文字目は「差」にも見える。盲読も「基」と読み、語として成り立つので「基」を選んだ。PDF 9 ページ右のスライド 17 にも同じ 2 語の書き込みがある"}]},
         {"kind": "fill", "id": "04R-q04", "sent": "04R-s06", "groups": [], "unsure": null,
          "blanks": [{"k": 1, "answer": "精子", "also": ["せいし"], "unit": null, "src": "paren", "unsure": null}]},
         {"kind": "fill", "id": "04R-q05", "sent": "04R-s07", "groups": [], "unsure": null,

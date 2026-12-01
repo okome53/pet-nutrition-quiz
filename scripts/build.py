@@ -28,7 +28,7 @@ from pathlib import Path
 
 import doubled
 from common import CHAPTER_NAMES, CHAPTER_SLUGS, PAGE_COUNT, normalize, parse_pages
-from context import context
+from context import MAX_CONTEXT, context, dropped
 from review import render_review
 from shapes import is_text, key_errors
 from validate import MARKER_RE, QUESTION_ID_RE, SENT_ID_RE, check_page, check_page_map, content_sides, filled
@@ -223,7 +223,7 @@ def app_data(model: dict, rows: dict, missing: dict[str, list[str]], show_all: b
 
 
 def report(model: dict, rows: dict, data: dict, missing: dict[str, list[str]], show_all: bool) -> None:
-    """標準出力に、転記中の章と、関連文の行が無いので出さない問（問の主の章ごと）を出す"""
+    """標準出力に、転記中の章と、関連文の行が無いので出さない問（問の主の章ごと）と、前後の文を MAX_CONTEXT 文で切った問を出す"""
     for slug, state in data["CHAPTER_STATUS"].items():
         if state == "partial":
             print(f"転記中の章: {slug} {CHAPTER_NAMES[slug]} — 転記していない半面 {_some(missing[slug])}")
@@ -234,6 +234,8 @@ def report(model: dict, rows: dict, data: dict, missing: dict[str, list[str]], s
     for slug in (c for c in CHAPTER_SLUGS if c in held):
         label = "--all で出した問" if show_all else "出さない問"
         print(f"{label}: {slug} {CHAPTER_NAMES[slug]} — 関連文の行が無い問 {_some(held[slug])}")
+    cut = [rec["q"]["id"] for rec in model["questions"] if dropped(model, rec["q"])]
+    print(f"前後の文を {MAX_CONTEXT} 文で切った問: {_some(cut) if cut else 'なし'}")
 
 
 def _js_value(value) -> str:

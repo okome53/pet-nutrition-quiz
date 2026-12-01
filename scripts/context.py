@@ -75,3 +75,11 @@ def context(model: dict, q: dict) -> tuple[list[str], list[str]]:
     sents = at["half"]["sents"]
     before, after = nearest(unit(sents, at["i"], at["half"]["entry"]["chapter"]), at["i"])
     return [sents[j]["id"] for j in before], [sents[j]["id"] for j in after]
+
+
+def dropped(model: dict, q: dict) -> int:
+    """まとまりが長く、MAX_CONTEXT 文で切ったときに出さなかった文の数（括弧の問でない・切らなかったなら 0）"""
+    if q["kind"] != "fill":
+        return 0
+    at = model["sents"][q["sent"]]
+    return max(0, len(unit(at["half"]["sents"], at["i"], at["half"]["entry"]["chapter"])) - 1 - MAX_CONTEXT)

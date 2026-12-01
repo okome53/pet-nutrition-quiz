@@ -11,6 +11,7 @@ from pathlib import Path
 
 import pytest
 
+from common import normalize
 from conftest import DOCS, run_js
 
 CORE_PATH = DOCS / "core.js"
@@ -92,6 +93,7 @@ def test_04r_q03_any_three_of_five(tmp_path: Path, real_build: dict) -> None:
     q = next(q for q in real_build["QUESTIONS"] if q["id"] == "04R-q03")
     assert q["groups"] == [[1, 2, 3]] and [x["answer"] for x in q["extra"]] == TAMPAKU_ALL[3:]
     assert [x["also"] for x in q["extra"]] == [["たいえきしんとうあつ"], ["さんえんきへいこう"]]
+    assert q["unsure"] is True   # 「酸塩基平衡」の 3 文字目の読み（要確認）が、解説の「要確認」の札になる
     tries = [list(p) for c in combinations(TAMPAKU_ALL, 3) for p in permutations(c)]
     got = run_core(tmp_path, f"""(() => {{ const q = {js(q)};
       return [{js(tries)}.map(a => gradeQuestion(q, a).ok),
@@ -115,6 +117,46 @@ FORMS = js({"kind": "fill", "blanks": FILL["blanks"]})
 ])
 def test_mask_answers(tmp_path: Path, text: str, want: list) -> None:
     assert run_core(tmp_path, f"maskAnswers({js(text)}, answerForms({FORMS}))") == want
+
+
+@pytest.mark.parametrize("text", ["水溶性はB 群", "水溶性はB\u3000 \u3000 群"])   # 2 つ目は「B」から「群」まで 6 文字
+def test_mask_answers_finds_spaced_short_answers(tmp_path: Path, text: str) -> None:
+    """別表記の無い短い答え（B群）が、前後の文に空白を挟んで書かれていても伏せる（探す範囲の端: 答えの長さの 2 倍＋2 文字）"""
+    q = {"kind": "fill", "blanks": [{"k": 1, "answer": "B群", "also": [], "unit": None}]}
+    assert run_core(tmp_path, f"maskAnswers({js(text)}, answerForms({js(q)}))") == [{"t": "text", "s": "水溶性は"}, {"t": "mask"}]
+
+
+def test_context_parts_hide_group_extra(tmp_path: Path) -> None:
+    """組の追加の正解（extra）も今の問の答えなので、前後の文に入っていれば伏せる"""
+    q = {"kind": "fill", "groups": [[1, 2]], "blanks": [{"k": 1, "answer": "代謝", "also": [], "unit": None},
+                                                       {"k": 2, "answer": "免疫", "also": [], "unit": None}],
+         "extra": [{"group": 1, "answer": "体液浸透圧", "also": ["たいえきしんとうあつ"]}]}
+    got = run_core(tmp_path, f"contextParts('役割は体液浸透圧の維持', {{}}, answerForms({js(q)}))")
+    assert got == [{"t": "text", "s": "役割は"}, {"t": "mask"}, {"t": "text", "s": "の維持"}]
+
+
+def test_real_data_context_leaves_no_current_answer(tmp_path: Path, real_build: dict) -> None:
+    """実データの全問: 解く画面の前後の文（伏せた後）に、今の問の答えの形が残っていない。
+    残してよいのは数の一部（すぐ前かすぐ後が数字）だけ"""
+    got = run_core(tmp_path, f"""(() => {{ const D = {js(real_build)};
+      return D.QUESTIONS.filter(q => q.kind === 'fill').map(q => [q.id, answerForms(q),
+        q.before.concat(q.after).map(sid => contextParts(D.SENTS[sid].text, D.ANSWERS, answerForms(q))
+          .map(p => (p.t === 'mask' ? '\u0000' : p.s)).join(''))]); }})()""")
+    left = []
+    for qid, forms, texts in got:
+        for text in texts:
+            norm = normalize(text)
+            for form in set(forms):
+                at = norm.find(form)
+                while form and at >= 0:
+                    end = at + len(form)
+                    in_number = (form[0].isdigit() and at > 0 and norm[at - 1].isdigit()) or \
+                        (form[-1].isdigit() and end < len(norm) and norm[end].isdigit())
+                    if not in_number:
+                        left.append((qid, form, text))
+                    at = norm.find(form, at + 1)
+    assert sum(len(texts) for _, _, texts in got) > 30   # 前後の文のある問が実データにそろっていること
+    assert left == []
 
 
 def test_context_parts_fill_other_blanks_and_hide_the_current_answers(tmp_path: Path) -> None:

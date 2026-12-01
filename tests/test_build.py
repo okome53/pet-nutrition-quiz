@@ -68,6 +68,16 @@ def test_partial_chapters_are_reported(sample, capsys) -> None:
     out = capsys.readouterr().out
     assert "転記中の章: s1 栄養と栄養素 — 転記していない半面 1（04R）" in out
     assert "章 5・うち転記中 1" in out and "出さない問" not in out
+    assert "前後の文を 7 文で切った問: なし" in out
+
+
+def test_long_context_is_cut_and_reported(sample, capsys) -> None:
+    """同じ見出しの文が 9 つあると、括弧の問の前後の文は近い順に 7 文で切り、切った問を標準出力に出す"""
+    edit_page(sample, "03", lambda d: [s.update(head="＊ドライフード") for s in half3(d)["sents"]])
+    assert build.main(build_args(sample, "--partial")) == 0
+    assert "前後の文を 7 文で切った問: 5（03L-q01・03L-q02・03L-q03・03L-q04・03L-q05）" in capsys.readouterr().out
+    q = next(q for q in read_questions_js(sample["js"])["QUESTIONS"] if q["id"] == "03L-q01")
+    assert (q["before"], q["after"]) == (["03L-s01"], [f"03L-s0{i}" for i in range(3, 9)])
 
 
 @pytest.mark.parametrize(("half", "entry", "status"), [
@@ -134,6 +144,8 @@ def sents_of(*rows: tuple) -> list[dict]:
     ([(None, "表題"), (None, "計算 1"), (None, "計算 2"), (None, "係数の表"), ("＊次", "別の節"), (None, "計算 3")], 1, [0, 1, 2, 3]),
     ([("＊組", "a"), (None, "3つ答えよう"), (None, "雄の精巣について。", "s10"), ("＊雄の精巣について。", "b", "s10")], 1, [1]),
     ([(None, "3つ答えよう"), (None, "雄の精巣について。"), ("＊雄の精巣について。", "b")], 0, [0]),
+    # 見出しの文が無く、章だけが変わる所でも切る
+    ([(None, "3つ答えよう"), (None, "別の章の問", "s10"), ("＊次", "c")], 0, [0]),
 ])
 def test_context_unit(rows: list, i: int, want: list[int]) -> None:
     assert context.unit(sents_of(*rows), i, "s6") == want
@@ -330,6 +342,7 @@ def test_group_extra_is_output_and_listed(sample) -> None:
 @pytest.mark.parametrize(("slug", "row", "message"), [
     ("s17", {"01L-q01": {"sent": "01L-s04", "via": "タンパク質"}}, "同じ PDF ページ"),
     ("s17", {"01L-q01": {"sent": "01L-s02", "via": "タンパク質"}}, "問の文・前後の文"),
+    ("s6", {"03L-q01": {"sent": "03L-s03", "via": "ドライ"}}, "関連文 03L-s03 は問の文・前後の文"),   # 括弧の問の前後の文
     ("s17", {"01L-q01": {"sent": "03L-s05", "via": "脂質"}}, "問の文 01L-s02 に入っていない"),
     ("s17", {"01L-q01": {"sent": "03L-s05", "via": "質"}}, "2 文字以上"),
     ("s17", {"01L-q01": {"sent": "12R-s01", "via": "タンパク質"}}, "そのページがまだ転記されていない"),
@@ -378,3 +391,6 @@ def test_real_data_builds_partially(tmp_path: Path) -> None:
     """data/pages と data/related の今の中身が検査を通る（書き出しは一時フォルダへ）"""
     code = build.main(["--partial", "--out-js", str(tmp_path / "q.js"), "--review", str(tmp_path / "r.md")])
     assert code == 0
+    # 04R-q03 の追加の正解「酸塩基平衡」の読みの迷いは、review.md の「要確認」に出る
+    unsure = (tmp_path / "r.md").read_text(encoding="utf-8").split("## 要確認")[1].split("\n## ")[0]
+    assert "`04R-q03` ①②③ の追加の正解（手書き）「酸塩基平衡」" in unsure and "「差」にも見える" in unsure
