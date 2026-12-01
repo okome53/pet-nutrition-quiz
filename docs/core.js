@@ -98,7 +98,23 @@ function isAnswered(q, answer) {
   return typeof answer === 'string' && q.choices.some(c => c.k === answer);
 }
 
-/* fill の採点（欄ごと）。順不同の組は組の中で入れ替えても ○。同じ答えを 2 つの欄に入れても ○ は 1 つ */
+/* 順不同の組の当てはめ。given は欄ごとの入力（normalize 済み）、cands は候補ごとの認める形。
+   1 つの候補は 1 つの欄にしか当てず、入力と候補の対応が最大になるように当てる（前から順に当てて取りこぼさないよう、
+   先に当てた欄を別の候補へ付け替えられるか探す）。返すのは欄ごとの ○× */
+function matchGroup(given, cands) {
+  const owner = cands.map(() => -1);
+  const place = (i, seen) => cands.some((forms, c) => {
+    if (seen[c] || !forms.includes(given[i])) return false;
+    seen[c] = true;
+    if (owner[c] >= 0 && !place(owner[c], seen)) return false;
+    owner[c] = i;
+    return true;
+  });
+  return given.map((g, i) => g !== '' && place(i, cands.map(() => false)));
+}
+
+/* fill の採点（欄ごと）。順不同の組は組の中で入れ替えても ○。組の追加の正解（extra）も組の候補に入る。
+   同じ答えを 2 つの欄に入れても ○ は 1 つ */
 function gradeFill(q, inputs) {
   const given = q.blanks.map((b, i) => normalize(Array.isArray(inputs) ? inputs[i] : ''));
   const res = q.blanks.map((b, i) => ({ k: b.k, ok: false, empty: given[i] === '', accepted: false }));
@@ -106,19 +122,76 @@ function gradeFill(q, inputs) {
   q.blanks.forEach((b, i) => {
     if (!grouped.has(b.k) && !res[i].empty) res[i].ok = acceptedOf(b).includes(given[i]);
   });
-  for (const g of q.groups || []) {
+  (q.groups || []).forEach((g, gi) => {
     const idx = g.map(k => q.blanks.findIndex(b => b.k === k));
-    const left = idx.map(i => acceptedOf(q.blanks[i]));
-    idx.forEach((i, pos) => {
-      if (res[i].empty) return;
-      /* まず自分の位置の答え、無ければ組のまだ使っていない答えから探す */
-      const at = left[pos] && left[pos].includes(given[i]) ? pos : left.findIndex(acc => acc && acc.includes(given[i]));
-      if (at < 0) return;
-      left[at] = null;
-      res[i].ok = true;
-    });
-  }
+    const cands = idx.map(i => acceptedOf(q.blanks[i])).concat(extrasOf(q, gi + 1).map(acceptedOf));
+    matchGroup(idx.map(i => given[i]), cands).forEach((ok, pos) => { res[idx[pos]].ok = ok; });
+  });
   return res;
+}
+
+/* 組（groups の番号。1 から）の追加の正解 */
+function extrasOf(q, group) {
+  return (q.extra || []).filter(x => x.group === group);
+}
+
+/* 組の追加の正解がある組の説明（解説に出す）。「①②③ は順不同。次の 5 つのうち、どの 3 つを書いても正解: 代謝・…」 */
+function groupNotes(q) {
+  return (q.groups || []).map((g, gi) => {
+    const extra = extrasOf(q, gi + 1);
+    if (!extra.length) return null;
+    const all = g.map(k => q.blanks.find(b => b.k === k).answer).concat(extra.map(x => x.answer));
+    return `${g.map(k => circled(k)).join('')} は順不同。次の ${all.length} つのうち、どの ${g.length} つを書いても正解: ${all.join('・')}`;
+  }).filter(Boolean);
+}
+
+/* 今の問の答えとして認める形（normalize 済み）。前後の文で伏せる語 */
+function answerForms(q) {
+  return q.kind === 'fill' ? q.blanks.concat(q.extra || []).flatMap(acceptedOf) : [];
+}
+
+/* 前後の文で text[i] から始まる、今の問の答え（forms）の終わりの位置。無ければ i。
+   一番長いものを選び、末尾の句点・空白は伏せない。数の一部（すぐ前・すぐ後が数字）は伏せない（「16」の中の「6」） */
+function maskEnd(text, i, forms, longest) {
+  if (normalize(text[i]) === '' || (/\d/.test(normalize(text[i])) && i > 0 && /\d/.test(normalize(text[i - 1])))) return i;
+  /* 元の文字数は normalize の後と違いうる（空白・3 桁区切りで長く、「㎏」などで短く）ので、長めの範囲から探す */
+  // SIMPLIFIED(2026-12-02): 探すのは答えの長さの 2 倍＋2 文字まで（語の中の空白・区切りが答えの長さを超えると伏せ漏れる） — 引き上げ条件: 伏せ漏れが 1 件でも見つかったら、normalize が元の文字の位置の対応を返す形にして一度で探す
+  for (let j = Math.min(text.length, i + longest * 2 + 2); j > i; j--) {
+    const form = normalize(text.slice(i, j));
+    if (!forms.has(form)) continue;
+    while (j - 1 > i && normalize(text.slice(i, j - 1)) === form) j -= 1;
+    const digitAfter = j < text.length && /\d$/.test(form) && /\d/.test(normalize(text[j]));
+    if (!digitAfter) return j;
+  }
+  return i;
+}
+
+/* 前後の文の、今の問の答えを伏せた並び: [{t:'text', s}, {t:'mask'}] */
+function maskAnswers(text, forms) {
+  const src = String(text);
+  const want = new Set(forms.filter(f => f !== ''));
+  const longest = Math.max(0, ...Array.from(want, f => f.length));
+  const out = [];
+  let plain = '';
+  for (let i = 0; i < src.length;) {
+    const end = want.size ? maskEnd(src, i, want, longest) : i;
+    if (end > i) {
+      if (plain) out.push({ t: 'text', s: plain });
+      out.push({ t: 'mask' });
+      plain = '';
+      i = end;
+    } else {
+      plain += src[i];
+      i += 1;
+    }
+  }
+  if (plain) out.push({ t: 'text', s: plain });
+  return out;
+}
+
+/* 解く画面の前後の文: ほかの問の空欄を答えで埋めた全文から、今の問の答え（forms）を伏せる */
+function contextParts(text, answers, forms) {
+  return maskAnswers(fillParts(text, answers, null).map(p => p.s).join(''), forms);
 }
 
 /* 1 問の採点。blanks は欄ごとの ○×（○× と選択問題は 1 つ）。empty は未入力の欄があるか */
@@ -274,8 +347,8 @@ function isCommitEnter(ev) {
 if (typeof module !== 'undefined') {
   module.exports = {
     TEST_SIZES, FILTERS, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
-    emptyAnswer, isAnswered, gradeFill, gradeQuestion, gradeTest, isQuestionOk, acceptBlank, isRecordOk, splitRecords,
-    isWrong, recordAnswer, overrideRecord, withRecord, stats, chapterStats, testPool, buildTest, normalizeSettings,
-    isCommitEnter,
+    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, maskAnswers, contextParts,
+    gradeQuestion, gradeTest, isQuestionOk, acceptBlank, isRecordOk, splitRecords, isWrong, recordAnswer, overrideRecord,
+    withRecord, stats, chapterStats, testPool, buildTest, normalizeSettings, isCommitEnter,
   };
 }

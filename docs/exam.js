@@ -47,7 +47,7 @@ function renderTest() {
   const q = app.qById.get(t.ids[t.index]);
   const heading = focusable(el('h2', 'q-no', `問 ${t.index + 1}`));
   const card = el('article', 'card');
-  card.append(heading, el('p', 'q-meta', chapterNames(q)), renderSentence(q.sent, q.id, false));
+  card.append(heading, el('p', 'q-meta', chapterNames(q)), renderPassage(q, true));
   card.appendChild(q.kind === 'fill' ? renderFields(q) : renderPicks(q));
   t.progress = el('p', 'progress', progressText());
   const nav = el('div', 'button-row');
@@ -61,18 +61,43 @@ function renderTest() {
   return heading;
 }
 
-/* 文。解答中は空欄を ①② の枠で、解説では答えを埋めて出す（own の問の答えは <mark> で強調） */
-function renderSentence(sid, ownId, filled) {
+/* 文の本体。parts は segments・fillParts・contextParts の並び（空欄は ①② の枠、伏せた答えは ＿＿＿、今の問の答えは <mark>） */
+function textLine(parts, cls) {
+  const p = el('p', cls);
+  for (const part of parts) {
+    if (part.t === 'text') p.appendChild(document.createTextNode(part.s));
+    else if (part.t === 'blank') p.appendChild(el('span', 'slot', circled(part.k)));
+    else if (part.t === 'mask') p.appendChild(el('span', 'masked', '＿＿＿'));
+    else p.appendChild(part.own ? el('mark', null, part.s) : el('span', 'filled', part.s));
+  }
+  return p;
+}
+
+/* 1 つの文を答えで埋めて出す（補足の関連文） */
+function renderSentence(sid) {
   const s = SENTS[sid];
   const box = el('div', 'sentence');
   if (s.head) box.appendChild(el('p', 'sent-head', s.head));
-  const p = el('p', 'sent-text');
-  for (const part of filled ? fillParts(s.text, ANSWERS, ownId) : segments(s.text)) {
-    if (part.t === 'text') p.appendChild(document.createTextNode(part.s));
-    else if (part.t === 'blank') p.appendChild(el('span', 'slot', circled(part.k)));
-    else p.appendChild(part.own ? el('mark', null, part.s) : el('span', 'filled', part.s));
-  }
-  box.appendChild(p);
+  box.appendChild(textLine(fillParts(s.text, ANSWERS, null), 'sent-text'));
+  return box;
+}
+
+/* 問の文と前後の文（build が選んだ同じ見出しのまとまり。見出しは上に 1 回だけ出す）。
+   解く画面（solving）: 前後の文は括弧の問だけに出し、ほかの問の空欄を埋めた全文から今の問の答えを伏せる。問の文は空欄を枠で出す
+   （前後の文があれば問の文全体も枠で囲む。app.css の .card .has-ctx）。
+   解説: どの文も答えで埋め、今の問の答えを <mark> で強調する。前後の文の範囲は解く画面と同じ（○× と選択問題はすぐ前とすぐ後） */
+function renderPassage(q, solving) {
+  const before = solving && q.kind !== 'fill' ? [] : q.before;
+  const after = solving && q.kind !== 'fill' ? [] : q.after;
+  const box = el('div', `sentence passage${before.length + after.length ? ' has-ctx' : ''}`);
+  if (SENTS[q.sent].head) box.appendChild(el('p', 'sent-head', SENTS[q.sent].head));
+  const forms = answerForms(q);
+  const ctx = sid => textLine(solving ? contextParts(SENTS[sid].text, ANSWERS, forms)
+    : fillParts(SENTS[sid].text, ANSWERS, null), 'sent-text is-ctx');
+  before.forEach(sid => box.appendChild(ctx(sid)));
+  const own = SENTS[q.sent].text;
+  box.appendChild(textLine(solving ? segments(own) : fillParts(own, ANSWERS, q.id), 'sent-text is-own'));
+  after.forEach(sid => box.appendChild(ctx(sid)));
   return box;
 }
 
@@ -233,21 +258,20 @@ function renderScoreItem(i) {
   item.appendChild(focusable(el('h3', 'result-head', `${i + 1} 問目　${ok ? '○ 正解' : '× 不正解'}`)));
   if (q.unsure) item.appendChild(el('p', 'badge-unsure', '要確認（読みに自信がない答えです。原本で確かめてください）'));
   item.appendChild(el('p', 'q-meta', chapterNames(q)));
-  if (q.kind === 'fill') item.appendChild(renderBlankResults(q, r, i));
-  else {
+  if (q.kind === 'fill') {
+    for (const note of groupNotes(q)) item.appendChild(el('p', 'group-note', note));
+    item.appendChild(renderBlankResults(q, r, i));
+  } else {
     const given = t.answers[i] === null ? '未入力' : answerLabel(Object.assign({}, q, { answer: t.answers[i] }));
     item.appendChild(el('p', 'your-answer', `あなたの答え: ${given} ／ 正解: ${answerLabel(q)}`));
   }
   const expl = el('div', 'expl');
-  for (const [sid, own] of [[q.prev, false], [q.sent, true], [q.next, false]]) {
-    if (sid) expl.appendChild(renderSentence(sid, own ? q.id : null, true)).classList.add(own ? 'is-own' : 'is-ctx');
-  }
-  expl.appendChild(el('p', 'where', whereLabel(q.page, q.side)));
+  expl.append(renderPassage(q, false), el('p', 'where', whereLabel(q.page, q.side)));
   item.appendChild(expl);
   if (q.related && SENTS[q.related.sent]) {
     const rel = SENTS[q.related.sent];
     const box = el('aside', 'related');
-    box.append(el('p', 'related-head', `補足（${whereLabel(rel.page, rel.side)}）`), renderSentence(q.related.sent, null, true));
+    box.append(el('p', 'related-head', `補足（${whereLabel(rel.page, rel.side)}）`), renderSentence(q.related.sent));
     item.appendChild(box);
   }
   return item;
@@ -262,10 +286,7 @@ function renderBlankResults(q, r, i) {
     const li = el('li', `blank-result ${res.ok || res.accepted ? 'is-ok' : 'is-ng'}`);
     const mark = res.ok ? '○' : res.accepted ? '○（合っていた）' : '×';
     li.appendChild(el('p', null, `${circled(b.k)} ${mark}　あなたの答え: ${res.empty ? '未入力' : given}`));
-    if (!res.ok) {
-      const alt = b.also.length ? `（別の書き方: ${b.also.join('・')}）` : '';
-      li.appendChild(el('p', 'correct', `正解: ${b.answer}${b.unit ? `（${b.unit}）` : ''}${alt}`));
-    }
+    if (!res.ok) li.appendChild(el('p', 'correct', correctText(q, b)));
     if (!res.ok && !res.empty) {
       li.appendChild(button(res.accepted ? 'ghost' : 'accept', res.accepted ? '取り消す' : '合っていた',
         () => onAccept(i, b.k, !res.accepted)));
@@ -273,6 +294,14 @@ function renderBlankResults(q, r, i) {
     list.appendChild(li);
   });
   return list;
+}
+
+/* × の欄の正解。組の追加の正解がある組の欄は、上の説明（groupNotes）の候補を指す */
+function correctText(q, b) {
+  const gi = (q.groups || []).findIndex(g => g.includes(b.k));
+  if (gi >= 0 && extrasOf(q, gi + 1).length) return '正解: 上の候補のうち、ほかの欄に書いていないもの';
+  const alt = b.also.length ? `（別の書き方: ${b.also.join('・')}）` : '';
+  return `正解: ${b.answer}${b.unit ? `（${b.unit}）` : ''}${alt}`;
 }
 
 /* 「合っていた」・「取り消す」。全欄 ○ になれば記録を ○ にし（解いた回数は増やさない）、戻れば採点直後の記録に戻す */

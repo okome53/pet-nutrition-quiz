@@ -36,7 +36,9 @@
         {"kind": "fill", "id": "04R-q03", "sent": "04R-s04", "groups": [[1, 2, 3]], "unsure": null,
          "blanks": [{"k": 1, "answer": "代謝", "also": ["たいしゃ"], "unit": null, "src": "paren", "unsure": null},
                     {"k": 2, "answer": "免疫", "also": ["めんえき"], "unit": null, "src": "paren", "unsure": null},
-                    {"k": 3, "answer": "栄養素と酸素の輸送", "also": ["えいようそとさんそのゆそう"], "unit": null, "src": "paren", "unsure": null}]},
+                    {"k": 3, "answer": "栄養素と酸素の輸送", "also": ["えいようそとさんそのゆそう"], "unit": null, "src": "paren", "unsure": null}],
+         "extra": [{"group": 1, "answer": "体液浸透圧", "also": ["たいえきしんとうあつ"], "src": "hand", "unsure": null},
+                   {"group": 1, "answer": "酸塩基平衡", "also": ["さんえんきへいこう"], "src": "hand", "unsure": null}]},
         {"kind": "fill", "id": "04R-q04", "sent": "04R-s06", "groups": [], "unsure": null,
          "blanks": [{"k": 1, "answer": "精子", "also": ["せいし"], "unit": null, "src": "paren", "unsure": null}]},
         {"kind": "fill", "id": "04R-q05", "sent": "04R-s07", "groups": [], "unsure": null,
@@ -66,7 +68,6 @@
       "hand_skipped": [
         {"near": "04R-s02", "text": "10個", "why": "イヌの列挙の右に書いた個数（手書きの下線つき）。列挙の空欄の数と同じなので問にしなかった"},
         {"near": "04R-s03", "text": "11個", "why": "ネコの行の右に書いた個数（手書きの下線つき）。答え（イヌの必須アミノ酸＋タウリン）から分かるので問にしなかった"},
-        {"near": "04R-s04", "text": "体液浸透圧・酸塩基平衡", "why": "「タンパク質の役割」に波線を引き、矢印で結んだ括弧書きの書き足し。答えの 3 行（3つ答えよう）の外なので問にしなかった。「基」は「差」にも見える。PDF 9 ページ右のスライド 17 にも同じ 2 語の書き込みがある"},
         {"near": "04R-s15", "text": "など", "why": "列挙の終わりの書き添え（答えではない）"}
       ],
       "no_answer": []

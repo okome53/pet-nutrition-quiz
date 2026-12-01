@@ -95,6 +95,15 @@ legend { font-weight: 700; padding: 0 .35rem; }
 .sentence { margin-bottom: 1rem; }
 .sent-head { font-weight: 700; color: var(--muted); font-size: .9375rem; margin-bottom: .25rem; }
 .sent-text { white-space: pre-line; font-size: 1.0625rem; }
+/* 問の文と前後の文（同じ見出しのまとまり）。前後の文は薄めの色、伏せた答えは ＿＿＿。
+   解く画面で前後の文があるときは、解く文を枠で囲む（色だけで区別しない） */
+.passage .sent-text { margin-bottom: .4rem; }
+.passage .sent-text:last-child { margin-bottom: 0; }
+.sent-text.is-ctx { color: var(--muted); font-size: 1rem; }
+.card .passage.has-ctx .sent-text.is-own {
+  margin: .5rem 0; padding: .4rem .6rem; border: 2px solid var(--accent); border-radius: 8px; background: var(--card);
+}
+.masked { color: var(--fg); font-weight: 700; }
 .slot {
   display: inline-block; min-width: 2.2em; margin: 0 .15em; padding: 0 .3em; text-align: center;
   border: 2px solid var(--accent); border-radius: 6px; color: var(--accent); font-weight: 700; line-height: 1.5;
@@ -149,11 +158,10 @@ input.answer:focus { border: 2px solid var(--accent); outline: none; }
 .blank-result.is-ng { background: var(--ng-soft); }
 .blank-result button { margin-top: .25rem; }
 .correct { font-weight: 700; }
+.group-note { font-weight: 700; padding: .4rem .6rem; border-radius: 8px; background: var(--accent-soft); }
 .your-answer { font-weight: 700; }
 .expl { border-top: 1px solid var(--line); padding-top: .75rem; }
 .expl .sentence { margin-bottom: .5rem; }
-.expl .is-ctx .sent-text { color: var(--muted); font-size: 1rem; }
-.expl .is-ctx + .is-own .sent-head, .expl .is-own + .is-ctx .sent-head { display: none; }
 mark { background: var(--mark); color: var(--fg); font-weight: 700; padding: 0 .15em; border-radius: 3px; }
 .where { color: var(--muted); font-size: .875rem; }
 .related {

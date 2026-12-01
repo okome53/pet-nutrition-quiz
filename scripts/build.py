@@ -28,6 +28,7 @@ from pathlib import Path
 
 import doubled
 from common import CHAPTER_NAMES, CHAPTER_SLUGS, PAGE_COUNT, normalize, parse_pages
+from context import context
 from review import render_review
 from shapes import is_text, key_errors
 from validate import MARKER_RE, QUESTION_ID_RE, SENT_ID_RE, check_page, check_page_map, content_sides, filled
@@ -118,15 +119,6 @@ def build_model(pages: list[tuple[str, object]], page_map: dict) -> tuple[dict, 
     return {"halves": halves, "sents": sents, "questions": questions, "answers": answers}, errors
 
 
-def neighbors(model: dict, sid: str) -> tuple[str | None, str | None]:
-    """同じ半面で、見出し（head）が同じ前後の文"""
-    at = model["sents"][sid]
-    half, i, head = at["half"], at["i"], at["s"]["head"]
-    prev = half["sents"][i - 1]["id"] if i > 0 and half["sents"][i - 1]["head"] == head else None
-    nxt = half["sents"][i + 1]["id"] if i + 1 < len(half["sents"]) and half["sents"][i + 1]["head"] == head else None
-    return prev, nxt
-
-
 def _check_row(where: str, rec: dict, row, model: dict, on_disk: set[int]) -> tuple[str | None, list[str]]:
     """関連文の 1 行。返すのは（"unchecked"＝読み込んでいないページの文なので確かめていない | None, 問題）"""
     errors = key_errors(where, row, {"sent", "via"})
@@ -140,7 +132,8 @@ def _check_row(where: str, rec: dict, row, model: dict, on_disk: set[int]) -> tu
         if int(sid[:2]) in on_disk:
             return "unchecked", []
         return None, [f"{where}: 関連文 {sid} が無い（そのページがまだ転記されていない）"]
-    if sid == own or sid in neighbors(model, own):
+    before, after = context(model, rec["q"])
+    if sid == own or sid in before + after:
         return None, [f"{where}: 関連文 {sid} は問の文・前後の文（解説に既に出る）なので指せない"]
     if int(sid[:2]) == rec["half"]["page"]:
         return None, [f"{where}: 関連文 {sid} は問と同じ PDF ページにある（別のページの文にする）"]
@@ -198,13 +191,14 @@ def _some(ids: list[str]) -> str:
 
 def _question_out(rec: dict, model: dict, rows: dict) -> dict:
     q, h = rec["q"], rec["half"]
-    prev, nxt = neighbors(model, q["sent"])
-    unsure = bool(q["unsure"]) or any(b["unsure"] for b in q.get("blanks", []))
-    out = {"id": q["id"], "kind": q["kind"], "chapters": rec["chapters"], "sent": q["sent"], "prev": prev, "next": nxt,
+    before, after = context(model, q)
+    unsure = bool(q["unsure"]) or any(x["unsure"] for x in [*q.get("blanks", []), *q.get("extra", [])])
+    out = {"id": q["id"], "kind": q["kind"], "chapters": rec["chapters"], "sent": q["sent"], "before": before, "after": after,
            "page": h["page"], "side": h["side"], "unsure": unsure, "related": rows.get(q["id"])}
     if q["kind"] == "fill":
         out["blanks"] = [{k: b[k] for k in ("k", "answer", "also", "unit")} for b in q["blanks"]]
         out["groups"] = q["groups"]
+        out["extra"] = [{k: x[k] for k in ("group", "answer", "also")} for x in q.get("extra", [])]
     elif q["kind"] == "choice":
         out.update(choices=q["choices"], answer=q["answer"])
     else:
@@ -214,9 +208,9 @@ def _question_out(rec: dict, model: dict, rows: dict) -> dict:
 
 def app_data(model: dict, rows: dict, missing: dict[str, list[str]], show_all: bool) -> dict:
     """アプリに渡すもの。問は関連文の行があるものだけ（show_all なら全部）。章は問が 1 つ以上ある章だけで、
-    状態は転記中（partial）か済み（complete）。文は問・前後・関連文の分だけ"""
+    状態は転記中（partial）か済み（complete）。文は問・前後の文・関連文の分だけ"""
     questions = [_question_out(rec, model, rows) for rec in model["questions"] if show_all or rec["q"]["id"] in rows]
-    need = {sid for q in questions for sid in (q["sent"], q["prev"], q["next"], (q["related"] or {}).get("sent")) if sid}
+    need = {sid for q in questions for sid in (q["sent"], *q["before"], *q["after"], (q["related"] or {}).get("sent")) if sid}
     sents = {}
     for sid in sorted(need):
         at = model["sents"][sid]

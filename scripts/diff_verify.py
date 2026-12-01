@@ -10,6 +10,7 @@
   選択は記号でも選択肢の文でもよい。○× は ○ 〇 × ✕ や true / false を読む
 - 赤字（red）・手書き（hand）の空欄は Claude が文の中から語を選ぶので、盲読の赤字・手書きの記録のどれかに、その答えが含まれていれば一致。
   含まれていない空欄だけを食い違いにする（盲読にだけある赤字・手書きは、問にしなかった語なので数だけ出す）
+- 順不同の組の追加の正解（extra）も、src が paren なら括弧と同じ並びで、red・hand なら赤字・手書きと同じやり方で突き合わせる
 """
 
 from __future__ import annotations
@@ -44,7 +45,7 @@ def tf_form(answer) -> str:
 
 
 def data_slots(half: dict) -> tuple[list[Slot], list[Slot]]:
-    """転記の半面を、（括弧・選択・○× の並び, 赤字・手書きの空欄）にする。文の順・空欄の順"""
+    """転記の半面を、（括弧・選択・○× の並び, 赤字・手書きの答え）にする。文の順・空欄の順（組の追加の正解は問の空欄の後）"""
     by_sent = {q["sent"]: q for q in half["questions"]}
     strict, loose = [], []
     for s in half["sents"]:
@@ -59,10 +60,16 @@ def data_slots(half: dict) -> tuple[list[Slot], list[Slot]]:
             strict.append(Slot(f"{q['id']}「{q['answer']} {t}」", {normalize(q["answer"]), normalize(t)}))
             continue
         own = {b["k"]: accepted_forms(b) for b in q["blanks"]}
-        peers = {k: set().union(*(own[x] for x in g)) for g in q["groups"] for k in g}
+        extra = q.get("extra", [])
+        pools = [set().union(*(own[x] for x in g), *(accepted_forms(x) for x in extra if x["group"] == gi))
+                 for gi, g in enumerate(q["groups"], 1)]
+        peers = {k: pool for g, pool in zip(q["groups"], pools) for k in g}
         for b in q["blanks"]:
             slot = Slot(f"{q['id']} {circled(b['k'])}「{b['answer']}」", own[b["k"]], peers.get(b["k"], own[b["k"]]))
             (strict if b["src"] == "paren" else loose).append(slot)
+        for x in extra:   # 組の追加の正解も、書かれた所（src）に合わせて突き合わせる
+            slot = Slot(f"{q['id']} 組の追加の正解「{x['answer']}」", accepted_forms(x), pools[x["group"] - 1])
+            (strict if x["src"] == "paren" else loose).append(slot)
     return strict, loose
 
 
@@ -142,8 +149,8 @@ def compare_page(blind_raw, page: dict) -> tuple[list[str], list[str]]:
         seen = b_loose.get(side, [])
         for d in loose:
             if not any(f and f in text for f in d.forms for text in seen):
-                lines.append(f"{side}: 盲読の赤字・手書きに無い空欄    {d.show}")
-        counts.append(f"{side} 括弧・選択・○× 転記 {len(strict)}・盲読 {len(blind)}／赤字・手書きの空欄 {len(loose)}"
+                lines.append(f"{side}: 盲読の赤字・手書きに無い答え    {d.show}")
+        counts.append(f"{side} 括弧・選択・○× 転記 {len(strict)}・盲読 {len(blind)}／赤字・手書きの答え {len(loose)}"
                       f"（盲読の赤字・手書き {len(seen)}）")
     return lines, counts
 

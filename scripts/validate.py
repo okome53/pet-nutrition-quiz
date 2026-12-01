@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import re
 
+from answers import BLANK_SRCS, check_also, check_extra, check_groups
 from common import CHAPTER_SLUGS, PAGE_COUNT, normalize
 from shapes import is_text, is_text_or_none, key_errors
 
@@ -22,7 +23,6 @@ HAND_KEYS = {"near", "text", "why"}
 NO_ANSWER_KEYS = {"sent", "why"}
 LAYOUTS = ("print", "slides", "tf", "blank")
 INKS = ("black", "red", "blue")
-BLANK_SRCS = ("paren", "red", "hand")
 MAX_BLANKS = 6          # 1 問の空欄の上限（超えるなら文の区切りで分ける）
 MAX_GROUP_BLANKS = 12   # 区切りの無い列挙（空欄が全部 1 つの順不同の組）だけはここまで
 MAX_CHOSEN = 3          # Claude が選んだ空欄（赤字・手書き）は 1 文 3 つまで
@@ -137,20 +137,6 @@ def check_sent(where: str, s, hid: str, entry: dict) -> list[str]:
 # ---------------------------------------------------------------- 問
 
 
-def _check_also(where: str, b: dict) -> list[str]:
-    also = b["also"]
-    if not isinstance(also, list) or not all(is_text(a) for a in also):
-        return [f"{where}: also は空でない文の配列"]
-    unit = b["unit"] if is_text(b["unit"]) else ""
-    seen = {normalize(b["answer"]), normalize(b["answer"] + unit)}
-    errors = []
-    for a in also:
-        if normalize(a) in seen:
-            errors.append(f"{where}: 別表記「{a}」は答え・ほかの別表記と同じ形になる（カタカナ↔ひらがな・全角半角・単位は自動でそろうので登録不要）")
-        seen |= {normalize(a), normalize(a + unit)}
-    return errors
-
-
 def _check_blank(where: str, b, k: int) -> list[str]:
     errors = key_errors(where, b, BLANK_KEYS)
     if errors:
@@ -165,25 +151,7 @@ def _check_blank(where: str, b, k: int) -> list[str]:
         errors.append(f"{where}: src は {'・'.join(BLANK_SRCS)} のどれか")
     if not is_text_or_none(b["unsure"]):
         errors.append(f"{where}: unsure は null か空でない文")
-    return errors + _check_also(where, b)
-
-
-def _check_groups(where: str, groups, ks: list[int]) -> list[str]:
-    if not isinstance(groups, list):
-        return [f"{where}: groups は順不同の組（k の配列）の配列"]
-    used: set[int] = set()
-    errors = []
-    for g in groups:
-        if not (isinstance(g, list) and len(g) >= 2 and all(isinstance(k, int) and not isinstance(k, bool) for k in g)
-                and len(set(g)) == len(g)):
-            errors.append(f"{where}: 順不同の組 {g!r} は重複のない 2 つ以上の k")
-            continue
-        if not set(g) <= set(ks):
-            errors.append(f"{where}: 順不同の組 {g} にこの問に無い k がある")
-        if used & set(g):
-            errors.append(f"{where}: k {sorted(used & set(g))} が 2 つの組に入っている")
-        used |= set(g)
-    return errors
+    return errors + check_also(where, b)
 
 
 def _unit_follows(text: str, ref: str, unit: str) -> bool:
@@ -210,7 +178,7 @@ def check_fill(where: str, q: dict, sent: dict) -> list[str]:
     if errors:
         return errors
     ks = [b["k"] for b in blanks]
-    errors += _check_groups(where, q["groups"], ks)
+    errors += check_groups(where, q["groups"], ks) or check_extra(where, q)   # extra は組が正しいときだけ確かめる
     whole_group = isinstance(q["groups"], list) and len(q["groups"]) == 1 and sorted(q["groups"][0]) == ks
     limit = MAX_GROUP_BLANKS if whole_group else MAX_BLANKS
     if len(blanks) > limit:
@@ -260,7 +228,7 @@ def check_question(where: str, q, hid: str, sents: dict[str, dict], entry: dict)
     keys = {"fill": FILL_KEYS, "choice": CHOICE_KEYS, "tf": TF_KEYS}.get(kind)
     if keys is None:
         return [f"{where}: kind は fill・choice・tf のどれか（今 {kind!r}）"]
-    errors = key_errors(where, q, keys, {"chapter"})
+    errors = key_errors(where, q, keys, {"chapter", "extra"} if kind == "fill" else {"chapter"})
     if errors:
         return errors
     m = QUESTION_ID_RE.fullmatch(q["id"]) if isinstance(q["id"], str) else None

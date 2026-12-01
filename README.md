@@ -12,6 +12,7 @@ iPhone の Safari で解けるようにしたテストのアプリ。答えを�
 1. トップで章・出す問（すべて／間違えた問だけ／まだ解いていない問だけ）・問数（10／20／全問）を選び、「はじめる」。
    章のチェックは「すべて選ぶ」「すべて外す」でまとめて付け外しできる
 2. 1 問ずつ答える。括弧の問は欄に入力する（全角・半角、カタカナ・ひらがなは区別しない。単位は付けても付けなくてもよい）。
+   括弧の問には、同じ見出しの前後の文が薄い色で出る（ほかの問の空欄は答えで埋め、今の問の答えは「＿＿＿」で伏せる）。
    選択問題と ○× はボタンで選ぶ。下の番号の一覧で問を行き来できる
 3. 「採点する」。未入力の問があれば、画面の中で確かめてから採点する（未入力は × として記録する）
 4. 採点の画面で、問ごとの ○× と、答えの文・前後の文・PDF のページを見る。関連する別のページの文があれば「補足」に出る
@@ -75,6 +76,6 @@ python3 -m http.server -d docs
 | `data/related/<章>.json` | 問ごとの関連文 |
 | `data/doubled_allow.json` | 括弧の答えの重なりの検査で、残してよいと確かめた行 |
 | `data/review.md` | build が書く、本人が原本で確かめる一覧 |
-| `scripts/` | `render_pages.py`・`zoom.py`（画像）、`validate.py`・`shapes.py`・`doubled.py`（検査）、`build.py`・`review.py`（書き出し）、`diff_verify.py`（突き合わせ）、`common.py`（章の一覧・判定の正規化） |
+| `scripts/` | `render_pages.py`・`zoom.py`（画像）、`validate.py`・`answers.py`・`shapes.py`・`doubled.py`（検査）、`build.py`・`context.py`・`review.py`（書き出し・前後の文）、`diff_verify.py`（突き合わせ）、`common.py`（章の一覧・判定の正規化） |
 | `tests/` | pytest（判定の表を Python と JS の両方に通す・build の検査・突き合わせ・画像の切り出し・公開物の禁止事項と画面の流れ） |
 | `source/`・`work/` | 元の PDF と、ページ画像・盲読（git に入れない） |

@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Callable
 
 import pytest
 
 import build
+import context
 from conftest import BLANK, REPO_ROOT, build_args, fixture_page_map, read_questions_js
 
 
@@ -87,17 +89,81 @@ def test_chapter_status_follows_page_map(sample, half: str, entry: dict, status:
 def test_question_shape_and_explanation_sentences(sample_build: dict) -> None:
     data = sample_build["data"]
     q = next(q for q in data["QUESTIONS"] if q["id"] == "03L-q02")
-    assert q == {"id": "03L-q02", "kind": "fill", "chapters": ["s6"], "sent": "03L-s03", "prev": "03L-s02",
-                 "next": "03L-s04", "page": 3, "side": "L", "unsure": False, "related": None,
-                 "blanks": [{"k": 1, "answer": "保存", "also": [], "unit": None}], "groups": []}
+    assert q == {"id": "03L-q02", "kind": "fill", "chapters": ["s6"], "sent": "03L-s03", "before": ["03L-s02"],
+                 "after": ["03L-s04"], "page": 3, "side": "L", "unsure": False, "related": None,
+                 "blanks": [{"k": 1, "answer": "保存", "also": [], "unit": None}], "groups": [], "extra": []}
     q4 = next(q for q in data["QUESTIONS"] if q["id"] == "03L-q04")
-    assert q4["unsure"] is True and q4["prev"] is None   # 見出しの違う前の文は出さない
+    assert q4["unsure"] is True and q4["before"] == [] and q4["after"] == ["03L-s07"]   # 見出しの違う前の文は出さない
     tf = next(q for q in data["QUESTIONS"] if q["id"] == "01L-q01")
     assert tf["related"] == {"sent": "03L-s05", "via": "タンパク質"}
     # 関連文の空欄も答えで埋められる
     assert "03L-s05" in data["SENTS"] and data["ANSWERS"]["03L-q03.2"] == "タンパク質"
     assert data["SENTS"]["03L-s03"] == {"head": "＊ドライフード", "text": "利点：比較的安価で、（{{b:03L-q02.1}}）がきく。",
                                         "page": 3, "side": "L"}
+
+
+# ---------------------------------------------------------------- 前後の文
+
+
+def test_context_follows_the_kind(sample_build: dict) -> None:
+    """括弧の問は同じ見出しの文を全部（資料の順に前と後ろへ）。○× と選択問題は解説用のすぐ前とすぐ後だけ。
+    前後の文と、その中のほかの問の空欄の答えもデータに入る"""
+    data = sample_build["data"]
+    by_id = {q["id"]: q for q in data["QUESTIONS"]}
+    assert (by_id["03L-q01"]["before"], by_id["03L-q01"]["after"]) == ([], ["03L-s03", "03L-s04"])
+    assert (by_id["01L-q01"]["before"], by_id["01L-q01"]["after"]) == ([], ["01L-s03"])
+    assert (by_id["03L-q06"]["before"], by_id["03L-q06"]["after"]) == ([], ["03L-s09"])
+    for q in data["QUESTIONS"]:
+        for sid in q["before"] + q["after"]:
+            assert data["SENTS"][sid]["head"] == data["SENTS"][q["sent"]]["head"]
+    refs = {ref for s in data["SENTS"].values() for ref in re.findall(r"\{\{b:([^{}]*)\}\}", s["text"])}
+    assert refs and refs <= set(data["ANSWERS"])
+
+
+def sents_of(*rows: tuple) -> list[dict]:
+    """(head, text) か (head, text, chapter) の並びを文にする"""
+    return [{"id": f"03L-s{i:02d}", "head": r[0], "text": r[1], **({"chapter": r[2]} if len(r) > 2 else {})}
+            for i, r in enumerate(rows, 1)]
+
+
+@pytest.mark.parametrize(("rows", "i", "want"), [
+    # 同じ head の文は続いていなくても入る。見出しと同じ語の文（見出しそのもの）は入れない
+    ([("＊ビタミン", "＊ビタミン"), ("・脂溶性", "A、D"), ("＊ビタミン", "脂溶性は…"), ("・水溶性", "B、C"),
+      ("＊ビタミン", "水溶性は…")], 2, [2, 4]),
+    # head が null: 続く null の文で章が同じもの。章が変わる所と、次の節の見出しの文（「雄の精巣について。」）で切る
+    ([(None, "表題"), (None, "計算 1"), (None, "計算 2"), (None, "係数の表"), ("＊次", "別の節"), (None, "計算 3")], 1, [0, 1, 2, 3]),
+    ([("＊組", "a"), (None, "3つ答えよう"), (None, "雄の精巣について。", "s10"), ("＊雄の精巣について。", "b", "s10")], 1, [1]),
+    ([(None, "3つ答えよう"), (None, "雄の精巣について。"), ("＊雄の精巣について。", "b")], 0, [0]),
+])
+def test_context_unit(rows: list, i: int, want: list[int]) -> None:
+    assert context.unit(sents_of(*rows), i, "s6") == want
+
+
+def test_context_keeps_the_nearest_sentences() -> None:
+    """長いまとまりは、問の文に近い順に MAX_CONTEXT 文まで（資料の順に前と後ろへ分ける）"""
+    members = list(range(12))
+    before, after = context.nearest(members, 2)
+    assert context.MAX_CONTEXT == 7
+    assert (before, after) == ([0, 1], [3, 4, 5, 6, 7])
+    assert context.nearest(members, 6) == ([2, 3, 4, 5], [7, 8, 9])   # 同じ近さなら資料の前の方
+    assert context.nearest([4, 9], 9) == ([4], [])
+
+
+def test_real_data_context(real_build: dict) -> None:
+    """実データ: 括弧の問の前後の文は同じ半面の同じまとまり（head が同じ・head が null なら null）。
+    ○× と選択問題はすぐ前とすぐ後の 1 文ずつまで"""
+    data = real_build
+    for q in data["QUESTIONS"]:
+        own = data["SENTS"][q["sent"]]
+        for sid in q["before"] + q["after"]:
+            s = data["SENTS"][sid]
+            assert (s["head"], s["page"], s["side"]) == (own["head"], own["page"], own["side"]), (q["id"], sid)
+        if q["kind"] != "fill":
+            assert len(q["before"]) <= 1 and len(q["after"]) <= 1
+    by_id = {q["id"]: q for q in data["QUESTIONS"]}
+    assert by_id["05L-q01"]["after"] == ["05L-s03", "05L-s04", "05L-s05", "05L-s06"]   # 見出しの無い計算と係数の表
+    assert by_id["04R-q03"]["before"] == by_id["04R-q03"]["after"] == []              # 次の節（雄の精巣）は入れない
+    assert by_id["06R-q02"]["after"] == ["06R-s06"] and by_id["06R-q09"]["after"] == []
 
 
 def drop_rows(paths: dict, slug: str, *qids: str) -> None:
@@ -183,6 +249,11 @@ def hand_list(d: dict, head: str | None) -> None:
         {"k": k, "answer": a, "also": [], "unit": None, "src": "hand", "unsure": None} for k, a in enumerate("ADEK", 1)])
 
 
+def extra(answer: str, group=1, also=None, unsure=None) -> dict:
+    """順不同の組の追加の正解 1 つ"""
+    return {"group": group, "answer": answer, "also": also or [], "src": "hand", "unsure": unsure}
+
+
 UNCOVERED = "は手書き・赤字なのに、問にも hand_skipped にもなっていない"
 BREAKS: list[tuple[str, str, Callable[[dict], None], str]] = [
     ("03", "印と空欄の数が合わない", lambda d: s3(d, "03L-s03").update(text="利点：比較的安価で、（　）がきく。"), "印"),
@@ -207,6 +278,16 @@ BREAKS: list[tuple[str, str, Callable[[dict], None], str]] = [
      f"03L-s04 {UNCOVERED}"),
     # 手書きの列挙の例外（1 文 3 つまでを超えてよい）は head が無ければ効かない
     ("03", "手書きの列挙に head が無い", lambda d: hand_list(d, None), "1 文 3 つまで"),
+    # 組の追加の正解（extra）: 組の番号・組の中の候補の重なり・形
+    ("03", "追加の正解の組の番号が無い", lambda d: q3(d, "03L-q03").update(extra=[extra("ビタミン", group=2)]),
+     "group は順不同の組の番号"),
+    ("03", "組の無い問に追加の正解", lambda d: q3(d, "03L-q02").update(extra=[extra("ビタミン")]), "この問の組は 0 つ"),
+    ("03", "追加の正解が欄の答えと同じ形", lambda d: q3(d, "03L-q03").update(extra=[extra("たんぱく質")]),
+     "組 1 の追加の正解「たんぱく質」と空欄 2 は同じ形「たんぱく質」"),
+    ("03", "追加の正解どうしが同じ形", lambda d: q3(d, "03L-q03").update(extra=[extra("ビタミン"), extra("びたみん")]),
+     "同じ語が 2 つの欄で ○ になる"),
+    ("03", "追加の正解が空の配列", lambda d: q3(d, "03L-q03").update(extra=[]), "キーごと消す"),
+    ("03", "選択問題に追加の正解", lambda d: q3(d, "03L-q06").update(extra=[extra("ビタミン")]), "余分 ['extra']"),
 ]
 
 
@@ -231,6 +312,19 @@ def test_allowed_hand_writing_builds(sample, change) -> None:
     """head のある手書きの列挙は空欄 4 つでも通る。手書きの文は hand_skipped の near で指せば問にしなくてよい"""
     edit_page(sample, "03", change)
     assert build.main(build_args(sample, "--partial")) == 0
+
+
+def test_group_extra_is_output_and_listed(sample) -> None:
+    """組の追加の正解は questions.js（group・answer・also）と review.md（一覧・要確認）に出る"""
+    edit_page(sample, "03", lambda d: q3(d, "03L-q03").update(
+        extra=[extra("ビタミン"), extra("無機質", also=["むきしつ"], unsure="「無」か「舞」")]))
+    assert build.main(build_args(sample, "--partial")) == 0
+    q = next(q for q in read_questions_js(sample["js"])["QUESTIONS"] if q["id"] == "03L-q03")
+    assert q["extra"] == [{"group": 1, "answer": "ビタミン", "also": []}, {"group": 1, "answer": "無機質", "also": ["むきしつ"]}]
+    assert q["unsure"] is True   # 追加の正解の要確認も、問の「要確認」の札になる
+    review = sample["review"].read_text(encoding="utf-8")
+    assert "- [ ] `03L-q03` ①②③ の追加の正解（手書き）「ビタミン」（PDF 3 ページ（左）・栄養と栄養素）" in review
+    assert "理由: 「無」か「舞」" in review and "組の追加の正解 2" in review
 
 
 @pytest.mark.parametrize(("slug", "row", "message"), [

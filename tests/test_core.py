@@ -6,6 +6,7 @@ core.js をそのまま読み込み、式を評価した値を JSON で受け取
 from __future__ import annotations
 
 import json
+from itertools import combinations, permutations
 from pathlib import Path
 
 import pytest
@@ -72,6 +73,56 @@ def test_grade_fill(tmp_path: Path, q: dict, inputs: list[str], oks: list[bool],
     assert [b["ok"] for b in got["blanks"]] == oks
     assert [b["empty"] for b in got["blanks"]] == empties
     assert got["ok"] is all(oks) and got["empty"] is any(empties)
+
+
+def test_match_group_finds_the_largest_assignment(tmp_path: Path) -> None:
+    """前から順に当てると取りこぼす並び（欄 1 の入力が、欄 2 の入力しか当てられない候補を先に取る）でも全部 ○。
+    1 つの候補は 1 つの欄にだけ当てる"""
+    got = run_core(tmp_path, "[matchGroup(['b', 'a'], [['a', 'b'], ['b']]), matchGroup(['a', 'a'], [['a'], ['b']]),"
+                             " matchGroup(['', 'b'], [['a'], ['b']])]")
+    assert got == [[True, True], [True, False], [False, True]]
+
+
+TAMPAKU_ALL = ["代謝", "免疫", "栄養素と酸素の輸送", "体液浸透圧", "酸塩基平衡"]
+
+
+def test_04r_q03_any_three_of_five(tmp_path: Path, real_build: dict) -> None:
+    """04R-q03「タンパク質の役割のうち 3 つ」: 5 つの候補のどの 3 つを、どの順に書いても全欄 ○。読みのひらがな・カタカナも ○。
+    同じ語を 2 つの欄に書いても ○ は 1 つ。候補にない語は ×"""
+    q = next(q for q in real_build["QUESTIONS"] if q["id"] == "04R-q03")
+    assert q["groups"] == [[1, 2, 3]] and [x["answer"] for x in q["extra"]] == TAMPAKU_ALL[3:]
+    assert [x["also"] for x in q["extra"]] == [["たいえきしんとうあつ"], ["さんえんきへいこう"]]
+    tries = [list(p) for c in combinations(TAMPAKU_ALL, 3) for p in permutations(c)]
+    got = run_core(tmp_path, f"""(() => {{ const q = {js(q)};
+      return [{js(tries)}.map(a => gradeQuestion(q, a).ok),
+        [['タイエキシントウアツ', 'さんえんきへいこう', 'めんえき'], ['体液浸透圧', '体液浸透圧', '代謝'],
+         ['酸塩基平衡', '免疫', '筋肉'], ['酸塩差平衡', '代謝', '免疫']].map(a => gradeQuestion(q, a).blanks.map(b => b.ok)),
+        groupNotes(q)]; }})()""")
+    assert len(got[0]) == 60 and all(got[0])
+    assert got[1] == [[True, True, True], [True, False, True], [True, True, False], [False, True, True]]
+    assert got[2] == ["①②③ は順不同。次の 5 つのうち、どの 3 つを書いても正解: " + "・".join(TAMPAKU_ALL)]
+
+
+FORMS = js({"kind": "fill", "blanks": FILL["blanks"]})
+
+
+@pytest.mark.parametrize(("text", "want"), [
+    ("水分は１０％以下", [{"t": "text", "s": "水分は"}, {"t": "mask"}, {"t": "text", "s": "以下"}]),   # 全角・単位つき
+    ("ソウゴウエイヨウショクを与える", [{"t": "mask"}, {"t": "text", "s": "を与える"}]),              # 別表記（読み）のカタカナ
+    ("総合 栄養食。と総合栄養食", [{"t": "mask"}, {"t": "text", "s": "。と"}, {"t": "mask"}]),          # 空白入り・末尾の句点は残す
+    ("100gと110と10g", [{"t": "text", "s": "100gと110と"}, {"t": "mask"}, {"t": "text", "s": "g"}]),   # 数の一部は伏せない
+    ("答えの無い文", [{"t": "text", "s": "答えの無い文"}]),
+])
+def test_mask_answers(tmp_path: Path, text: str, want: list) -> None:
+    assert run_core(tmp_path, f"maskAnswers({js(text)}, answerForms({FORMS}))") == want
+
+
+def test_context_parts_fill_other_blanks_and_hide_the_current_answers(tmp_path: Path) -> None:
+    """前後の文はほかの問の空欄を答えで埋めた全文。今の問の答えは、埋めた答えの中にあっても伏せる。○× と選択問題は伏せる語が無い"""
+    got = run_core(tmp_path, f"""[contextParts('（{{{{b:03L-q02.1}}}}）と（{{{{b:03L-q03.1}}}}）を与える',
+      {{'03L-q02.1': '保存', '03L-q03.1': '総合栄養食'}}, answerForms({FORMS})), answerForms({js(TF)}), answerForms({js(CHOICE)})]""")
+    assert got[0] == [{"t": "text", "s": "（保存）と（"}, {"t": "mask"}, {"t": "text", "s": "）を与える"}]
+    assert got[1] == [] and got[2] == []
 
 
 def test_grade_tf_and_choice(tmp_path: Path) -> None:

@@ -73,9 +73,25 @@ def run_js(tmp_path: Path, parts: list[str], name: str = "run.js") -> str:
     return result.stdout
 
 
+def run_screen(tmp_path: Path, data_js: str, scenario: str, before: str = "") -> dict:
+    """画面（exam.js・app.js）を DOM の代わり（fixtures/dom_stub.js）の上で動かす。scenario が console.log した JSON を返す"""
+    parts = [(FIXTURES / "dom_stub.js").read_text(encoding="utf-8"), before, data_js]
+    parts += [(DOCS / name).read_text(encoding="utf-8") for name in ("core.js", "exam.js", "app.js")]
+    return json.loads(run_js(tmp_path, [*parts, scenario], "screen.js"))
+
+
 @pytest.fixture
 def sample(tmp_path: Path) -> dict[str, Path]:
     return make_sample(tmp_path)
+
+
+@pytest.fixture(scope="session")
+def real_build(tmp_path_factory) -> dict:
+    """data/pages と data/related の今の中身を一時フォルダへ build した questions.js の中身"""
+    import build
+    out = tmp_path_factory.mktemp("real")
+    assert build.main(["--partial", "--out-js", str(out / "q.js"), "--review", str(out / "r.md")]) == 0
+    return read_questions_js(out / "q.js")
 
 
 @pytest.fixture(scope="session")

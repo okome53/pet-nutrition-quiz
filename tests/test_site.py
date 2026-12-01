@@ -6,7 +6,6 @@
 
 from __future__ import annotations
 
-import json
 import re
 import shutil
 import subprocess
@@ -14,7 +13,7 @@ from pathlib import Path
 
 import pytest
 
-from conftest import DOCS, FIXTURES, REPO_ROOT, run_js
+from conftest import DOCS, REPO_ROOT, run_screen
 
 INDEX_PATH = DOCS / "index.html"
 CSS_PATH = DOCS / "app.css"
@@ -202,12 +201,6 @@ def test_no_media_outside_ignored_dirs() -> None:
 # ---------------------------------------------------------------- 画面の流れ（DOM の代わりの上で）
 
 
-def run_screen(tmp_path: Path, data_js: str, scenario: str, before: str = "") -> dict:
-    parts = [(FIXTURES / "dom_stub.js").read_text(encoding="utf-8"), before, data_js]
-    parts += [(DOCS / name).read_text(encoding="utf-8") for name in ("core.js", "exam.js", "app.js")]
-    return json.loads(run_js(tmp_path, [*parts, scenario], "screen.js"))
-
-
 EMPTY_DATA = "const CHAPTERS = []; const CHAPTER_STATUS = {}; const SENTS = {}; const ANSWERS = {}; const QUESTIONS = [];"
 TOP_STATE = """console.log(JSON.stringify({
   fatal: byId('fatal').textContent, top: !byId('screen-top').hidden,
@@ -272,6 +265,12 @@ const fill = (id, values) => {
 };
 const kept = [fill('03L-q01', ['１０％']), fill('03L-q04', ['定時', '1-2']), fill('03L-q05', ['ジユウサイショク'])];
 const head = scr().querySelector('p.sent-head').textContent;   // 解答の画面に文の見出し（head）が出る
+/* 括弧の問の解く画面には前後の文（同じ見出しの文・ほかの問の空欄は答えで埋める）が出る。選択問題には出さない */
+const texts = (root, sel) => root.querySelectorAll(sel).map(p => p.textContent);
+moveTest(at('03L-q01'), false);
+const solveCtx = [texts(scr(), 'p.is-ctx'), texts(scr(), 'p.is-own'), scr().querySelector('div.passage').className];
+moveTest(at('03L-q06'), false);
+const choiceCtx = texts(scr(), 'p.is-ctx');
 /* 日本語変換の確定の Enter では問を進めない（変換中でない Enter なら次の問へ進む） */
 const fi = t.ids.findIndex((id, i) => i < t.ids.length - 1 && app.qById.get(id).kind === 'fill');
 moveTest(fi, false);
@@ -294,6 +293,7 @@ const confirmText = byId('grade-confirm-text').textContent, gradedEarly = t.grad
 click(buttonOf(scr(), 'このまま採点'));
 const item = id => byId(`score-item-${at(id)}`);
 const head1 = byId('score-head').textContent, graded = rec('03L-q04');
+const explCtx = [texts(item('03L-q01'), 'p.is-ctx'), texts(item('03L-q06'), 'p.is-ctx')];   // 解説の前後の文
 const emptyButtons = item('03L-q02').querySelectorAll('button').length;
 const okButtons = item('03L-q04').querySelectorAll('button').map(b => b.textContent);
 click(buttonOf(item('03L-q04'), '合っていた'));
@@ -310,7 +310,7 @@ byId('to-top').ev.click();
 const leave1 = [byId('to-top').textContent, byId('leave-note').textContent, byId('screen-test').hidden];
 byId('to-top').ev.click();
 const leave2 = [app.test === null, byId('screen-top').hidden];
-console.log(JSON.stringify({ bad, n: t.ids.length, kept, head, fi, enters, guarded, picked, progress, confirmText,
+console.log(JSON.stringify({ bad, n: t.ids.length, kept, head, solveCtx, choiceCtx, explCtx, fi, enters, guarded, picked, progress, confirmText,
   gradedEarly, head1, graded, emptyButtons, okButtons, head2, accepted, head3, undone, stat, summary, leave1, leave2 }));
 """
 BROKEN_RECORDS = ("saved['pet-nutrition-quiz:v1:records'] = JSON.stringify("
@@ -326,6 +326,10 @@ def test_answer_grade_accept_undo_and_records(tmp_path: Path, sample_build: dict
     assert got["n"] == 5 and got["guarded"] is None
     assert got["kept"] == [True, True, True]                                 # 入力しても描き直さない
     assert got["head"] == "＊フードの与え方"                                 # 03L-q05 の文の head が解答の画面に出る
+    ctx = ["利点：比較的安価で、（保存）がきく。", "欠点：ウェットフードよりも嗜好性が低い。"]
+    assert got["solveCtx"] == [ctx, ["水分が（①）%以下"], "sentence passage has-ctx"]   # 同じ見出しの文・空欄は答えで埋める
+    assert got["choiceCtx"] == []                                            # 選択問題の解く画面には出さない
+    assert got["explCtx"] == [ctx, ["添加物の役割：美しく、（　）する。"]]   # 解説は解く画面と同じ範囲（選択問題はすぐ後の 1 文）
     fi = got["fi"]
     assert got["enters"] == [f"問 {fi + 1}", f"問 {fi + 1}", f"問 {fi + 2}"]  # 変換の確定の Enter では進まない
     assert got["picked"] == "A　ヒト（選んだ答え）" and got["progress"].endswith(" / 5（答えた問 4 / 5）")

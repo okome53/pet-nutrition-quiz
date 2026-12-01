@@ -51,7 +51,7 @@ def test_same_answers_have_no_mismatch(tmp_path: Path, capsys, nn: int) -> None:
 
 def test_counts_are_shown(tmp_path: Path, capsys) -> None:
     _, out = run(tmp_path, capsys, canonical_blind(PAGES[3]))
-    assert "L 括弧・選択・○× 転記 7・盲読 7／赤字・手書きの空欄 2（盲読の赤字・手書き 2）" in out
+    assert "L 括弧・選択・○× 転記 7・盲読 7／赤字・手書きの答え 2（盲読の赤字・手書き 2）" in out
 
 
 def test_forms_that_normalize_the_same_are_accepted(tmp_path: Path, capsys) -> None:
@@ -77,7 +77,7 @@ def test_forms_that_normalize_the_same_are_accepted(tmp_path: Path, capsys) -> N
     (lambda b: find(b, "保存").update(answer="保管"), "答えが違う    転記 03L-q02 ①「保存」 ／ 盲読 「保管」"),
     (lambda b: b.remove(find(b, "定量")), "転記にだけある    03L-q04 ①「定量」"),
     (lambda b: b.insert(0, {"kind": "paren", "half": "L", "locator": "x", "answer": "余計"}), "盲読にだけある    「余計」"),
-    (lambda b: b.remove(find(b, "自由採食")), "盲読の赤字・手書きに無い空欄    03L-q05 ①「自由採食」"),
+    (lambda b: b.remove(find(b, "自由採食")), "盲読の赤字・手書きに無い答え    03L-q05 ①「自由採食」"),
     (lambda b: find(b, "A").update(answer="B"), "答えが違う    転記 03L-q06「A ヒト」"),
     (lambda b: b.append({"kind": "note", "half": "L", "answer": "?"}), "盲読の記録の形が違う"),
     (lambda b: b.append({"kind": "paren", "half": "R", "locator": "x", "answer": "右"}), "盲読にある半面 R が転記に無い"),
@@ -102,3 +102,23 @@ def test_tf_wrong_answer(tmp_path: Path, capsys) -> None:
     blind[0]["answer"] = "○"
     code, out = run(tmp_path, capsys, blind, 1)
     assert code == 1 and "答えが違う    転記 01L-q01「×」 ／ 盲読 「○」" in out
+
+
+@pytest.mark.parametrize(("hand", "code", "expected"), [
+    (["ビタミン、ミネラル"], 0, "食い違い 0 件"),
+    ([], 1, "盲読の赤字・手書きに無い答え    03L-q03 組の追加の正解「ビタミン」"),
+])
+def test_group_extra_is_checked_like_hand_writing(tmp_path: Path, capsys, hand: list[str], code: int, expected: str) -> None:
+    """順不同の組の追加の正解（src: hand）は、盲読の手書きの記録に含まれていれば一致、無ければ食い違い"""
+    page = json.loads(json.dumps(PAGES[3]))
+    q = next(q for q in page["halves"]["L"]["questions"] if q["id"] == "03L-q03")
+    q["extra"] = [{"group": 1, "answer": "ビタミン", "also": [], "src": "hand", "unsure": None}]
+    data_dir, blind_dir = tmp_path / "data", tmp_path / "blind"
+    data_dir.mkdir()
+    blind_dir.mkdir()
+    (data_dir / "03.json").write_text(json.dumps(page, ensure_ascii=False), encoding="utf-8")
+    blind = canonical_blind(PAGES[3]) + [{"kind": "hand", "half": "L", "locator": "右の書き込み", "answer": a} for a in hand]
+    (blind_dir / "03.blind.json").write_text(json.dumps(blind, ensure_ascii=False), encoding="utf-8")
+    got = diff_verify.main(["--pages", "3", "--blind-dir", str(blind_dir), "--data-dir", str(data_dir)])
+    out = capsys.readouterr().out
+    assert got == code and expected in out
