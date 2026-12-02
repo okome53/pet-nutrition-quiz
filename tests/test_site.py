@@ -119,7 +119,7 @@ def test_ids_used_by_scripts_exist() -> None:
     assert used and sorted(used - set(ids) - made) == []
     names = {n for n in re.findall(r"""input\[name="([^"]+)"\]""", text) if "${" not in n}
     names |= set(re.findall(r"""checked\('([a-z]+)'\)""", text))   # readSettings が組み立てる選択子
-    assert names == {"mode", "filter", "size", "chapter"}
+    assert names == {"mode", "order", "filter", "size", "chapter"}
     assert all(f'name="{n}"' in html for n in names - {"chapter"}) and "input.name = 'chapter'" in text
 
 

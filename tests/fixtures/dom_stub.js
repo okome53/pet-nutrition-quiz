@@ -39,7 +39,7 @@ const body = new N('body');
 function staticNode(tag, id, parent) { const n = new N(tag); n.id = id; (parent || body).appendChild(n); return n; }
 const form = staticNode('form', 'settings-form');
 staticNode('fieldset', 'chapter-field', form).appendChild(new N('legend'));
-for (const [name, values] of [['mode', ['test', 'study']], ['filter', ['all', 'wrong', 'unsolved']], ['size', ['10', '20', 'all']]]) {
+for (const [name, values] of [['mode', ['test', 'study']], ['order', ['random', 'source']], ['filter', ['all', 'wrong', 'unsolved']], ['size', ['10', '20', 'all']]]) {
   values.forEach((v, i) => { const r = form.appendChild(new N('input')); Object.assign(r, { type: 'radio', name, value: v, checked: i === 0 }); });
 }
 globalThis.document = {

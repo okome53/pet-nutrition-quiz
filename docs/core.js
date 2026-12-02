@@ -8,6 +8,8 @@ const TEST_SIZES = [10, 20, 'all'];
 const FILTERS = ['all', 'wrong', 'unsolved'];
 /* やり方。test＝全部答えてから採点、study＝1 問ずつ答えを見て覚えていたかを記録 */
 const MODES = ['test', 'study'];
+/* 勉強の並べ方: ランダム・資料（PDF）の順 */
+const ORDERS = ['random', 'source'];
 /* 問 ID（scripts/validate.py の QUESTION_ID_RE と同じ形） */
 const RECORD_KEY_RE = /^\d{2}[LRF]-q\d{2,3}$/;
 const BLANK_MARK_RE = /\{\{b:([^{}]*)\}\}/g;
@@ -340,9 +342,10 @@ function testPool(questions, opts, records) {
     .map(q => q.id);
 }
 
-/* テストの出題（問 ID の配列）。重複なし・無作為に size 問（'all' なら全部）。足りなければある分だけ */
-function buildTest(pool, size, rng) {
-  const all = shuffle(pool, rng);
+/* 出題（問 ID の配列）。重複なし・無作為に size 問（'all' なら全部）。足りなければある分だけ。
+   inOrder なら並べ替えず、pool の先頭から size 問（pool は QUESTIONS の並び＝資料の文の順） */
+function buildTest(pool, size, rng, inOrder) {
+  const all = inOrder ? pool.slice() : shuffle(pool, rng);
   return size === 'all' ? all : all.slice(0, size);
 }
 
@@ -352,6 +355,7 @@ function normalizeSettings(raw, slugs) {
   const chosen = Array.isArray(s.chapters) ? slugs.filter(c => s.chapters.includes(c)) : [];
   return {
     mode: MODES.includes(s.mode) ? s.mode : 'test',
+    order: ORDERS.includes(s.order) ? s.order : 'random',
     chapters: chosen.length ? chosen : slugs.slice(),
     filter: FILTERS.includes(s.filter) ? s.filter : 'all',
     size: TEST_SIZES.includes(s.size) ? s.size : 10,
@@ -365,7 +369,7 @@ function isCommitEnter(ev) {
 
 if (typeof module !== 'undefined') {
   module.exports = {
-    TEST_SIZES, FILTERS, MODES, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
+    TEST_SIZES, FILTERS, MODES, ORDERS, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
     emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, inflectForms, maskAnswers, contextParts,
     gradeQuestion, gradeTest, isQuestionOk, acceptBlank, isRecordOk, splitRecords, isWrong, recordAnswer, overrideRecord,
     withRecord, stats, chapterStats, testPool, buildTest, normalizeSettings, isCommitEnter,

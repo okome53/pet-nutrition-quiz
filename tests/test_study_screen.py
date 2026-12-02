@@ -113,3 +113,33 @@ def test_study_reveal_mark_records_and_end(tmp_path: Path, sample_build: dict) -
     assert tf["count"] == "○ 覚えていた 0 問・× 覚えていなかった 1 問"
     assert {k: tf["rec"][k] for k in ("n", "ok", "last")} == {"n": 1, "ok": 0, "last": False}
     assert got["empty"] == [False, "選んだ章に、まだ解いていない問がありません。", True]
+
+
+ORDER_FLOW = """
+const choose = (name, value) => document.querySelectorAll(`input[name="${name}"]`).forEach(r => { r.checked = r.value === value; });
+const hidden = [];
+choose('mode', 'test'); byId('settings-form'); document.querySelectorAll('input[name="mode"]')[0].ev.change({});
+hidden.push(byId('order-field').hidden);
+choose('mode', 'study'); document.querySelectorAll('input[name="mode"]')[1].ev.change({});
+hidden.push(byId('order-field').hidden);
+choose('order', 'source'); choose('size', 'all');
+byId('settings-form').ev.submit({ preventDefault() {} });
+const studyIds = app.study.ids.slice();
+byId('to-top').ev.click();
+/* テストは並べ方を資料の順にしていても、ランダムのまま */
+choose('mode', 'test'); choose('order', 'source'); choose('size', 'all');
+byId('settings-form').ev.submit({ preventDefault() {} });
+const testIds = app.test.ids.slice();
+console.log(JSON.stringify({ hidden, studyIds, testIds, all: QUESTIONS.map(q => q.id),
+  saved: JSON.parse(saved['pet-nutrition-quiz:v1:settings']).order }));
+"""
+
+
+def test_study_in_source_order(tmp_path: Path, sample_build: dict) -> None:
+    """勉強で「資料（PDF）の順」を選ぶと、問を資料の順に全部出す。並べ方の欄は勉強のときだけ出し、テストはランダムのまま"""
+    data_js = sample_build["paths"]["js"].read_text(encoding="utf-8")
+    got = run_screen(tmp_path, data_js, ORDER_FLOW, "")
+    assert got["hidden"] == [True, False]
+    assert got["studyIds"] == got["all"]
+    assert sorted(got["testIds"]) == sorted(got["all"]) and got["testIds"] != got["all"]
+    assert got["saved"] == "source"

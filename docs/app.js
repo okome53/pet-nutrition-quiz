@@ -142,6 +142,8 @@ function renderTop() {
     field.appendChild(label);
   }
   for (const r of document.querySelectorAll('input[name="mode"]')) r.checked = r.value === app.settings.mode;
+  for (const r of document.querySelectorAll('input[name="order"]')) r.checked = r.value === app.settings.order;
+  showOrderField();
   for (const r of document.querySelectorAll('input[name="filter"]')) r.checked = r.value === app.settings.filter;
   for (const r of document.querySelectorAll('input[name="size"]')) r.checked = r.value === String(app.settings.size);
   const all = stats(app.records, app.questions.map(q => q.id));
@@ -168,10 +170,16 @@ function showStartError(message) {
   box.hidden = !message;
 }
 
+/* 並べ方の欄は、やり方が勉強のときだけ出す（テストはいつもランダム） */
+function showOrderField() {
+  const study = document.querySelector('input[name="mode"]:checked');
+  byId('order-field').hidden = !study || study.value !== 'study';
+}
+
 function readSettings() {
   const checked = name => Array.from(document.querySelectorAll(`input[name="${name}"]:checked`)).map(x => x.value);
   const size = checked('size')[0];
-  return normalizeSettings({ mode: checked('mode')[0], chapters: checked('chapter'), filter: checked('filter')[0],
+  return normalizeSettings({ mode: checked('mode')[0], order: checked('order')[0], chapters: checked('chapter'), filter: checked('filter')[0],
     size: size === 'all' ? 'all' : Number(size) }, app.chapters.map(c => c.slug));
 }
 
@@ -197,7 +205,7 @@ function startFromSettings() {
     return { wrong: '選んだ章に、間違えた問（最後の答えが ×）がありません。',
       unsolved: '選んだ章に、まだ解いていない問がありません。' }[app.settings.filter] || '選んだ章に問がありません。';
   }
-  const ids = buildTest(pool, app.settings.size, rng);
+  const ids = buildTest(pool, app.settings.size, rng, app.settings.mode === 'study' && app.settings.order === 'source');
   if (app.settings.mode === 'study') startStudy(ids);
   else startTest(ids);
   return '';
@@ -278,6 +286,7 @@ function init() {
   app.records = loadRecords();
   app.settings = normalizeSettings(store.get(SETTINGS_KEY), CHAPTERS.map(c => c.slug));
   byId('settings-form').addEventListener('submit', onStart);
+  for (const r of document.querySelectorAll('input[name="mode"]')) r.addEventListener('change', showOrderField);
   byId('to-top').addEventListener('click', onHeaderTop);
   byId('reset-open').addEventListener('click', openReset);
   byId('reset-no').addEventListener('click', () => { closeReset(); byId('reset-open').focus(); });

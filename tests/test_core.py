@@ -343,18 +343,38 @@ def test_stats_and_chapter_stats(tmp_path: Path) -> None:
 
 
 def test_normalize_settings(tmp_path: Path) -> None:
-    """やり方（テスト・勉強）も保存した設定から読み直す。無い・形の違うやり方はテストにする"""
+    """やり方（テスト・勉強）と並べ方も保存した設定から読み直す。無い・形の違うやり方はテスト、並べ方はランダムにする"""
     slugs = ["s1", "s6", "s18"]
     got = run_core(tmp_path, f"""[normalizeSettings(null, {js(slugs)}),
       normalizeSettings({{mode: 'study', chapters: ['s6', 'nope'], filter: 'wrong', size: 'all'}}, {js(slugs)}),
       normalizeSettings({{mode: 'Study', chapters: ['nope'], filter: 'x', size: 15}}, {js(slugs)}),
       normalizeSettings({{mode: ['study'], chapters: 's6', filter: 'unsolved', size: 20}}, {js(slugs)}),
-      normalizeSettings({{mode: 'test', chapters: ['s18']}}, {js(slugs)})]""")
+      normalizeSettings({{mode: 'test', chapters: ['s18']}}, {js(slugs)}),
+      normalizeSettings({{mode: 'study', order: 'source'}}, {js(slugs)}).order,
+      normalizeSettings({{mode: 'study', order: 'pdf'}}, {js(slugs)}).order]""")
+    assert got[5:] == ["source", "random"]
+    got = [{k: v for k, v in g.items() if k != "order"} for g in got[:5]]
     assert got == [{"mode": "test", "chapters": slugs, "filter": "all", "size": 10},
                    {"mode": "study", "chapters": ["s6"], "filter": "wrong", "size": "all"},
                    {"mode": "test", "chapters": slugs, "filter": "all", "size": 10},
                    {"mode": "test", "chapters": slugs, "filter": "unsolved", "size": 20},
                    {"mode": "test", "chapters": ["s18"], "filter": "all", "size": 10}]
+
+
+def test_build_test_in_order(tmp_path: Path) -> None:
+    """資料の順なら並べ替えず先頭から size 問。ランダムなら同じ問の並べ替え"""
+    pool = [f"q{i:02d}" for i in range(15)]
+    got = run_core(tmp_path, f"[buildTest({js(pool)}, 10, () => 0.5, true), buildTest({js(pool)}, 'all', () => 0.5, true),"
+                             f" buildTest({js(pool)}, 'all', () => 0.5, false)]")
+    assert got[0] == pool[:10] and got[1] == pool
+    assert sorted(got[2]) == pool and got[2] != pool
+
+
+def test_real_data_questions_in_source_order(real_build: dict) -> None:
+    """questions.js の問の並びは資料の文の順（文 ID の順・同じ文なら問 ID の順）。資料の順の出題はこの並びをそのまま使う"""
+    qs = real_build["QUESTIONS"]
+    keys = [(q["sent"], q["id"]) for q in qs]
+    assert len(keys) > 30 and keys == sorted(keys)
 
 
 def test_is_commit_enter_ignores_ime_composition(tmp_path: Path) -> None:
