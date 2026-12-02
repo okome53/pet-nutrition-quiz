@@ -1,0 +1,606 @@
+{
+ "page": 7,
+ "halves": {
+  "R": {
+   "sents": [
+    {
+     "id": "07R-s01",
+     "head": "イヌネコの栄養学",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌネコの栄養学",
+     "red": []
+    },
+    {
+     "id": "07R-s02",
+     "head": "イヌネコの栄養学",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌネコの栄養学とは、犬や猫が健康に成長・維持・{{b:07R-q01.1}}・高齢化していくために必要な{{b:07R-q01.2}}とそのバランス・{{b:07R-q01.3}}を学ぶ学問です。",
+     "red": [
+      "犬や猫が健康に成長・維持・繁殖・高齢化していくために必要な栄養素とそのバランス・摂取方法を学ぶ"
+     ]
+    },
+    {
+     "id": "07R-s03",
+     "head": "イヌネコの栄養学",
+     "src": "print",
+     "ink": "black",
+     "text": "人間とは異なる動物種特有の生理・代謝を理解し、適切な{{b:07R-q02.1}}や{{b:07R-q02.2}}を行うために非常に重要です。",
+     "red": [
+      "適切なフード設計や給餌管理"
+     ]
+    },
+    {
+     "id": "07R-s04",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「ペットフードの目的」って何？",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s05",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「ペットフード安全法」に基づく表示\n名称\n賞味期限\n原材料名\n原産国名\n事業者名および住所",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s06",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「ペットフードの表示に関する公正競争規約」\nペットフードの目的\n給与方法\n成分\n内容量",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s07",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「ペットフードの目的・用途」は4種",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s08",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「総合栄養食」\n主食",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s09",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「間食」\nおやつ",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s10",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「療法食」\n食事療法",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s11",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "「その他の目的食」\n栄養調整、カロリー補給",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s12",
+     "head": "「ペットフードの目的」って何？",
+     "src": "print",
+     "ink": "black",
+     "text": "主食として与えるものは「総合栄養食」と明記されたものを選ぶことが大切です。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s13",
+     "head": "フードの与え方・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "フードの与え方・・・",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s14",
+     "head": "フードの与え方・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・{{b:07R-q03.1}}：好きな時に、好きなだけ与える。",
+     "red": [
+      "自由採食"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s15",
+     "head": "フードの与え方・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・{{b:07R-q04.1}}：決まった量を与える。",
+     "red": [
+      "定量給餌法"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s16",
+     "head": "フードの与え方・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・{{b:07R-q05.1}}：決まった時間に与える。",
+     "red": [
+      "定時給餌法"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s17",
+     "head": "フードの与え方・・・",
+     "src": "hand",
+     "ink": "red",
+     "text": "自由採食は{{b:07R-q06.1}}",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s18",
+     "head": "ウェットフードとドライフードの違い",
+     "src": "print",
+     "ink": "black",
+     "text": "ウェットフードとドライフードの違い",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s19",
+     "head": "ウェットフードとドライフードの違い",
+     "src": "print",
+     "ink": "black",
+     "text": "ドライフード・・・水分が（{{b:07R-q07.1}}）%以下",
+     "red": [
+      "10"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s20",
+     "head": "ウェットフードとドライフードの違い",
+     "src": "print",
+     "ink": "black",
+     "text": "・利点：比較的安価で、（{{b:07R-q08.1}}）がきく。\nカリカリとした触感で、（{{b:07R-q08.2}}）の予防に役立つ。",
+     "red": [
+      "保存",
+      "歯周病"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s21",
+     "head": "ウェットフードとドライフードの違い",
+     "src": "print",
+     "ink": "black",
+     "text": "・欠点：ウェットフードよりも嗜好性が悪い。\n食べた後、胃の中でふくらむ。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s22",
+     "head": "セミモイスト、ソフトドライ",
+     "src": "print",
+     "ink": "black",
+     "text": "セミモイスト、ソフトドライ：水分が（{{b:07R-q09.1}}）%程度。",
+     "red": [
+      "25〜35"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s23",
+     "head": "セミモイスト、ソフトドライ",
+     "src": "print",
+     "ink": "black",
+     "text": "水分保持のため、湿潤剤が添加されている。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s24",
+     "head": "セミモイスト、ソフトドライ",
+     "src": "print",
+     "ink": "black",
+     "text": "・利点：ドライフードよりも嗜好性が高い。\n水分が多く取れる。\n歯の弱い（{{b:07R-q10.1}}）期の動物に向く。\nウェットフードよりも開封後の保存がきく。",
+     "red": [
+      "高齢"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s25",
+     "head": "セミモイスト、ソフトドライ",
+     "src": "print",
+     "ink": "black",
+     "text": "・欠点：水分が多いため、品質保持のために、砂糖や防カビ剤などの（{{b:07R-q11.1}}）が多い。",
+     "red": [
+      "添加剤"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s26",
+     "head": "ウェットフード（モイスト）",
+     "src": "print",
+     "ink": "black",
+     "text": "ウェットフード（モイスト）：水分が（{{b:07R-q12.1}}）%程度。",
+     "red": [
+      "75"
+     ],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s27",
+     "head": "ウェットフード（モイスト）",
+     "src": "print",
+     "ink": "black",
+     "text": "・利点：嗜好性が高い。\n水分をより多く摂取できる。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s28",
+     "head": "ウェットフード（モイスト）",
+     "src": "hand",
+     "ink": "red",
+     "text": "ドライとウェットを与える{{b:07R-q13.1}}がおすすめされている！",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s29",
+     "head": "ウェットフード（モイスト）",
+     "src": "print",
+     "ink": "black",
+     "text": "・欠点：開封後の保存がきかない。\n保存料などは含まれていない。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s30",
+     "head": "ウェットフード（モイスト）",
+     "src": "print",
+     "ink": "black",
+     "text": "※2種類ある！！",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s31",
+     "head": "ウェットフード（モイスト）",
+     "src": "print",
+     "ink": "black",
+     "text": "・オートミールタイプ：栄養補完食。一般食やおかずタイプ。\n「総合栄養食と共に与えてください」と表示されている。\n肉や食肉加工副産物が主体。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "07R-s32",
+     "head": "ウェットフード（モイスト）",
+     "src": "print",
+     "ink": "black",
+     "text": "・レーションタイプ：総合栄養食。\n肉や穀物、脂肪、ミネラル、ビタミンを加えて養分を足したもの。",
+     "red": [],
+     "chapter": "s6"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "07R-q01",
+     "sent": "07R-s02",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "繁殖",
+       "also": [
+        "はんしょく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "栄養素",
+       "also": [
+        "えいようそ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "摂取方法",
+       "also": [
+        "せっしゅほうほう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q02",
+     "sent": "07R-s03",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "フード設計",
+       "also": [
+        "ふーどせっけい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "給餌管理",
+       "also": [
+        "きゅうじかんり"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q03",
+     "sent": "07R-s14",
+     "groups": [],
+     "unsure": "手書きの答えは印刷の括弧ではなく、印刷の語の前（後）に空けてある所に書かれている。資料が答えを書かせる所とみて paren にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "自由採食",
+       "also": [
+        "じゆうさいしょく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q04",
+     "sent": "07R-s15",
+     "groups": [],
+     "unsure": "手書きの答えは印刷の括弧ではなく、印刷の語の前（後）に空けてある所に書かれている。資料が答えを書かせる所とみて paren にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "定量給餌法",
+       "also": [
+        "ていりょうきゅうじほう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q05",
+     "sent": "07R-s16",
+     "groups": [],
+     "unsure": "手書きの答えは印刷の括弧ではなく、印刷の語の前（後）に空けてある所に書かれている。資料が答えを書かせる所とみて paren にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "定時給餌法",
+       "also": [
+        "ていじきゅうじほう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q06",
+     "sent": "07R-s17",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "太りやすい",
+       "also": [
+        "ふとりやすい"
+       ],
+       "unit": null,
+       "src": "hand",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q07",
+     "sent": "07R-s19",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "10",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q08",
+     "sent": "07R-s20",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "保存",
+       "also": [
+        "ほぞん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "歯周病",
+       "also": [
+        "ししゅうびょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q09",
+     "sent": "07R-s22",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "25〜35",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q10",
+     "sent": "07R-s24",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "高齢",
+       "also": [
+        "こうれい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q11",
+     "sent": "07R-s25",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "添加剤",
+       "also": [
+        "てんかざい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q12",
+     "sent": "07R-s26",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "75",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "07R-q13",
+     "sent": "07R-s28",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "ミックスフィーディング",
+       "also": [],
+       "unit": null,
+       "src": "hand",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "07R-s17",
+     "text": "犬には進めない",
+     "why": "「自由採食は太りやすい」の「自由採食」の波線から矢印で下に書いた鉛筆の補足。「勧めない」の意味と思われるが字は「進」に見え、資料の文として問にはしなかった"
+    }
+   ],
+   "no_answer": []
+  }
+ }
+}

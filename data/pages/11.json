@@ -1,0 +1,668 @@
+{
+ "page": 11,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "11L-s01",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "〜イヌの成長期について〜",
+     "red": []
+    },
+    {
+     "id": "11L-s02",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎子犬の期間・・・",
+     "red": []
+    },
+    {
+     "id": "11L-s03",
+     "head": "◎子犬の期間・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・生後（{{b:11L-q01.1}}）ヵ月齢まで：急速に成長する。",
+     "red": []
+    },
+    {
+     "id": "11L-s04",
+     "head": "◎子犬の期間・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・生後２ヵ月齢以降：成長がゆるやかになる。",
+     "red": []
+    },
+    {
+     "id": "11L-s05",
+     "head": "◎子犬の期間・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "※生後１〜３ヵ月齢の期間は、母親からもらった抗体（：母子抗体）が減る一方で、子犬自身がつくる抗体の量が少ない期間。\n→伝染病にかかりやすいので注意！",
+     "red": []
+    },
+    {
+     "id": "11L-s06",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎生後２ヵ月齢までの体の発達と食事管理・・・",
+     "red": []
+    },
+    {
+     "id": "11L-s07",
+     "head": "◎生後２ヵ月齢までの体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・離乳期・・・",
+     "red": []
+    },
+    {
+     "id": "11L-s08",
+     "head": "・離乳期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌは生後（{{b:11L-q02.1}}）週齢頃から離乳が始まり、母乳から徐々に固形食へ移行する。",
+     "red": []
+    },
+    {
+     "id": "11L-s09",
+     "head": "・離乳期・・・",
+     "src": "hand",
+     "ink": "red",
+     "text": "{{b:11L-q03.1}}週齢　完全に移行",
+     "red": []
+    },
+    {
+     "id": "11L-s10",
+     "head": "・離乳期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "この時期は、サイズに関係なく急速に成長する。",
+     "red": []
+    },
+    {
+     "id": "11L-s11",
+     "head": "・離乳期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "成長率はいずれも生まれた時の（{{b:11L-q04.1}}）倍程度であり、",
+     "red": []
+    },
+    {
+     "id": "11L-s12",
+     "head": "・離乳期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "体重あたりのカロリー要求量が（高い・低い）時期である。",
+     "red": []
+    },
+    {
+     "id": "11L-s13",
+     "head": "・離乳期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "この時期は、主に（{{b:11L-q06.1}}）組織が発達する。",
+     "red": []
+    },
+    {
+     "id": "11L-s14",
+     "head": "◎生後２ヵ月齢までの体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・離乳〜２ヵ月齢までの食事管理・・・",
+     "red": []
+    },
+    {
+     "id": "11L-s15",
+     "head": "・離乳〜２ヵ月齢までの食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "離乳から２ヵ月齢までの時期は、消化器の発達が十分ではない。",
+     "red": []
+    },
+    {
+     "id": "11L-s16",
+     "head": "・離乳〜２ヵ月齢までの食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "必要なカロリーと栄養素を十分に摂取できるように、高カロリー・高栄養で、消化の良い食事を与える必要がある。",
+     "red": []
+    },
+    {
+     "id": "11L-s17",
+     "head": "・離乳〜２ヵ月齢までの食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "また、骨組織の発達に適した栄養バランスの食事が必要となる。",
+     "red": []
+    },
+    {
+     "id": "11L-s18",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "red": []
+    },
+    {
+     "id": "11L-s19",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "生後２ヵ月齢以降は、サイズによって成長期の長さや体重増加率は大きく変わる。",
+     "red": []
+    },
+    {
+     "id": "11L-s20",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "成長期が続く目安の時期・・・",
+     "red": []
+    },
+    {
+     "id": "11L-s21",
+     "head": "成長期が続く目安の時期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "超小型犬・小型犬　約（{{b:11L-q07.1}}）ヵ月齢まで",
+     "red": []
+    },
+    {
+     "id": "11L-s22",
+     "head": "成長期が続く目安の時期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "中型犬　約（{{b:11L-q08.1}}）ヵ月齢まで",
+     "red": []
+    },
+    {
+     "id": "11L-s23",
+     "head": "成長期が続く目安の時期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "大型犬　約（{{b:11L-q09.1}}）ヵ月齢まで",
+     "red": []
+    },
+    {
+     "id": "11L-s24",
+     "head": "成長期が続く目安の時期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "超大型犬　約（{{b:11L-q10.1}}）ヵ月齢まで",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "11L-q01",
+     "sent": "11L-s03",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "2",
+       "also": [],
+       "unit": "ヵ月",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q02",
+     "sent": "11L-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "3〜4",
+       "also": [],
+       "unit": "週",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q03",
+     "sent": "11L-s09",
+     "groups": [],
+     "unsure": "括弧の外の赤字「6週齢　完全に移行」（矢印で印字の「週齢頃から離乳が」を指す）。「移」は崩れて「秒」にも見えるが、印字の「固形食へ移行する」を受けた書き込みとみて「移行」とした。数値の「6」だけを空欄にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "6",
+       "also": [],
+       "unit": "週",
+       "src": "hand",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q04",
+     "sent": "11L-s11",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "20",
+       "also": [],
+       "unit": "倍",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "11L-q05",
+     "sent": "11L-s12",
+     "unsure": null,
+     "choices": [
+      {
+       "k": "A",
+       "t": "高い"
+      },
+      {
+       "k": "B",
+       "t": "低い"
+      }
+     ],
+     "answer": "A"
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q06",
+     "sent": "11L-s13",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "骨",
+       "also": [
+        "こつ",
+        "ほね"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q07",
+     "sent": "11L-s21",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "6〜10",
+       "also": [],
+       "unit": "ヵ月",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q08",
+     "sent": "11L-s22",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "6〜12",
+       "also": [],
+       "unit": "ヵ月",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q09",
+     "sent": "11L-s23",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "12〜18",
+       "also": [],
+       "unit": "ヵ月",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11L-q10",
+     "sent": "11L-s24",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "12〜24",
+       "also": [],
+       "unit": "ヵ月",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  },
+  "R": {
+   "sents": [
+    {
+     "id": "11R-s01",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "この時期からは、主に（{{b:11R-q01.1}}）組織が発達するため、筋肉組織の発達に適した栄養バランスの食事に変更する必要がある。",
+     "red": []
+    },
+    {
+     "id": "11R-s02",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "また、４〜５ヵ月齢頃からは（{{b:11R-q02.1}}）組織が発達し始める。",
+     "red": []
+    },
+    {
+     "id": "11R-s03",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "脂肪細胞の過剰な増殖は、成長期の肥満はもちろん、成長後に（{{b:11R-q03.1}}）体質にしてしまう。\n→ちょうどいいぽっちゃり加減にすること！",
+     "red": []
+    },
+    {
+     "id": "11R-s04",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "成長期の過剰なエネルギーや（{{b:11R-q04.1}}）の給与には注意が必要である。",
+     "red": []
+    },
+    {
+     "id": "11R-s05",
+     "head": "◎生後２ヵ月齢以降の体の発達と食事管理・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "特に、大型犬の子犬では、エネルギーの過剰摂取やカルシウムの不必要な補充により、（{{b:11R-q05.1}}）や骨軟骨症などの整形外科疾患を発症させやすくなる。\n→生後５ヵ月齢未満の子犬は、摂取したカルシウムの半分は自動的に吸収してしまう！",
+     "red": []
+    },
+    {
+     "id": "11R-s06",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "〜イヌの妊娠期について〜",
+     "red": []
+    },
+    {
+     "id": "11R-s07",
+     "head": "〜イヌの妊娠期について〜",
+     "src": "print",
+     "ink": "black",
+     "text": "妊娠期は、妊娠前期（胚形成期）と妊娠後期（胎子期）に分けることができる。",
+     "red": []
+    },
+    {
+     "id": "11R-s08",
+     "head": "〜イヌの妊娠期について〜",
+     "src": "print",
+     "ink": "black",
+     "text": "胚形成期：（{{b:11R-q06.1}}）が細胞分裂を繰り返して、胎子の形が出来上がるまでの時期。",
+     "red": []
+    },
+    {
+     "id": "11R-s09",
+     "head": "〜イヌの妊娠期について〜",
+     "src": "print",
+     "ink": "black",
+     "text": "胎子期：胎子の（{{b:11R-q07.1}}）が大きく増加する時期。",
+     "red": []
+    },
+    {
+     "id": "11R-s10",
+     "head": "〜イヌの妊娠期について〜",
+     "src": "print",
+     "ink": "black",
+     "text": "◎胚形成期・・・",
+     "red": []
+    },
+    {
+     "id": "11R-s11",
+     "head": "◎胚形成期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "ほとんどの体の器官がこの時期に形成される。",
+     "red": []
+    },
+    {
+     "id": "11R-s12",
+     "head": "◎胚形成期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "母イヌの体重はあまり増加しない。",
+     "red": []
+    },
+    {
+     "id": "11R-s13",
+     "head": "〜イヌの妊娠期について〜",
+     "src": "print",
+     "ink": "black",
+     "text": "◎胎子期・・・",
+     "red": []
+    },
+    {
+     "id": "11R-s14",
+     "head": "◎胎子期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "胎子は出生時体重の７５％以上がこの時期に成長する。",
+     "red": []
+    },
+    {
+     "id": "11R-s15",
+     "head": "◎胎子期・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "この時期の母イヌは、エネルギー・タンパク質・ミネラルなどの要求量が増加する。",
+     "red": []
+    },
+    {
+     "id": "11R-s16",
+     "head": "〜イヌの妊娠期について〜",
+     "src": "print",
+     "ink": "black",
+     "text": "妊娠（{{b:11R-q08.1}}）日目頃から骨の石灰化が始まり、レントゲン検査で胎子の頭数が確認できるようになる。",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "11R-q01",
+     "sent": "11R-s01",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "筋肉",
+       "also": [
+        "きんにく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q02",
+     "sent": "11R-s02",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "脂肪",
+       "also": [
+        "しぼう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q03",
+     "sent": "11R-s03",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "太りやすくやせにくい",
+       "also": [
+        "ふとりやすくやせにくい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q04",
+     "sent": "11R-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "カルシウム",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q05",
+     "sent": "11R-s05",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "骨格形成異常",
+       "also": [
+        "こっかくけいせいいじょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q06",
+     "sent": "11R-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "受精卵",
+       "also": [
+        "じゅせいらん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q07",
+     "sent": "11R-s09",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "体重",
+       "also": [
+        "たいじゅう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "11R-q08",
+     "sent": "11R-s16",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "33〜39",
+       "also": [],
+       "unit": "日",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "11R-s10",
+     "text": "前期",
+     "why": "印字の見出し「◎胚形成期・・・」の右の赤字。上の印字「妊娠前期（胚形成期）」と同じことを書き添えた目印で、問にすると見出しだけが手がかりになるため問にしない"
+    }
+   ],
+   "no_answer": []
+  }
+ }
+}

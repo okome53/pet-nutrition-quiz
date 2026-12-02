@@ -1,3 +1,12 @@
 {
-  "05L-q04": null
+  "05L-q04": null,
+  "10L-q01": null,
+  "10L-q02": null,
+  "10L-q03": null,
+  "10L-q04": {"sent": "05L-s08", "via": "エネルギー源"},
+  "10L-q05": null,
+  "10L-q06": null,
+  "10L-q07": {"sent": "11R-s05", "via": "大型犬"},
+  "10L-q08": null,
+  "10L-q09": null
 }

@@ -1,0 +1,167 @@
+{
+ "page": 14,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "14L-s01",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎交配後の妊娠診断法は？：{{b:14L-q01.1}}",
+     "red": []
+    },
+    {
+     "id": "14L-s02",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎乳腺腫瘍の発生リスクについて。",
+     "red": []
+    },
+    {
+     "id": "14L-s03",
+     "head": "◎乳腺腫瘍の発生リスクについて。",
+     "src": "print",
+     "ink": "black",
+     "text": "初回発情（{{b:14L-q02.1}}）に手術をすれば、ほぼ予防できる。",
+     "red": []
+    },
+    {
+     "id": "14L-s04",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎避妊手術と去勢手術のメリット、デメリットについて、一つずつ挙げよ。",
+     "red": []
+    },
+    {
+     "id": "14L-s05",
+     "head": "◎避妊手術と去勢手術のメリット、デメリットについて、一つずつ挙げよ。",
+     "src": "hand",
+     "ink": "black",
+     "text": "{{b:14L-q03.1}}・{{b:14L-q03.2}}）メリット",
+     "red": []
+    },
+    {
+     "id": "14L-s06",
+     "head": "◎避妊手術と去勢手術のメリット、デメリットについて、一つずつ挙げよ。",
+     "src": "hand",
+     "ink": "black",
+     "text": "{{b:14L-q04.1}}・{{b:14L-q04.2}}）デメリット",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "14L-q01",
+     "sent": "14L-s01",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "超音波検査",
+       "also": [
+        "ちょうおんぱけんさ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "14L-q02",
+     "sent": "14L-s03",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "前",
+       "also": [
+        "まえ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "14L-q03",
+     "sent": "14L-s05",
+     "groups": [
+      [
+       1,
+       2
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "望まない妊娠の防止",
+       "also": [
+        "のぞまないにんしんのぼうし"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "最後から 2 字目は「防」か「阻」。右上に点があり、つくりが「方」の形に近いので「防」とした"
+      },
+      {
+       "k": 2,
+       "answer": "生活の質の向上",
+       "also": [
+        "せいかつのしつのこうじょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "字が薄い。拡大して「生活の質の向上」と読んだ"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "14L-q04",
+     "sent": "14L-s06",
+     "groups": [
+      [
+       1,
+       2
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "全身麻酔のリスク",
+       "also": [
+        "ぜんしんますいのりすく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "肥満になりやすくなる",
+       "also": [
+        "ひまんになりやすくなる"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "字が薄い。拡大して「肥満になりやすくなる」と読んだ"
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  }
+ }
+}

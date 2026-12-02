@@ -1,0 +1,1537 @@
+{
+  "page": 9,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "09L-s01",
+          "head": "フード量の求め方・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "フード量の求め方・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s02",
+          "head": "フード量の求め方・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1. {{b:09L-q01.1}}（安静時エネルギー要求量）を求める",
+          "red": [
+            "RER"
+          ],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s03",
+          "head": "フード量の求め方・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "2. ライフステージに合わせて{{b:09L-q02.1}}を決める",
+          "red": [
+            "係数"
+          ],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s04",
+          "head": "フード量の求め方・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 係数×RER＝{{b:09L-q03.1}}（一日当たりのエネルギー要求量）",
+          "red": [
+            "DER"
+          ],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s05",
+          "head": "フード量の求め方・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "4. フードの○○○kcal/100gを確認する\n（○○kcal/1g）にすると計算しやすい！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s06",
+          "head": "フード量の求め方・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "5. 計算式に当てはめて計算する\n小数点は切り捨て！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s07",
+          "head": "計算してみよう！！",
+          "src": "print",
+          "ink": "black",
+          "text": "計算してみよう！！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s08",
+          "head": "計算してみよう！！",
+          "src": "print",
+          "ink": "black",
+          "text": "犬）ヒルズ オールスキンバリア　ドライ\n代謝エネルギー100gあたり380kcal",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s09",
+          "head": "計算してみよう！！",
+          "src": "print",
+          "ink": "black",
+          "text": "犬）ヒルズ サイエンス・ダイエット　ペット・エッセンシャル　小型犬用\nマルチケア（避妊・去勢後にも）　超小粒 成犬 1～6歳　ラム＆ライス\n代謝エネルギー100gあたり371kcal",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s10",
+          "head": "計算してみよう！！",
+          "src": "print",
+          "ink": "black",
+          "text": "猫）メタボリックス ドライ\n代謝エネルギー100gあたり347kcal",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s11",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・3.5kgの去勢済みのイヌなら・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s12",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "（{{b:09L-q04.1}}）×3.5（kg）＋（{{b:09L-q04.2}}）＝175（kcal）",
+          "red": [
+            "30",
+            "3.5",
+            "70"
+          ],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s13",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "175×（{{b:09L-q05.1}}）＝280（kcal）",
+          "red": [
+            "1.6"
+          ],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s14",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1gあたり3.8kcal",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s15",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ヒルズ オールスキンバリア　ドライ\n代謝エネルギー100gあたり380kcal",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s16",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "280÷3.8＝73.6・・・（g）",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s17",
+          "head": "・3.5kgの去勢済みのイヌなら・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1日当たり73g与える！！\n朝、夕なら1回に36.5gずつ！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s18",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "Q1：5kgの未避妊雌のイヌなら？\nヒルズ サイエンス・ダイエット　ペット・エッセンシャル　小型犬用 マルチケア（避妊・去勢後にも）　超小粒 成犬 1～6歳　ラム＆ライス\n代謝エネルギー100gあたり371kcal：{{b:09L-q06.1}}",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s19",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "Q2：16kgの肥満傾向のイヌなら？\nヒルズ プリスクリプション・ダイエット（特別療法食）〈犬用〉メタボリックス 小粒 ドライ\n代謝エネルギー100gあたり311kcal：{{b:09L-q07.1}}",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s20",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "Q3：2.8kgの去勢済みのネコなら？\nヒルズ プリスクリプション・ダイエット（特別療法食）〈猫用〉c/d シーディー マルチケア\nチキン ドライ\n代謝エネルギー100gあたり389kcal：{{b:09L-q08.1}}",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s21",
+          "head": "問題解いてみよう！！",
+          "src": "print",
+          "ink": "black",
+          "text": "問題解いてみよう！！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s22",
+          "head": "問題解いてみよう！！",
+          "src": "print",
+          "ink": "black",
+          "text": "Q1：\nQ2：\nQ3：",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "09L-s23",
+          "head": "ボディコンディションスコア（BCS）の基準",
+          "src": "print",
+          "ink": "black",
+          "text": "ボディコンディションスコア（BCS）の基準",
+          "red": [],
+          "chapter": "s8"
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "09L-q01",
+          "sent": "09L-s02",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "RER",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q02",
+          "sent": "09L-s03",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "係数",
+              "also": [
+                "けいすう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q03",
+          "sent": "09L-s04",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "DER",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q04",
+          "sent": "09L-s12",
+          "groups": [],
+          "unsure": "括弧の中の数はピンクの印刷の字（手書きではない）。赤字から空欄を選んだ",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "30",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "70",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q05",
+          "sent": "09L-s13",
+          "groups": [],
+          "unsure": "括弧の中の数はピンクの印刷の字（手書きではない）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "1.6",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q06",
+          "sent": "09L-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "106",
+              "also": [
+                "106g",
+                "1日106g"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "答えは次のスライド 35（問題解いてみよう！！）に書かれた「1日106g」。計算 396÷3.71＝106.7… の小数点以下を切り捨てた数（スライド 31 の「小数点は切り捨て！」のとおり）"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q07",
+          "sent": "09L-s19",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "247",
+              "also": [
+                "247g",
+                "1日247g"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "答えは次のスライド 35 に書かれた「1日247g」。770÷3.11＝247.5… の切り捨て"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09L-q08",
+          "sent": "09L-s20",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "47",
+              "also": [
+                "47g",
+                "1日47g"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "答えは次のスライド 35 に書かれた「1日47g」（「g」が「7」に重なる）。184.8÷3.89＝47.5… の切り捨て"
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "09L-s08",
+          "text": "3.8kcal",
+          "why": "「ドライ」の右から引いた矢印の先の黒の書き込み。100gあたりを1gあたりに直した数で、計算の途中"
+        },
+        {
+          "near": "09L-s18",
+          "text": "1.8／RER＝220／3.71",
+          "why": "黒の書き込み。係数・RER・1gあたりのkcal で、計算の途中（答えはスライド 35 の「1日106g」を問にした）"
+        },
+        {
+          "near": "09L-s19",
+          "text": "1.4／3.11／RER：550",
+          "why": "黒の書き込み。係数・1gあたりのkcal・RER で、計算の途中（答えはスライド 35 の「1日247g」を問にした）"
+        },
+        {
+          "near": "09L-s20",
+          "text": "1.2／3.89／RER＝154",
+          "why": "黒の書き込み。係数・1gあたりのkcal・RER で、計算の途中（答えはスライド 35 の「1日47g」を問にした）"
+        },
+        {
+          "near": "09L-s22",
+          "text": "Q1：30×5＋70＝220／220×1.8＝396／396÷3.71＝106.7…／1日106g",
+          "why": "計算の途中（最後の答え「1日106g」をスライド 34 の Q1 の問にした）"
+        },
+        {
+          "near": "09L-s22",
+          "text": "Q2：30×16＋70＝550／550×1.4＝770／770÷3.11＝247.5…／1日247g",
+          "why": "計算の途中（最後の答え「1日247g」をスライド 34 の Q2 の問にした）"
+        },
+        {
+          "near": "09L-s22",
+          "text": "Q3：30×2.8＋70＝154／154×1.2＝184.8／184.8÷3.89＝47.5…／1日47g",
+          "why": "計算の途中（最後の答え「1日47g」をスライド 34 の Q3 の問にした）"
+        },
+        {
+          "near": "09L-s21",
+          "text": "150＋70＝220 の縦の足し算（薄い）／220×1.8＝1760…396 の筆算／3.71）396 の割り算の筆算（10.・371・3500）",
+          "why": "スライド 35 の枠の上の余白の筆算。計算の途中。1 回目は「130－70＝20」と読んだが、600dpi の拡大で 150・70・220 の縦の足し算（Q1 の 30×5＋70）と読み直した"
+        }
+      ],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "09R-s01",
+          "head": "ネコにとっての炭水化物・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコにとっての炭水化物・・・",
+          "red": []
+        },
+        {
+          "id": "09R-s02",
+          "head": "ネコにとっての炭水化物・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "肉食動物なので、炭水化物の吸収力はイヌに劣る。",
+          "red": []
+        },
+        {
+          "id": "09R-s03",
+          "head": "ネコにとっての炭水化物・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "炭水化物を含んだ食事を食べても、蛋白質や脂肪を主なエネルギー源とする。",
+          "red": []
+        },
+        {
+          "id": "09R-s04",
+          "head": "ネコにとっての炭水化物・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "（{{b:09R-q01.1}}）%以上の炭水化物を含む食事をとると、（{{b:09R-q01.2}}）になることがある。",
+          "red": []
+        },
+        {
+          "id": "09R-s05",
+          "head": "ネコにとっての炭水化物・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "20～35%程度なら、代謝可能。",
+          "red": []
+        },
+        {
+          "id": "09R-s06",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "糖質の種類・・・",
+          "red": []
+        },
+        {
+          "id": "09R-s07",
+          "head": "糖質の種類・・・",
+          "src": "hand",
+          "ink": "red",
+          "text": "{{b:09R-q02.1}}　{{b:09R-q02.2}}　{{b:09R-q02.3}}",
+          "red": []
+        },
+        {
+          "id": "09R-s08",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・単糖類：糖質の基本となる物質。",
+          "red": []
+        },
+        {
+          "id": "09R-s09",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "加水分解した一番（{{b:09R-q03.1}}）分子。",
+          "red": []
+        },
+        {
+          "id": "09R-s10",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "＊ブドウ糖：しょ糖や麦芽糖、グリコーゲンなどを構成する単位。",
+          "red": []
+        },
+        {
+          "id": "09R-s11",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "血液中に（{{b:09R-q04.1}}）として存在する。",
+          "red": []
+        },
+        {
+          "id": "09R-s12",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "＊果糖：果実やハチミツに含まれ、甘みが強い。",
+          "red": []
+        },
+        {
+          "id": "09R-s13",
+          "head": "糖質の種類・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "＊ガラクトース：（{{b:09R-q05.1}}）を構成している糖。",
+          "red": []
+        },
+        {
+          "id": "09R-s14",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・少糖類：単糖が2～6個結合したもの。",
+          "red": []
+        },
+        {
+          "id": "09R-s15",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊二糖類：単糖が2個結合したもの。",
+          "red": []
+        },
+        {
+          "id": "09R-s16",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "しょ糖：（{{b:09R-q06.1}}）＋（{{b:09R-q06.2}}）・・・いわゆる砂糖",
+          "red": []
+        },
+        {
+          "id": "09R-s17",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "麦芽糖：（{{b:09R-q07.1}}）＋（{{b:09R-q07.2}}）・・・水あめ、麦芽あめの主成分",
+          "red": []
+        },
+        {
+          "id": "09R-s18",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "乳糖　：（{{b:09R-q08.1}}）＋（{{b:09R-q08.2}}）・・・乳汁に含まれる",
+          "red": []
+        },
+        {
+          "id": "09R-s19",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊オリゴ糖：二糖類以外の少糖類。",
+          "red": []
+        },
+        {
+          "id": "09R-s20",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・多糖類：単糖が多数結合したもの。",
+          "red": []
+        },
+        {
+          "id": "09R-s21",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊デンプン：植物が（{{b:09R-q09.1}}）によって作ったエネルギーの貯蔵形態。",
+          "red": []
+        },
+        {
+          "id": "09R-s22",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊グリコーゲン：動物の体内での糖質のエネルギー貯蔵形態。",
+          "red": []
+        },
+        {
+          "id": "09R-s23",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "（{{b:09R-q10.1}}）と（{{b:09R-q10.2}}）に貯蔵される。",
+          "red": []
+        },
+        {
+          "id": "09R-s24",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "食物繊維・・・",
+          "red": []
+        },
+        {
+          "id": "09R-s25",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "消化酵素では分解されず、微生物による（{{b:09R-q11.1}}）によって分解される成分。",
+          "red": []
+        },
+        {
+          "id": "09R-s26",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "水に溶ける（{{b:09R-q12.1}}）性と、溶けない（{{b:09R-q12.2}}）性のものがある。",
+          "red": []
+        },
+        {
+          "id": "09R-s27",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "主な働き・・・",
+          "red": []
+        },
+        {
+          "id": "09R-s28",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1.（{{b:09R-q13.1}}）環境を整える：善玉菌が増える。",
+          "red": []
+        },
+        {
+          "id": "09R-s29",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "2.（{{b:09R-q14.1}}）の管理。",
+          "red": []
+        },
+        {
+          "id": "09R-s30",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "3.（{{b:09R-q15.1}}）の管理。",
+          "red": []
+        },
+        {
+          "id": "09R-s31",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "4. 血糖値の上昇を穏やかにする。（{{b:09R-q16.1}}）の吸収抑制。",
+          "red": []
+        },
+        {
+          "id": "09R-s32",
+          "head": "食物繊維・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "5. 有害物質の吸着、（{{b:09R-q17.1}}）。",
+          "red": []
+        },
+        {
+          "id": "09R-s33",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "タンパク質について・・・",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s34",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "タンパク質の役割・・・",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s35",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1. 構造タンパク質：体の組織をつくる",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s36",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 生体反応の触媒：酵素となる",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s37",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "3.（{{b:09R-q18.1}}）調節：ホルモンとなる",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s38",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "4.（{{b:09R-q19.1}}）機能：抗体（グロブリン）などの成分→生体防御",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s39",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "5.（{{b:09R-q20.1}}）（{{b:09R-q20.2}}）の輸送：ヘモグロビン、アルブミン等が働く",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s40",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "6.（{{b:09R-q21.1}}）の調節",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s41",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "7.（{{b:09R-q22.1}}）の調節",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s42",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコのタンパク質・・・",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s43",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコは、エネルギー源としてタンパク質を必要とするため、ヒトの（{{b:09R-q23.1}}）倍、イヌの（{{b:09R-q23.2}}）倍ものタンパク質を必要とする。",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s44",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "タンパク質の必要量（1日 1kgに対して）",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s45",
+          "head": "タンパク質について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ヒト　{{b:09R-q24.1}}　ネコ　{{b:09R-q24.2}}　イヌ　{{b:09R-q24.3}}",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s46",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "アミノ酸について・・・",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s47",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:09R-q25.1}}）アミノ酸：体内で合成できないため、食事から摂取しなければならない。",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s48",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:09R-q26.1}}）アミノ酸：体内で合成できる。",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s49",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・条件的必須アミノ酸　：条件によっては不足するので、食事から摂らなければならない。",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s50",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌ、ネコの必須アミノ酸・・・",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s51",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌ\nロイシン　イソロイシン　バリン\nスレオニン　メチオニン　リジン　アルギニン\nヒスチジン\nフェニルアラニン　トリプトファン",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s52",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコ\nイヌの必須アミノ酸\n＋\nタウリン",
+          "red": [],
+          "chapter": "s3"
+        },
+        {
+          "id": "09R-s53",
+          "head": "アミノ酸について・・・",
+          "src": "print",
+          "ink": "red",
+          "text": "アメフリヒトイロバス　＋タウリン",
+          "red": [],
+          "chapter": "s3"
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "09R-q01",
+          "sent": "09R-s04",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "40",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "消化不良",
+              "also": [
+                "しょうかふりょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q02",
+          "sent": "09R-s07",
+          "groups": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "unsure": "題「糖質の種類・・・」の右に赤で 3 語が並ぶ書き込み。印刷の語の横の手書きの列挙として、題を head にして問にした。1 語目は「ブドウ糖」の「ウ」がつぶれているが、同じスライドの印字と同じ語と読んだ",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ブドウ糖",
+              "also": [
+                "ぶどうとう"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "果糖",
+              "also": [
+                "かとう"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "ショ糖",
+              "also": [
+                "しょとう"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q03",
+          "sent": "09R-s09",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "小さな",
+              "also": [
+                "ちいさな"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q04",
+          "sent": "09R-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "血糖",
+              "also": [
+                "けっとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q05",
+          "sent": "09R-s13",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "乳糖",
+              "also": [
+                "にゅうとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q06",
+          "sent": "09R-s16",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ブドウ糖",
+              "also": [
+                "ぶどうとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "果糖",
+              "also": [
+                "かとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q07",
+          "sent": "09R-s17",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ブドウ糖",
+              "also": [
+                "ぶどうとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "ブドウ糖",
+              "also": [
+                "ぶどうとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q08",
+          "sent": "09R-s18",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ブドウ糖",
+              "also": [
+                "ぶどうとう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "ガラクトース",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q09",
+          "sent": "09R-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "光合成",
+              "also": [
+                "こうごうせい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q10",
+          "sent": "09R-s23",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "肝臓",
+              "also": [
+                "かんぞう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "筋肉",
+              "also": [
+                "きんにく"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q11",
+          "sent": "09R-s25",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "発酵",
+              "also": [
+                "はっこう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q12",
+          "sent": "09R-s26",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "水溶",
+              "also": [
+                "すいよう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "不溶",
+              "also": [
+                "ふよう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q13",
+          "sent": "09R-s28",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "腸内",
+              "also": [
+                "ちょうない"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q14",
+          "sent": "09R-s29",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "体重",
+              "also": [
+                "たいじゅう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q15",
+          "sent": "09R-s30",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "下痢・便秘",
+              "also": [
+                "げり・べんぴ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q16",
+          "sent": "09R-s31",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "コレステロール",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q17",
+          "sent": "09R-s32",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "排出",
+              "also": [
+                "はいしゅつ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q18",
+          "sent": "09R-s37",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "代謝",
+              "also": [
+                "たいしゃ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q19",
+          "sent": "09R-s38",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "免疫",
+              "also": [
+                "めんえき"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q20",
+          "sent": "09R-s39",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "栄養素",
+              "also": [
+                "えいようそ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "酸素",
+              "also": [
+                "さんそ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q21",
+          "sent": "09R-s40",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "体液浸透圧",
+              "also": [
+                "たいえきしんとうあつ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q22",
+          "sent": "09R-s41",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "酸塩基平衡",
+              "also": [
+                "さんえんきへいこう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "赤の答えは括弧の下にはみ出して崩れ、2〜4 文字目が読みにくい。右に黒で書き直した「→酸塩基平衡」で読んだ。黒の 3 文字目は「差」にも見えるが、「其」の下に「土」の形と取り「基」とした"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q23",
+          "sent": "09R-s43",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "5〜6",
+              "also": [],
+              "unit": "倍",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "1.5〜2",
+              "also": [],
+              "unit": "倍",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q24",
+          "sent": "09R-s45",
+          "groups": [],
+          "unsure": "表の「ヒト」「ネコ」「イヌ」の下の空いた行に赤で「1.2g」「7.0g」「4.8g」。表の空欄を答えの欄とみて src を paren にした。表の見出し（白抜きの字）は薄く、「1日 1kgに対して」の読みに少し自信がない",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "1.2",
+              "also": [
+                "1.2g"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "7.0",
+              "also": [
+                "7.0g"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "4.8",
+              "also": [
+                "4.8g"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q25",
+          "sent": "09R-s47",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "必須",
+              "also": [
+                "ひっす"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "09R-q26",
+          "sent": "09R-s48",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "非必須",
+              "also": [
+                "ひひっす"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "09R-s18",
+          "text": "人間用、乳製品はあたえない",
+          "why": "「乳汁」の下の黒の書き込み。「乳」の右上に小さく書き足した字を「製」、その下の崩れた字を「品」と読んだ（1 回目は「乳（ぎゅう）は」、盲読は「乳製品は」。600dpi の拡大で盲読の読みに合わせた）。「用」は「同」「円」にも見える。授業中のメモで、空欄に選べる専門用語が無い"
+        },
+        {
+          "near": "09R-s40",
+          "text": "→体液浸透圧",
+          "why": "括弧の赤の答え（体液浸透圧）を右に黒で書き直したもの。答えは括弧の問にした"
+        },
+        {
+          "near": "09R-s41",
+          "text": "→酸塩基平衡",
+          "why": "括弧の赤の答え（酸塩基平衡）を右に黒で書き直したもの。答えは括弧の問にした"
+        },
+        {
+          "near": "09R-s53",
+          "text": "アメフリヒトイロバス　＋タウリン",
+          "why": "印刷の赤字（ピンク）の語呂合わせ。文全体が語呂なので空欄にすると文の大部分が空欄になる"
+        },
+        {
+          "near": "09R-s52",
+          "text": "猫には必要",
+          "why": "表の「タウリン」の下のピンクの下線から矢印を引いた赤の書き込み。印刷の「タウリン」への注記で、空欄に選べる語が文に無い"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}

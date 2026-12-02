@@ -1,0 +1,1218 @@
+{
+ "page": 8,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "08L-s01",
+     "head": "栄養について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養について・・・",
+     "red": []
+    },
+    {
+     "id": "08L-s02",
+     "head": "栄養について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養とは・・・\n{{b:08L-q01.1}}→{{b:08L-q01.2}}→{{b:08L-q01.3}}→{{b:08L-q01.4}}の流れのことをいう！",
+     "red": [
+      "食べ物を食べる",
+      "消化吸収する",
+      "代謝する",
+      "排泄する"
+     ]
+    },
+    {
+     "id": "08L-s03",
+     "head": "栄養素とは・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養素とは・・・",
+     "red": []
+    },
+    {
+     "id": "08L-s04",
+     "head": "栄養素とは・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "動物が生きるために必要な（{{b:08L-q02.1}}）という働きのために、体外から取り入れなければならない（{{b:08L-q02.2}}）中の成分。",
+     "red": [
+      "栄養",
+      "食餌"
+     ]
+    },
+    {
+     "id": "08L-s05",
+     "head": "栄養素の主な働き・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養素の主な働き・・・",
+     "red": []
+    },
+    {
+     "id": "08L-s06",
+     "head": "栄養素の主な働き・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "1.（{{b:08L-q03.1}}）となる。",
+     "red": [
+      "エネルギー源"
+     ]
+    },
+    {
+     "id": "08L-s07",
+     "head": "栄養素の主な働き・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "2.体の（{{b:08L-q04.1}}）成分となる。",
+     "red": [
+      "構成"
+     ]
+    },
+    {
+     "id": "08L-s08",
+     "head": "栄養素の主な働き・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "3.体の機能を（{{b:08L-q05.1}}）する。",
+     "red": [
+      "維持・調節"
+     ]
+    },
+    {
+     "id": "08L-s09",
+     "head": "栄養素の種類・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養素の種類・・・",
+     "red": []
+    },
+    {
+     "id": "08L-s10",
+     "head": "栄養素の種類・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "1.（{{b:08L-q06.1}}）\n2.（{{b:08L-q06.2}}）\n3.（{{b:08L-q06.3}}）\n4.（{{b:08L-q06.4}}）\n5.（{{b:08L-q06.5}}）\n6.（{{b:08L-q06.6}}）",
+     "red": [
+      "炭水化物",
+      "タンパク質",
+      "脂質",
+      "ビタミン",
+      "ミネラル",
+      "水"
+     ]
+    },
+    {
+     "id": "08L-s11",
+     "head": "栄養素とその役割・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養素とその役割・・・",
+     "red": []
+    },
+    {
+     "id": "08L-s12",
+     "head": "栄養素とその役割・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "エネルギー源：{{b:08L-q07.1}}・{{b:08L-q07.2}}・{{b:08L-q07.3}}",
+     "red": [
+      "炭水化物",
+      "タンパク質",
+      "脂質"
+     ]
+    },
+    {
+     "id": "08L-s13",
+     "head": "栄養素とその役割・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "体の構成成分：{{b:08L-q08.1}}・{{b:08L-q08.2}}・{{b:08L-q08.3}}・{{b:08L-q08.4}}",
+     "red": [
+      "タンパク質",
+      "脂質",
+      "ミネラル",
+      "水"
+     ]
+    },
+    {
+     "id": "08L-s14",
+     "head": "栄養素とその役割・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "体の機能の維持、調節：{{b:08L-q09.1}}・{{b:08L-q09.2}}・{{b:08L-q09.3}}・{{b:08L-q09.4}}",
+     "red": [
+      "タンパク質",
+      "ビタミン",
+      "ミネラル",
+      "脂質"
+     ]
+    },
+    {
+     "id": "08L-s15",
+     "head": "フードに含まれている栄養素・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "フードに含まれている栄養素・・・",
+     "red": []
+    },
+    {
+     "id": "08L-s16",
+     "head": "フードに含まれている栄養素・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "フード：水・固形物",
+     "red": []
+    },
+    {
+     "id": "08L-s17",
+     "head": "フードに含まれている栄養素・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "{{b:08L-q10.1}}：炭水化物・脂質・タンパク質・ビタミン",
+     "red": [
+      "有機物"
+     ]
+    },
+    {
+     "id": "08L-s18",
+     "head": "フードに含まれている栄養素・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "{{b:08L-q11.1}}：ミネラル",
+     "red": [
+      "無機物"
+     ]
+    },
+    {
+     "id": "08L-s19",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "炭水化物について・・・",
+     "red": [],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s20",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "炭水化物とは・・・\n（{{b:08L-q12.1}}）（{{b:08L-q12.2}}）（{{b:08L-q12.3}}）で構成される栄養素。",
+     "red": [
+      "炭素",
+      "水素",
+      "酸素"
+     ],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s21",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "（{{b:08L-q13.1}}）と（{{b:08L-q13.2}}）が含まれる。",
+     "red": [
+      "糖質",
+      "繊維質"
+     ],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s22",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌにとっての炭水化物・・・",
+     "red": [],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s23",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "蛋白質や脂肪からエネルギーを作り出すことはできるが、食事に炭水化物が含まれていれば、これを利用してエネルギーを作るため、蛋白質を他の目的に利用できる。",
+     "red": [],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s24",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "妊娠中、授乳中は（{{b:08L-q14.1}}）の必要性が（{{b:08L-q14.2}}）する。",
+     "red": [
+      "グルコース",
+      "増加"
+     ],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s25",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "食事中、最低（{{b:08L-q15.1}}）%の炭水化物が含まれていることが推奨！",
+     "red": [
+      "23"
+     ],
+     "chapter": "s2"
+    },
+    {
+     "id": "08L-s26",
+     "head": "炭水化物について・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "市販フードには30〜60%含まれる。",
+     "red": [],
+     "chapter": "s2"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "08L-q01",
+     "sent": "08L-s02",
+     "groups": [],
+     "unsure": "赤の手書きは印刷の「栄養とは・・・」と「の流れのことをいう！」の間の空いた所に書かれている（印刷の括弧は無い）。資料が答えを書かせる所とみて paren にした。矢印（→）も手書きで、書かれた向きのとおりに並べた",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "食べ物を食べる",
+       "also": [
+        "たべものをたべる"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "消化吸収する",
+       "also": [
+        "しょうかきゅうしゅうする",
+        "消化吸収"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "代謝する",
+       "also": [
+        "たいしゃする",
+        "代謝"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 4,
+       "answer": "排泄する",
+       "also": [
+        "はいせつする",
+        "排泄"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q02",
+     "sent": "08L-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "栄養",
+       "also": [
+        "えいよう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "食餌",
+       "also": [
+        "しょくじ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q03",
+     "sent": "08L-s06",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "エネルギー源",
+       "also": [
+        "えねるぎーげん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q04",
+     "sent": "08L-s07",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "構成",
+       "also": [
+        "こうせい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q05",
+     "sent": "08L-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "維持・調節",
+       "also": [
+        "いじ・ちょうせつ",
+        "維持、調節"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q06",
+     "sent": "08L-s10",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "unsure": "右の 3 本の括弧（1〜3・1〜5・1〜6 をまとめる線）に書き込みは無い。1〜3 と 4〜5 は括弧でまとめられているので、それぞれ順不同の組にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "炭水化物",
+       "also": [
+        "たんすいかぶつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "タンパク質",
+       "also": [
+        "たんぱくしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "脂質",
+       "also": [
+        "ししつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 4,
+       "answer": "ビタミン",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 5,
+       "answer": "ミネラル",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 6,
+       "answer": "水",
+       "also": [
+        "みず"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q07",
+     "sent": "08L-s12",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     "unsure": "資料の手書きの答えは印刷の文の外（表の空いた欄・木の図の空いた枝）にある。資料が答えを書かせる所とみて paren にし、文は SCHEMA の「答えを書く問」の形（見出しの語＋：＋・でつなぐ）に並べた",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "炭水化物",
+       "also": [
+        "たんすいかぶつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "タンパク質",
+       "also": [
+        "たんぱくしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "脂質",
+       "also": [
+        "ししつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q08",
+     "sent": "08L-s13",
+     "groups": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "unsure": "資料の手書きの答えは印刷の文の外（表の空いた欄・木の図の空いた枝）にある。資料が答えを書かせる所とみて paren にし、文は SCHEMA の「答えを書く問」の形（見出しの語＋：＋・でつなぐ）に並べた",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "タンパク質",
+       "also": [
+        "たんぱくしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "脂質",
+       "also": [
+        "ししつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "ミネラル",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 4,
+       "answer": "水",
+       "also": [
+        "みず"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q09",
+     "sent": "08L-s14",
+     "groups": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "unsure": "資料の手書きの答えは印刷の文の外（表の空いた欄・木の図の空いた枝）にある。資料が答えを書かせる所とみて paren にし、文は SCHEMA の「答えを書く問」の形（見出しの語＋：＋・でつなぐ）に並べた",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "タンパク質",
+       "also": [
+        "たんぱくしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "ビタミン",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "ミネラル",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 4,
+       "answer": "脂質",
+       "also": [
+        "ししつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q10",
+     "sent": "08L-s17",
+     "groups": [],
+     "unsure": "木の図（フード→水／固形物、固形物→有機物／無機物、有機物→炭水化物・脂質・タンパク質・ビタミン、無機物→ミネラル）を、枝ごとに「枝の元：枝の先」の形で文にした。「有機物」は固形物から分かれる枝の空いた所に赤で書かれている",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "有機物",
+       "also": [
+        "ゆうきぶつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q11",
+     "sent": "08L-s18",
+     "groups": [],
+     "unsure": "木の図の枝を文にした（有機物の問と同じ）。「無機物」は固形物から分かれるもう 1 つの枝に赤で書かれている",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "無機物",
+       "also": [
+        "むきぶつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q12",
+     "sent": "08L-s20",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "炭素",
+       "also": [
+        "たんそ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "水素",
+       "also": [
+        "すいそ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "酸素",
+       "also": [
+        "さんそ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q13",
+     "sent": "08L-s21",
+     "groups": [
+      [
+       1,
+       2
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "糖質",
+       "also": [
+        "とうしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "繊維質",
+       "also": [
+        "せんいしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q14",
+     "sent": "08L-s24",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "グルコース",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "増加",
+       "also": [
+        "ぞうか"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08L-q15",
+     "sent": "08L-s25",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "23",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  },
+  "R": {
+   "sents": [
+    {
+     "id": "08R-s01",
+     "head": "ボディコンディションスコア（BCS）の基準",
+     "src": "print",
+     "ink": "black",
+     "text": "ボディコンディションスコア（BCS）の基準",
+     "red": []
+    },
+    {
+     "id": "08R-s02",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌとネコの食性・・・",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s03",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・イヌ：肉食に近い（{{b:08R-q01.1}}）動物",
+     "red": [
+      "雑食"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s04",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・ネコ：厳格な（{{b:08R-q02.1}}）動物",
+     "red": [
+      "肉食"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s05",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・消化の違い：歯・・・イヌは臼歯が多い",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s06",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "腸・・・イヌの方が（{{b:08R-q03.1}}）、盲腸も（{{b:08R-q03.2}}）",
+     "red": [
+      "長く",
+      "大きい"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s07",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "→イヌの方が植物を食べる機会が多いことを反映している。",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s08",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・狩りのパターン：イヌは（{{b:08R-q04.1}}）捕食者",
+     "red": [
+      "群"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s09",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "ネコは（{{b:08R-q05.1}}）捕食者",
+     "red": [
+      "単独"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s10",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・採食パターン：イヌは1日1食、または2食。夜間に食べる習慣はない。\n1回の食事量は多く、食事間隔が長くても耐えられる。",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s11",
+     "head": "イヌとネコの食性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "ネコは昼夜を問わず、少しずつ何回にも分けて食べる。",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s12",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌとネコの嗜好と嗜好性・・・",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s13",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・味・・・苦み：イヌもネコも{{b:08R-q06.1}}",
+     "red": [
+      "嫌う"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s14",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "甘み：イヌは{{b:08R-q07.1}}が、ネコは{{b:08R-q07.2}}",
+     "red": [
+      "大変好む",
+      "感じない"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s15",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "酸味：ねこは中鎖カルボン酸が嫌い、クエン酸などは好む",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s16",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "塩味：イヌもネコも感受性が{{b:08R-q08.1}}",
+     "red": [
+      "感受性が弱い"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s17",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・嗜好の定着・・・{{b:08R-q09.1}}に食べた味が、その後の嗜好を決定する傾向がある。",
+     "red": [
+      "離乳時に食べた味"
+     ],
+     "chapter": "s7"
+    },
+    {
+     "id": "08R-s18",
+     "head": "イヌとネコの嗜好と嗜好性・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "一般的に、ネコはイヌよりも食に対して{{b:08R-q10.1}}で{{b:08R-q10.2}}である。",
+     "red": [
+      "ネコはイヌよりも食に対して頑固で気まぐれ"
+     ],
+     "chapter": "s7"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "08R-q01",
+     "sent": "08R-s03",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "雑食",
+       "also": [
+        "ざっしょく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q02",
+     "sent": "08R-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "肉食",
+       "also": [
+        "にくしょく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q03",
+     "sent": "08R-s06",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "長く",
+       "also": [
+        "ながく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "大きい",
+       "also": [
+        "おおきい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q04",
+     "sent": "08R-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "群",
+       "also": [
+        "むれ",
+        "ぐん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q05",
+     "sent": "08R-s09",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "単独",
+       "also": [
+        "たんどく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q06",
+     "sent": "08R-s13",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "嫌う",
+       "also": [
+        "きらう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q07",
+     "sent": "08R-s14",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "大変好む",
+       "also": [
+        "たいへんこのむ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "感じない",
+       "also": [
+        "かんじない"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q08",
+     "sent": "08R-s16",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "弱い",
+       "also": [
+        "よわい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q09",
+     "sent": "08R-s17",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "離乳時",
+       "also": [
+        "りにゅうじ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "08R-q10",
+     "sent": "08R-s18",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "頑固",
+       "also": [
+        "がんこ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "気まぐれ",
+       "also": [
+        "きまぐれ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  }
+ }
+}

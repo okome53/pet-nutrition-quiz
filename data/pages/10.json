@@ -1,0 +1,1188 @@
+{
+  "page": 10,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "10L-s01",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "脂肪について・・・",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s02",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "＊脂肪の消化・吸収・・・",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s03",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "胃から十二指腸に入った（{{b:10L-q01.1}}）は、胆汁酸の作用により、ミセルを形成して　（{{b:10L-q01.2}}）\n（：水分と油分が混ざった状態）される。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s04",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "これが膵臓の消化酵素（{{b:10L-q02.1}}）により、ジアシルグリセロールや、モノアシルグリセロール、遊離脂肪酸に分解されて小腸の微絨毛から吸収され、再び小腸細胞で（{{b:10L-q02.2}}）に合成される。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s05",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "小腸細胞内で再合成された（{{b:10L-q03.1}}）は、コレステロールやリン脂質と共に、タンパク質に覆われて、リンパ液や血液に溶ける性質を持つカイロミクロンという粒子になる。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s06",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "これはリンパ管→胸管→左頸静脈から大循環に入り、全身を循環しながら、組織細胞に中性脂肪を受け渡し。肝臓へ戻る。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s07",
+          "head": "脂肪について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "脂肪組織に取り込まれた中性脂肪は、必要に応じて脂肪酸とグリセロールに分解され、\n（{{b:10L-q04.1}}）として使われる。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s08",
+          "head": "イヌの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌの脂質・・・",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s09",
+          "head": "イヌの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "維持期用の動物ドッグフードには、食事中の乾物あたり最低（{{b:10L-q05.1}}）%の脂肪が、成長期用や妊娠・授乳期用には最低（{{b:10L-q05.2}}）%（：一般的には20～25%）の脂肪が含まれることが基準とされている。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s10",
+          "head": "イヌの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "高齢期には（{{b:10L-q06.1}}）%含まれていれば問題ない。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s11",
+          "head": "イヌの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ただし、大型犬や超大型犬の子犬には、エネルギー量の過剰摂取を避けるため（：骨格異常が起こることがある）、成長期用のフードでは乾物あたり（{{b:10L-q07.1}}）%程度の脂肪を含んだフードが推奨される。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s12",
+          "head": "ネコの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコの脂質・・・",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s13",
+          "head": "ネコの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "最低でも食事中の乾物あたり（{{b:10L-q08.1}}）%が基準。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s14",
+          "head": "ネコの脂質・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "成長期用フードには（{{b:10L-q09.1}}）%程度、維持期用や高齢期用には（{{b:10L-q09.2}}）%程度の脂肪含有量が良い。",
+          "red": [],
+          "chapter": "s4"
+        },
+        {
+          "id": "10L-s15",
+          "head": "ビタミンについて・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ビタミンについて・・・",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s16",
+          "head": "ビタミンについて・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・脂溶性ビタミン\nビタミン",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s17",
+          "head": "・脂溶性ビタミン",
+          "src": "hand",
+          "ink": "red",
+          "text": "{{b:10L-q10.1}}、{{b:10L-q10.2}}、{{b:10L-q10.3}}、{{b:10L-q10.4}}",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s18",
+          "head": "ビタミンについて・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "毎日摂取しなくてもいい\n過剰症が起きやすい",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s19",
+          "head": "ビタミンについて・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・水溶性ビタミン\nビタミン",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s20",
+          "head": "・水溶性ビタミン",
+          "src": "hand",
+          "ink": "red",
+          "text": "{{b:10L-q11.1}}、{{b:10L-q11.2}}",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s21",
+          "head": "ビタミンについて・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "毎日摂取したほうがいい\n過剰症は起きにくい",
+          "red": [],
+          "chapter": "s5"
+        },
+        {
+          "id": "10L-s22",
+          "head": "添加物について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "添加物について・・・",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s23",
+          "head": "添加物について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "添加物の役割・・・",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s24",
+          "head": "添加物について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1.（{{b:10L-q12.1}}）を整える。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s25",
+          "head": "添加物について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "2. フードの（{{b:10L-q13.1}}）を保つ。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s26",
+          "head": "添加物について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 美しく、（{{b:10L-q14.1}}）する。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s27",
+          "head": "ペットフードに使用される添加物の種類",
+          "src": "print",
+          "ink": "black",
+          "text": "ペットフードに使用される添加物の種類",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s28",
+          "head": "ペットフードに使用される添加物の種類",
+          "src": "print",
+          "ink": "black",
+          "text": "栄養添加物：\nビタミンやミネラル、アミノ酸など、栄養バランスを整えるために使用される。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s29",
+          "head": "ペットフードに使用される添加物の種類",
+          "src": "print",
+          "ink": "black",
+          "text": "品質保持の添加物：\n酸化防止剤（例：エトキシキン、BHA、BHT）、保存料、発色剤など。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s30",
+          "head": "ペットフードに使用される添加物の種類",
+          "src": "print",
+          "ink": "black",
+          "text": "嗜好性増進の添加物：\nフレーバーなど、ペットが食べやすいように食欲を増進させるために使用される。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s31",
+          "head": "ペットフードに使用される添加物の種類",
+          "src": "print",
+          "ink": "black",
+          "text": "増粘剤・安定剤：\nウェットフードなどで、食品の均一性や食感を保つために使用される。\n（例：寒天、カラギーナ）",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s32",
+          "head": "注意すべき添加物",
+          "src": "print",
+          "ink": "black",
+          "text": "注意すべき添加物",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s33",
+          "head": "注意すべき添加物",
+          "src": "print",
+          "ink": "black",
+          "text": "酸化防止剤：\nBHA（ブチルヒドロキシアニソール）やBHT（ジブチルヒドロキシトルエン）、エトキシキンは、犬の健康に悪影響を及ぼす可能性が指摘されている。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s34",
+          "head": "注意すべき添加物",
+          "src": "print",
+          "ink": "black",
+          "text": "着色料：\n一部の合成着色料は避けるべき。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10L-s35",
+          "head": "注意すべき添加物",
+          "src": "print",
+          "ink": "black",
+          "text": "亜硝酸ナトリウム：\n発がん性が疑われており、使用が制限されている。",
+          "red": [],
+          "chapter": "s6"
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "10L-q01",
+          "sent": "10L-s03",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "中性脂肪",
+              "also": [
+                "ちゅうせいしぼう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "乳化",
+              "also": [
+                "にゅうか"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q02",
+          "sent": "10L-s04",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "リパーゼ",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「パ」の右肩の印がつぶれて濁点にも見え「リバーゼ」とも読める。消化酵素の名として「リパーゼ」とした"
+            },
+            {
+              "k": 2,
+              "answer": "中性脂肪",
+              "also": [
+                "ちゅうせいしぼう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q03",
+          "sent": "10L-s05",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "中性脂肪",
+              "also": [
+                "ちゅうせいしぼう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q04",
+          "sent": "10L-s07",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "エネルギー源",
+              "also": [
+                "エネルギーげん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q05",
+          "sent": "10L-s09",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "5",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "8",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q06",
+          "sent": "10L-s10",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "7〜10",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q07",
+          "sent": "10L-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "8〜12",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": "答えは括弧の中ではなく括弧の下に書かれている。括弧の答えとみた"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q08",
+          "sent": "10L-s13",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "9",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q09",
+          "sent": "10L-s14",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "18〜35",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "10〜30",
+              "also": [],
+              "unit": "%",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q10",
+          "sent": "10L-s17",
+          "groups": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "A",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "D",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "E",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 4,
+              "answer": "K",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q11",
+          "sent": "10L-s20",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "B群",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "C群",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q12",
+          "sent": "10L-s24",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "栄養バランス",
+              "also": [
+                "えいようバランス"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q13",
+          "sent": "10L-s25",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "品質",
+              "also": [
+                "ひんしつ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10L-q14",
+          "sent": "10L-s26",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "おいしく",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "10R-s01",
+          "head": "安全なペットフードを選ぶためのポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "安全なペットフードを選ぶためのポイント",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10R-s02",
+          "head": "安全なペットフードを選ぶためのポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "成分表示の確認：\n製品の成分表示をよく確認し、注意すべき添加物が含まれていないかチェックしよう。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10R-s03",
+          "head": "安全なペットフードを選ぶためのポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "添加物フリーの製品を選ぶ：\n無添加や、添加物を最小限に抑えた製品を選ぶのも一つの方法。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10R-s04",
+          "head": "安全なペットフードを選ぶためのポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "総合栄養食か確認する：\n総合栄養食と表示されている製品は、AAFCO（米国飼料検査官協会）などの基準を満たしており、栄養バランスが確保されていると考えられる。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10R-s05",
+          "head": "安全なペットフードを選ぶためのポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "信頼できる情報源を活用する：\nペットフード公正取引協議会や各メーカーのウェブサイトなどで、添加物に関する情報を確認しよう。",
+          "red": [],
+          "chapter": "s6"
+        },
+        {
+          "id": "10R-s06",
+          "head": "カロリー計算について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "カロリー計算について・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s07",
+          "head": "カロリー計算について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "エネルギー含量について・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s08",
+          "head": "カロリー計算について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・総エネルギー（GE）：（{{b:10R-q01.1}}）中に蓄えられたエネルギー",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s09",
+          "head": "カロリー計算について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・可消化エネルギー（DE）：（{{b:10R-q02.1}}）可能なエネルギー",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s10",
+          "head": "カロリー計算について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・代謝エネルギー（ME）：DEから（{{b:10R-q03.1}}）中エネルギーを差し引いたもの",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s11",
+          "head": "カロリー計算について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・正味エネルギー（NE）：MEから（{{b:10R-q04.1}}）として失われるエネルギーを差し引いたもの",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s12",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "※NEの測定は容易ではないため、イヌやネコを含む多くの動物では、食事エネルギーの評価単位として代謝エネルギーが用いられる。",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s13",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "祖蛋白：{{b:10R-q05.1}}　祖脂肪：{{b:10R-q05.2}}　NFE：{{b:10R-q05.3}}",
+          "red": [
+            "3.5kcal",
+            "8.5kcal",
+            "3.5kcal"
+          ],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s14",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "とみなして計算される。",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s15",
+          "head": "動物のエネルギー要求量・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "動物のエネルギー要求量・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s16",
+          "head": "動物のエネルギー要求量・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・基礎代謝エネルギー（BER）：最低限の（{{b:10R-q06.1}}）に必要なエネルギー",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s17",
+          "head": "動物のエネルギー要求量・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:10R-q07.1}}）時エネルギー要求量（RER）：眠らず安静にし、食事をしている時に必要なエネルギー",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s18",
+          "head": "動物のエネルギー要求量・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:10R-q08.1}}）エネルギー要求量（MER）：採食、自然の活動をしている時に必要なエネルギー",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s19",
+          "head": "動物のエネルギー要求量・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "→1日あたりのエネルギー要求量：（{{b:10R-q09.1}}）！！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s20",
+          "head": "まずは・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "まずは・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s21",
+          "head": "まずは・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "基準となる安静時エネルギー要求量（RER）を算出する！",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s22",
+          "head": "まずは・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "２～４５kgの子の場合：",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s23",
+          "head": "まずは・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "RER＝（{{b:10R-q10.1}}）×体重（kg）＋（{{b:10R-q10.2}}）",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s24",
+          "head": "まずは・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "または・・・",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s25",
+          "head": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "src": "print",
+          "ink": "black",
+          "text": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s26",
+          "head": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "src": "print",
+          "ink": "black",
+          "text": "ライフステージ、活動量に応じた1日当たりの平均エネルギー要求量",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s27",
+          "head": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "src": "print",
+          "ink": "black",
+          "text": "エネルギーを消費せず体温調整できる環境下で食事を与えられた、正常な動物の安静時のエネルギー要求量",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s28",
+          "head": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "src": "print",
+          "ink": "red",
+          "text": "安静時エネルギー要求量（RER）\n＝{{b:10R-q11.1}}×（体重）{{b:10R-q11.2}}",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s29",
+          "head": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "src": "print",
+          "ink": "black",
+          "text": "電卓を使うと――\n体重×体重×体重＝○○○に\n√を2回押して×70＝RER",
+          "red": [],
+          "chapter": "s8"
+        },
+        {
+          "id": "10R-s30",
+          "head": "1日当たりのエネルギー要求量（DER）は\nRER×活動係数で計算",
+          "src": "print",
+          "ink": "black",
+          "text": "図1　1日当たりのエネルギー要求量（DER）",
+          "red": [],
+          "chapter": "s8"
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "10R-q01",
+          "sent": "10R-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "有機物",
+              "also": [
+                "ゆうきぶつ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q02",
+          "sent": "10R-s09",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "吸収",
+              "also": [
+                "きゅうしゅう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q03",
+          "sent": "10R-s10",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "尿",
+              "also": [
+                "にょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "字形は「保」にも見える（左の縦画が「亻」のよう）。「保中エネルギー」では語にならず、「尸」の左払いが「亻」に見えたと取り「尿」とした"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q04",
+          "sent": "10R-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "熱",
+              "also": [
+                "ねつ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q05",
+          "sent": "10R-s13",
+          "groups": [],
+          "unsure": "数値はピンクの印刷の字。「祖蛋白」「祖脂肪」は印字のまま写した（「粗」の誤字かもしれない）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "3.5kcal",
+              "also": [
+                "3.5"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "8.5kcal",
+              "also": [
+                "8.5"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "3.5kcal",
+              "also": [
+                "3.5"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q06",
+          "sent": "10R-s16",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "生命維持",
+              "also": [
+                "せいめいいじ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "答えは括弧の上にはみ出して書かれている。括弧の答えとみた"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q07",
+          "sent": "10R-s17",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "休息",
+              "also": [
+                "きゅうそく"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q08",
+          "sent": "10R-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "維持",
+              "also": [
+                "いじ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "答えは括弧の下にはみ出して書かれている。括弧の答えとみた"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q09",
+          "sent": "10R-s19",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "DER",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": "答えは括弧の下に書かれている。括弧の答えとみた"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q10",
+          "sent": "10R-s23",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "30",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "70",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "10R-q11",
+          "sent": "10R-s28",
+          "groups": [],
+          "unsure": "スライドに貼られた本のページの写真の中の、ピンクの印刷の字。写真がぼやけていて、指数の「0.75」は小さく読みにくい",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "70",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "0.75",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "10R-s13",
+          "text": "可溶性無",
+          "why": "「NFE：3.5kcal」の下の赤の書き込み。途中で切れた語で、印刷の文に同じ語が無い"
+        },
+        {
+          "near": "10R-s20",
+          "text": "☆",
+          "why": "スライドの左上の角に黒で大きく描いた星の印"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}

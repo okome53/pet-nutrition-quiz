@@ -1,0 +1,1070 @@
+{
+ "page": 13,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "13L-s01",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎栄養素とは・・・動物が生きるために必要な栄養という働きのために、体外から取り入れなければならない（{{b:13L-q01.1}}）",
+     "red": []
+    },
+    {
+     "id": "13L-s02",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎フードの与え方の方法の中で、太りやすい方法はどれか。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13L-s03",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎ドライフードの水分は（{{b:13L-q03.1}}）%以下。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13L-s04",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎ウェットフードの水分は（{{b:13L-q04.1}}）%程度。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13L-s05",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎栄養とは、（{{b:13L-q05.1}}）を食べる→（{{b:13L-q05.2}}）する→（{{b:13L-q05.3}}）する→排泄する、の流れのことをいう。",
+     "red": []
+    },
+    {
+     "id": "13L-s06",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎栄養素の主な働きを３つ答えてみよう。：{{b:13L-q06.1}}・{{b:13L-q06.2}}・{{b:13L-q06.3}}",
+     "red": []
+    },
+    {
+     "id": "13L-s07",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎五大栄養素を答えてみよう。：{{b:13L-q07.1}}・{{b:13L-q07.2}}・{{b:13L-q07.3}}・{{b:13L-q07.4}}・{{b:13L-q07.5}}",
+     "red": []
+    },
+    {
+     "id": "13L-s08",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎動物にとって、生命の維持に必要なのは（{{b:13L-q08.1}}）。",
+     "red": []
+    },
+    {
+     "id": "13L-s09",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎食物繊維は、水に溶ける（{{b:13L-q09.1}}）性と、溶けない（{{b:13L-q09.2}}）性がある。",
+     "red": [],
+     "chapter": "s2"
+    },
+    {
+     "id": "13L-s10",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎食物繊維の主な働きを書きましょう。：{{b:13L-q10.1}}・{{b:13L-q10.2}}・{{b:13L-q10.3}}・{{b:13L-q10.4}}・{{b:13L-q10.5}}",
+     "red": [],
+     "chapter": "s2"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "13L-q01",
+     "sent": "13L-s01",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "食事中の成分",
+       "also": [
+        "しょくじちゅうのせいぶん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "13L-q02",
+     "sent": "13L-s02",
+     "choices": [
+      {
+       "k": "A",
+       "t": "自由採食"
+      },
+      {
+       "k": "B",
+       "t": "定量給餌法"
+      },
+      {
+       "k": "C",
+       "t": "定時給餌法"
+      }
+     ],
+     "answer": "A",
+     "unsure": null,
+     "chapter": "s6"
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q03",
+     "sent": "13L-s03",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "10",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s6"
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q04",
+     "sent": "13L-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "75",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s6"
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q05",
+     "sent": "13L-s05",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "食べ物",
+       "also": [
+        "たべもの"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "消化吸収",
+       "also": [
+        "しょうかきゅうしゅう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "代謝",
+       "also": [
+        "たいしゃ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q06",
+     "sent": "13L-s06",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "エネルギー源となる",
+       "also": [
+        "えねるぎーげんとなる",
+        "エネルギー源"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "体の構成成分となる",
+       "also": [
+        "からだのこうせいせいぶんとなる",
+        "体の構成成分"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "体の機能を維持・調節する",
+       "also": [
+        "からだのきのうをいじ・ちょうせつする",
+        "体の機能の維持、調節",
+        "体の機能の維持・調節",
+        "維持・調節"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "3 行目は字が薄い。拡大して「体の機能を維持・調節する」と読んだ"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q07",
+     "sent": "13L-s07",
+     "groups": [
+      [
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "炭水化物",
+       "also": [
+        "たんすいかぶつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "タンパク質",
+       "also": [
+        "たんぱくしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "脂質",
+       "also": [
+        "ししつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 4,
+       "answer": "ビタミン",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 5,
+       "answer": "ミネラル",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q08",
+     "sent": "13L-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "水",
+       "also": [
+        "みず"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q09",
+     "sent": "13L-s09",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "水溶",
+       "also": [
+        "すいよう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "1 字目は「木」にも見える（はねと左右の払いが短い）。印字の「水に溶ける」と、2 つ目の欄の「不溶」と対になることから、「水」の崩し字とみて「水溶」とした"
+      },
+      {
+       "k": 2,
+       "answer": "不溶",
+       "also": [
+        "ふよう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s2"
+    },
+    {
+     "kind": "fill",
+     "id": "13L-q10",
+     "sent": "13L-s10",
+     "groups": [
+      [
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "腸内環境を整える",
+       "also": [
+        "ちょうないかんきょうをととのえる"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "体重の管理",
+       "also": [
+        "たいじゅうのかんり"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "下痢・便秘の管理",
+       "also": [
+        "げり・べんぴのかんり",
+        "下痢、便秘の管理"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 4,
+       "answer": "血糖値の上昇を穏やかにする。コレステロールの吸収抑制。",
+       "also": [
+        "けっとうちのじょうしょうをおだやかにする。これすてろーるのきゅうしゅうよくせい。",
+        "血糖値の上昇を穏やかにする、コレステロールの吸収抑制",
+        "血糖値の上昇を穏やかにするコレステロールの吸収抑制"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 5,
+       "answer": "有害物質の吸着排出",
+       "also": [
+        "ゆうがいぶっしつのきゅうちゃくはいしゅつ",
+        "有害物質の吸着、排出",
+        "有害物質の吸着・排出"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "「吸着」と「排出」の間が少し空いている。1 つの答えとして続けて写した"
+      }
+     ],
+     "chapter": "s2"
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "13L-s10",
+     "text": "：善玉菌が増える",
+     "why": "1. の答え「腸内環境を整える」の右に小さく添えた説明。答えの言い換えなので問にしなかった"
+    }
+   ],
+   "no_answer": []
+  },
+  "R": {
+   "sents": [
+    {
+     "id": "13R-s01",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎アミノ酸は（{{b:13R-q01.1}}）アミノ酸、（{{b:13R-q01.2}}）アミノ酸、（{{b:13R-q01.3}}）アミノ酸に分けられる。",
+     "red": [],
+     "chapter": "s3"
+    },
+    {
+     "id": "13R-s02",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎タウリンが必要なのは（イヌ・ネコ）",
+     "red": [],
+     "chapter": "s3"
+    },
+    {
+     "id": "13R-s03",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎添加物の役割を３つ答えてみよう。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13R-s04",
+     "head": "◎添加物の役割を３つ答えてみよう。",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:13R-q03.1}}）を整える。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13R-s05",
+     "head": "◎添加物の役割を３つ答えてみよう。",
+     "src": "print",
+     "ink": "black",
+     "text": "・フードの（{{b:13R-q04.1}}）を保つ。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13R-s06",
+     "head": "◎添加物の役割を３つ答えてみよう。",
+     "src": "print",
+     "ink": "black",
+     "text": "・美しく、（{{b:13R-q05.1}}）する。",
+     "red": [],
+     "chapter": "s6"
+    },
+    {
+     "id": "13R-s07",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎犬と猫の食性は？：{{b:13R-q06.1}}・{{b:13R-q06.2}}",
+     "red": [],
+     "chapter": "s7"
+    },
+    {
+     "id": "13R-s08",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎精巣は、（{{b:13R-q07.1}}）と（{{b:13R-q07.2}}）（：雄性ホルモン）をつくる。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s09",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎陰嚢は、内部を体温より（高い・低い）状態に保つ。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s10",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎イヌの副生殖腺は（{{b:13R-q09.1}}）のみ。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s11",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎ネコの副生殖腺は（{{b:13R-q10.1}}）（{{b:13R-q10.2}}）の二つ。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s12",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎イヌの陰茎は（{{b:13R-q11.1}}）が発達している。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s13",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎イヌやネコの子宮の形態は（{{b:13R-q12.1}}）子宮である。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s14",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎イヌの発情周期は、一繁殖期に一回の発情をする（{{b:13R-q13.1}}）動物である。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s15",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎ネコの発情周期は、一繁殖に数回の発情を示す（{{b:13R-q14.1}}）動物である。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s16",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "また、発情は季節に関係（する・しない）",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s17",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎イヌは交尾後、（{{b:13R-q16.1}}）が見られる。（１０〜３０分）",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s18",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎メスは出産前、体温が（上昇・低下）する。",
+     "red": [],
+     "chapter": "s10"
+    },
+    {
+     "id": "13R-s19",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "◎イヌの妊娠期間（平均）はどのくらいか？：{{b:13R-q18.1}}",
+     "red": [],
+     "chapter": "s10"
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "13R-q01",
+     "sent": "13R-s01",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "必須",
+       "also": [
+        "ひっす"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "非必須",
+       "also": [
+        "ひひっす"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "条件的必須",
+       "also": [
+        "じょうけんてきひっす"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "「必須」の部分だけ字が薄い（消しかけたように見える）。拡大すると「必須」と読めるので「条件的必須」とした"
+      }
+     ],
+     "chapter": "s3"
+    },
+    {
+     "kind": "choice",
+     "id": "13R-q02",
+     "sent": "13R-s02",
+     "choices": [
+      {
+       "k": "A",
+       "t": "イヌ"
+      },
+      {
+       "k": "B",
+       "t": "ネコ"
+      }
+     ],
+     "answer": "B",
+     "unsure": null,
+     "chapter": "s3"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q03",
+     "sent": "13R-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "栄養バランス",
+       "also": [
+        "えいようばらんす"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s6"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q04",
+     "sent": "13R-s05",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "品質",
+       "also": [
+        "ひんしつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s6"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q05",
+     "sent": "13R-s06",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "おいしく",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s6"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q06",
+     "sent": "13R-s07",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "雑食動物→イヌ",
+       "also": [
+        "ざっしょくどうぶつ→いぬ",
+        "雑食動物",
+        "雑食"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "厳格な肉食動物→ネコ",
+       "also": [
+        "げんかくなにくしょくどうぶつ→ねこ",
+        "厳格な肉食動物",
+        "厳格な肉食"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s7"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q07",
+     "sent": "13R-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "精子",
+       "also": [
+        "せいし"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "テストステロン",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "choice",
+     "id": "13R-q08",
+     "sent": "13R-s09",
+     "choices": [
+      {
+       "k": "A",
+       "t": "高い"
+      },
+      {
+       "k": "B",
+       "t": "低い"
+      }
+     ],
+     "answer": "B",
+     "unsure": null,
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q09",
+     "sent": "13R-s10",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "前立腺",
+       "also": [
+        "ぜんりつせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q10",
+     "sent": "13R-s11",
+     "groups": [
+      [
+       1,
+       2
+      ]
+     ],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "前立腺",
+       "also": [
+        "ぜんりつせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "尿道球腺",
+       "also": [
+        "にょうどうきゅうせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q11",
+     "sent": "13R-s12",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "陰茎骨",
+       "also": [
+        "いんけいこつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q12",
+     "sent": "13R-s13",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "双角",
+       "also": [
+        "そうかく"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "字形どおりなら「ヌヌ角」（「ヌ」を 2 つ横に並べた形）。「又」を 2 つ並べる「双」を崩した字と見て「双角」とした"
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q13",
+     "sent": "13R-s14",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "単発情",
+       "also": [
+        "たんはつじょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q14",
+     "sent": "13R-s15",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "多発情",
+       "also": [
+        "たはつじょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "1 字目は「タ」を 2 つ横に並べた形で、字形どおりなら「タタ発情」。「夕」を 2 つ重ねる「多」を崩した字と見て、文の「一繁殖に数回の発情」とも合う「多発情」とした（04R-q08 と同じ書き方）"
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "choice",
+     "id": "13R-q15",
+     "sent": "13R-s16",
+     "choices": [
+      {
+       "k": "A",
+       "t": "する"
+      },
+      {
+       "k": "B",
+       "t": "しない"
+      }
+     ],
+     "answer": "A",
+     "unsure": null,
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q16",
+     "sent": "13R-s17",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "交尾結合",
+       "also": [
+        "こうびけつごう",
+        "コイタルロック"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    },
+    {
+     "kind": "choice",
+     "id": "13R-q17",
+     "sent": "13R-s18",
+     "choices": [
+      {
+       "k": "A",
+       "t": "上昇"
+      },
+      {
+       "k": "B",
+       "t": "低下"
+      }
+     ],
+     "answer": "B",
+     "unsure": null,
+     "chapter": "s10"
+    },
+    {
+     "kind": "fill",
+     "id": "13R-q18",
+     "sent": "13R-s19",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "63日くらい",
+       "also": [
+        "63日",
+        "63"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ],
+     "chapter": "s10"
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "13R-s02",
+     "text": "覚える",
+     "why": "◎の印を丸で囲み、その下に書いた目印。答えではない"
+    },
+    {
+     "near": "13R-s03",
+     "text": "テストでる",
+     "why": "◎の印を指す矢印つきの書き込み。答えではない"
+    },
+    {
+     "near": "13R-s08",
+     "text": "テストでる",
+     "why": "◎の印を指す矢印つきの書き込み。答えではない"
+    },
+    {
+     "near": "13R-s17",
+     "text": "コイタルロック",
+     "why": "答え「交尾結合」の上に添えた別の呼び名。問にせず、同じ答えの別の書き方として also に入れた"
+    }
+   ],
+   "no_answer": []
+  }
+ }
+}
