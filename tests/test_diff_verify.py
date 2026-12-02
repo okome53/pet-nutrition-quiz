@@ -63,7 +63,7 @@ def test_forms_that_normalize_the_same_are_accepted(tmp_path: Path, capsys) -> N
     find(blind, "10")["answer"] = "１０％"
     find(blind, "A")["answer"] = "ヒト"
     find(blind, "1〜2")["answer"] = "体重の1-2%"           # 赤字は盲読の語に含まれていればよい
-    blind.append({"kind": "red", "half": "L", "locator": "どこか", "answer": "選ばなかった赤字"})
+    blind.append({"kind": "red", "half": "L", "locator": "どこか", "answer": "嗜好性"})   # 問にしなかった赤字（転記の文にある）
     code, out = run(tmp_path, capsys, blind)
     assert code == 0, out
     tf = canonical_blind(PAGES[1])
@@ -105,7 +105,7 @@ def test_tf_wrong_answer(tmp_path: Path, capsys) -> None:
 
 
 @pytest.mark.parametrize(("hand", "code", "expected"), [
-    (["ビタミン、ミネラル"], 0, "食い違い 0 件"),
+    (["ビタミン"], 0, "食い違い 0 件"),
     ([], 1, "盲読の赤字・手書きに無い答え    03L-q03 組の追加の正解「ビタミン」"),
 ])
 def test_group_extra_is_checked_like_hand_writing(tmp_path: Path, capsys, hand: list[str], code: int, expected: str) -> None:
@@ -122,3 +122,25 @@ def test_group_extra_is_checked_like_hand_writing(tmp_path: Path, capsys, hand: 
     got = diff_verify.main(["--pages", "3", "--blind-dir", str(blind_dir), "--data-dir", str(data_dir)])
     out = capsys.readouterr().out
     assert got == code and expected in out
+
+
+@pytest.mark.parametrize(("record", "code"), [
+    ({"kind": "hand", "half": "L", "locator": "余白", "answer": "腸内細菌"}, 1),     # 転記のどこにも無い手書き＝写し忘れ
+    ({"kind": "red", "half": "L", "locator": "余白", "answer": "腸内細菌"}, 1),      # 赤字も同じ
+    ({"kind": "hand", "half": "L", "locator": "余白", "answer": "保存・腸内細菌"}, 1),   # まとめて書いた記録は語ごとに探す
+])
+def test_blind_only_hand_or_red_is_an_omission(tmp_path: Path, capsys, record: dict, code: int) -> None:
+    """盲読にだけある赤字・手書きは、転記の半面のどこにも字が無ければ写し忘れとして食い違いにする"""
+    got, out = run(tmp_path, capsys, canonical_blind(PAGES[3]) + [record])
+    assert got == code
+    assert "転記に無い赤字・手書き（写し忘れ）" in out and "（無い語: 腸内細菌）" in out
+
+
+def test_blind_only_hand_found_in_transcribed_text_is_not_an_omission(tmp_path: Path, capsys) -> None:
+    """問にしなかった赤字・手書きでも、転記の文（空欄は答えで埋める）か問にしなかった手書きに字があれば写し忘れではない"""
+    half = PAGES[3]["halves"]["L"]
+    words = [s["text"].split("{{")[0][-4:] for s in half["sents"] if s["text"].split("{{")[0][-4:].strip()]
+    extra = [{"kind": "hand", "half": "L", "locator": "文の中", "answer": words[0]}]
+    extra += [{"kind": "hand", "half": "L", "locator": "余白", "answer": h["text"]} for h in half["hand_skipped"]]
+    code, out = run(tmp_path, capsys, canonical_blind(PAGES[3]) + extra)
+    assert code == 0, out

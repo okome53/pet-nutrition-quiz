@@ -9,7 +9,10 @@
   同じとみなすのは normalize のあと answer か also（単位つきの形も）と同じとき。順不同の組の中では順を問わない。
   選択は記号でも選択肢の文でもよい。○× は ○ 〇 × ✕ や true / false を読む
 - 赤字（red）・手書き（hand）の空欄は Claude が文の中から語を選ぶので、盲読の赤字・手書きの記録のどれかに、その答えが含まれていれば一致。
-  含まれていない空欄だけを食い違いにする（盲読にだけある赤字・手書きは、問にしなかった語なので数だけ出す）
+  含まれていない空欄を食い違いにする
+- 写し忘れ: 盲読の赤字・手書きの記録は、転記の半面のどこか（空欄を答えで埋めた文・組の追加の正解・問にしなかった手書き）に
+  その字が入っていなければ食い違いにする（転記が赤字・手書きを丸ごと写していない）。
+  「A、D、E、K」のようにまとめて書いた記録は、読点・中黒・スラッシュで区切った語ごとに探す
 - 順不同の組の追加の正解（extra）も、src が paren なら括弧と同じ並びで、red・hand なら赤字・手書きと同じやり方で突き合わせる
 """
 
@@ -17,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -92,6 +96,15 @@ def blind_slots(records: list) -> tuple[dict[str, list[Slot]], dict[str, list[st
     return strict, loose, bad
 
 
+def half_text(half: dict) -> str:
+    """転記の半面に写した字を 1 つにつなぐ（空欄は答えで埋める。組の追加の正解・問にしなかった手書きも入れる）。normalize 済み"""
+    answers = {f"{q['id']}.{b['k']}": b["answer"] for q in half["questions"] if q["kind"] == "fill" for b in q["blanks"]}
+    parts = [re.sub(r"\{\{b:([^{}]*)\}\}", lambda m: answers.get(m.group(1), ""), s["text"]) for s in half["sents"]]
+    parts += [x["answer"] for q in half["questions"] for x in q.get("extra", [])]
+    parts += [h["text"] for h in half.get("hand_skipped", [])]
+    return "\n".join(normalize(p) for p in parts)
+
+
 def matches(b: Slot, d: Slot) -> bool:
     return bool(b.forms & d.forms or b.forms & d.group_forms)
 
@@ -137,6 +150,10 @@ def compare_page(blind_raw, page: dict) -> tuple[list[str], list[str]]:
     if not isinstance(blind_raw, list):
         return ["盲読の形が違う（記録の配列にする）"], []
     b_strict, b_loose, lines = blind_slots(blind_raw)
+    b_raw: dict[str, list[tuple[str, str]]] = {}
+    for r in blind_raw:
+        if isinstance(r, dict) and r.get("kind") in LOOSE and r.get("half") in ("L", "R", "F") and r.get("answer") not in (None, ""):
+            b_raw.setdefault(r["half"], []).append((str(r["answer"]), normalize(str(r["answer"]))))
     counts = []
     halves = page.get("halves") or {}
     for side in sorted(set(halves) | set(b_strict) | set(b_loose)):
@@ -150,6 +167,11 @@ def compare_page(blind_raw, page: dict) -> tuple[list[str], list[str]]:
         for d in loose:
             if not any(f and f in text for f in d.forms for text in seen):
                 lines.append(f"{side}: 盲読の赤字・手書きに無い答え    {d.show}")
+        written = half_text(halves[side])
+        for raw, text in b_raw.get(side, []):
+            missing = [w for w in re.split(r"[、,，・/／]+", text) if w and w not in written]
+            if missing:
+                lines.append(f"{side}: 転記に無い赤字・手書き（写し忘れ）    「{raw}」（無い語: {'・'.join(missing)}）")
         counts.append(f"{side} 括弧・選択・○× 転記 {len(strict)}・盲読 {len(blind)}／赤字・手書きの答え {len(loose)}"
                       f"（盲読の赤字・手書き {len(seen)}）")
     return lines, counts
