@@ -1,5 +1,5 @@
 'use strict';
-/* 画面の部品・保存・トップ・起動。テストと採点の画面は exam.js、純関数は core.js、問題データは questions.js（CHAPTERS・CHAPTER_STATUS・SENTS・ANSWERS・QUESTIONS）にある。
+/* 画面の部品・保存・トップ・起動。テストと採点の画面は exam.js、勉強の画面は study.js、純関数は core.js、問題データは questions.js（CHAPTERS・CHAPTER_STATUS・SENTS・ANSWERS・QUESTIONS）にある。
    文字はすべて textContent で入れる（データの文を HTML として解釈させない）。
    ブラウザ内に保存するのは設定と解答の記録だけ。解いている途中の答えは保存しない。 */
 
@@ -7,7 +7,7 @@ const SETTINGS_KEY = 'pet-nutrition-quiz:v1:settings';
 const RECORDS_KEY = 'pet-nutrition-quiz:v1:records';
 /* 形の違う記録は集計に使わず、消さずにここへ退避する */
 const RECORDS_BAD_KEY = 'pet-nutrition-quiz:v1:records-bad';
-const SCREENS = ['screen-top', 'screen-test', 'screen-score'];
+const SCREENS = ['screen-top', 'screen-test', 'screen-score', 'screen-study'];
 /* 問を出してからこの時間はボタンの解答を受け付けない（前の画面のボタンの二度押し対策。人が読んで選ぶより十分短い） */
 const ANSWER_GUARD_MS = 400;
 
@@ -17,6 +17,7 @@ const app = {
   settings: null,
   records: {},     // core.js の splitRecords を通した記録
   test: null,      // { ids, answers, index, shownAt, confirmAt, confirmLeft, jumps, progress, graded, results, before }
+  study: null,     // { ids, index, shownAt, revealed, revealedAt, ok, ng }（study.js）
   leaveArmed: false, leaveArmedAt: 0,
 };
 
@@ -140,6 +141,7 @@ function renderTop() {
     label.append(input, text);
     field.appendChild(label);
   }
+  for (const r of document.querySelectorAll('input[name="mode"]')) r.checked = r.value === app.settings.mode;
   for (const r of document.querySelectorAll('input[name="filter"]')) r.checked = r.value === app.settings.filter;
   for (const r of document.querySelectorAll('input[name="size"]')) r.checked = r.value === String(app.settings.size);
   const all = stats(app.records, app.questions.map(q => q.id));
@@ -169,7 +171,7 @@ function showStartError(message) {
 function readSettings() {
   const checked = name => Array.from(document.querySelectorAll(`input[name="${name}"]:checked`)).map(x => x.value);
   const size = checked('size')[0];
-  return normalizeSettings({ chapters: checked('chapter'), filter: checked('filter')[0],
+  return normalizeSettings({ mode: checked('mode')[0], chapters: checked('chapter'), filter: checked('filter')[0],
     size: size === 'all' ? 'all' : Number(size) }, app.chapters.map(c => c.slug));
 }
 
@@ -182,14 +184,23 @@ function onStart(event) {
   }
   app.settings = readSettings();
   store.set(SETTINGS_KEY, app.settings);
+  const why = startFromSettings();
+  if (!why) return;
+  showStartError(why);
+  byId('start-error').focus();
+}
+
+/* 今の設定と記録から問を選んで、テストか勉強を始める（問の選び方はどちらも同じ）。出せる問が無ければ、その理由を返す（始めたら ''） */
+function startFromSettings() {
   const pool = testPool(app.questions, app.settings, app.records);
   if (!pool.length) {
-    showStartError({ wrong: '選んだ章に、間違えた問（最後の答えが ×）がありません。',
-      unsolved: '選んだ章に、まだ解いていない問がありません。' }[app.settings.filter] || '選んだ章に問がありません。');
-    byId('start-error').focus();
-    return;
+    return { wrong: '選んだ章に、間違えた問（最後の答えが ×）がありません。',
+      unsolved: '選んだ章に、まだ解いていない問がありません。' }[app.settings.filter] || '選んだ章に問がありません。';
   }
-  startTest(buildTest(pool, app.settings.size, rng));
+  const ids = buildTest(pool, app.settings.size, rng);
+  if (app.settings.mode === 'study') startStudy(ids);
+  else startTest(ids);
+  return '';
 }
 
 /* 記録を消すのは 2 段階（ブラウザの確認ダイアログは使わない） */
@@ -217,12 +228,14 @@ function doReset() {
 
 function goTop() {
   app.test = null;
+  app.study = null;
   renderTop();
   byId('reset-done').textContent = '';
   showScreen('screen-top', byId('top-heading'));
 }
 
-/* 採点前に 1 問でも答えていれば、1 回目は確かめるだけにする（途中の答えは保存しないため） */
+/* テストの採点前に 1 問でも答えていれば、1 回目は確かめるだけにする（途中の答えは保存しないため）。
+   勉強は 1 問ずつ記録しているので、確かめずに戻る */
 function onHeaderTop() {
   const t = app.test;
   const inProgress = t && !t.graded && t.ids.some((id, i) => !isEmpty(i));

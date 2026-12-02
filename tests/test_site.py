@@ -18,7 +18,7 @@ from conftest import DOCS, REPO_ROOT, run_screen
 INDEX_PATH = DOCS / "index.html"
 CSS_PATH = DOCS / "app.css"
 # index.html が読む順（同じ大域で動くので、この順に連結して宣言がぶつからないことも確かめる）
-SCRIPTS = ["questions.js", "core.js", "exam.js", "app.js"]
+SCRIPTS = ["questions.js", "core.js", "exam.js", "study.js", "app.js"]
 APP_SCRIPTS = [DOCS / name for name in SCRIPTS if name != "questions.js"]
 CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # 文字を HTML として解釈させる書き方・文字列をコードとして動かす書き方・ブラウザの確認ダイアログ
@@ -119,7 +119,7 @@ def test_ids_used_by_scripts_exist() -> None:
     assert used and sorted(used - set(ids) - made) == []
     names = {n for n in re.findall(r"""input\[name="([^"]+)"\]""", text) if "${" not in n}
     names |= set(re.findall(r"""checked\('([a-z]+)'\)""", text))   # readSettings が組み立てる選択子
-    assert names == {"filter", "size", "chapter"}
+    assert names == {"mode", "filter", "size", "chapter"}
     assert all(f'name="{n}"' in html for n in names - {"chapter"}) and "input.name = 'chapter'" in text
 
 
@@ -327,8 +327,8 @@ def test_answer_grade_accept_undo_and_records(tmp_path: Path, sample_build: dict
     assert got["kept"] == [True, True, True]                                 # 入力しても描き直さない
     assert got["head"] == "＊フードの与え方"                                 # 03L-q05 の文の head が解答の画面に出る
     ctx = ["利点：比較的安価で、（保存）がきく。", "欠点：ウェットフードよりも嗜好性が低い。"]
-    solve = ["利点：比較的安価で、（＿＿＿）がきく。", ctx[1]]   # 「保存」は同じテストの問（03L-q02）の答えなので伏せる
-    assert got["solveCtx"] == [solve, ["水分が（①）%以下"], "sentence passage has-ctx"]   # 同じ見出しの文
+    # 同じ見出しの文。「保存」は同じテストの問（03L-q02）の答えだが、伏せるのは今の問の答えだけなので見える
+    assert got["solveCtx"] == [ctx, ["水分が（①）%以下"], "sentence passage has-ctx"]
     assert got["choiceCtx"] == []                                            # 選択問題の解く画面には出さない
     assert got["explCtx"] == [ctx, ["添加物の役割：美しく、（　）する。"]]   # 解説は解く画面と同じ範囲（選択問題はすぐ後の 1 文）
     fi = got["fi"]

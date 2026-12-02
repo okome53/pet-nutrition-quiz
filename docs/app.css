@@ -96,11 +96,12 @@ legend { font-weight: 700; padding: 0 .35rem; }
 .sent-head { font-weight: 700; color: var(--muted); font-size: .9375rem; margin-bottom: .25rem; }
 .sent-text { white-space: pre-line; font-size: 1.0625rem; }
 /* 問の文と前後の文（同じ見出しのまとまり）。前後の文は薄めの色、伏せた答えは ＿＿＿。
-   解く画面で前後の文があるときは、解く文を枠で囲む（色だけで区別しない） */
+   解く画面（テストの問・勉強で答えを見る前）で前後の文があるときは、解く文を枠で囲む（色だけで区別しない）。
+   勉強で答えを見た後の解説（.expl の中）は、採点の画面と同じく枠を付けない */
 .passage .sent-text { margin-bottom: .4rem; }
 .passage .sent-text:last-child { margin-bottom: 0; }
 .sent-text.is-ctx { color: var(--muted); font-size: 1rem; }
-.card .passage.has-ctx .sent-text.is-own {
+.card > .passage.has-ctx .sent-text.is-own {
   margin: .5rem 0; padding: .4rem .6rem; border: 2px solid var(--accent); border-radius: 8px; background: var(--card);
 }
 .masked { color: var(--fg); font-weight: 700; }
@@ -169,3 +170,14 @@ mark { background: var(--mark); color: var(--fg); font-weight: 700; padding: 0 .
   border-left-color: var(--accent); border-radius: 8px; background: var(--bg);
 }
 .related-head { font-weight: 700; font-size: .875rem; color: var(--accent); margin-bottom: .25rem; }
+
+/* ---- 勉強 ---- */
+.study-choices { margin: 0 0 .75rem; padding-left: 1.25rem; font-size: 1.0625rem; }
+.study-choices li { margin-bottom: .25rem; }
+.blank-result.study-answer, p.study-answer { background: var(--accent-soft); }
+p.study-answer { padding: .5rem .75rem; border-radius: 8px; }
+.study-marks > button { min-height: 52px; font-weight: 700; font-size: 1.0625rem; }
+button.remembered { background: var(--ok-soft); color: var(--ok); border-color: var(--ok); }
+button.forgot { background: var(--ng-soft); color: var(--ng); border-color: var(--ng); }
+.study-count { font-weight: 700; font-variant-numeric: tabular-nums; }
+button.study-again { display: block; width: 100%; margin-top: 1rem; }

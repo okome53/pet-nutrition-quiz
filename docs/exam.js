@@ -1,6 +1,6 @@
 'use strict';
-/* テストと採点の画面。部品（el・byId・button・store など）と起動は app.js、純関数は core.js にある。
-   index.html は questions.js → core.js → exam.js → app.js の順に読む（app.js の最後で起動する）。 */
+/* テストと採点の画面と、勉強の画面（study.js）でも使う問の文と解説の描き方。部品（el・byId・button・store など）と起動は app.js、純関数は core.js にある。
+   index.html は questions.js → core.js → exam.js → study.js → app.js の順に読む（app.js の最後で起動する）。 */
 
 /* ---- テスト（1 問 1 画面。入力のたびに画面を描き直さない＝変換中の字を消さない） ---- */
 function startTest(ids) {
@@ -83,9 +83,9 @@ function renderSentence(sid) {
 }
 
 /* 問の文と前後の文（build が選んだ同じ見出しのまとまり。見出しは上に 1 回だけ出す）。
-   解く画面（solving）: 前後の文は括弧の問だけに出し、ほかの問の空欄を埋めた全文から、同じテストのすべての問の答え（活用だけ違う形も）を伏せる。
-   ただし今の問以外の答えで、見出しか問の文に既に見えている語は伏せない（screenForms）。問の文は空欄を枠で出す
-   （前後の文があれば問の文全体も枠で囲む。app.css の .card .has-ctx）。
+   解く画面（solving。テストの問の画面と、勉強で答えを見る前の画面）: 前後の文は括弧の問だけに出し、ほかの問の空欄を答えで埋めた全文から、
+   今の問の答え（活用だけ違う形も）だけを伏せる。ほかの問の答えは、同じテストに出る問の答えでも伏せない。問の文は空欄を枠で出す
+   （前後の文があれば問の文全体も枠で囲む。app.css の .card > .has-ctx）。
    解説: どの文も答えで埋め、今の問の答えを <mark> で強調する。前後の文の範囲は解く画面と同じ（○× と選択問題はすぐ前とすぐ後） */
 function renderPassage(q, solving) {
   const before = solving && q.kind !== 'fill' ? [] : q.before;
@@ -93,8 +93,7 @@ function renderPassage(q, solving) {
   const box = el('div', `sentence passage${before.length + after.length ? ' has-ctx' : ''}`);
   if (SENTS[q.sent].head) box.appendChild(el('p', 'sent-head', SENTS[q.sent].head));
   const own = SENTS[q.sent].text;
-  const shown = [SENTS[q.sent].head || ''].concat(segments(own).filter(p => p.t === 'text').map(p => p.s));
-  const forms = solving ? screenForms(testForms(app.test.ids.map(id => app.qById.get(id))), answerForms(q), shown) : [];
+  const forms = answerForms(q);
   const ctx = sid => textLine(solving ? contextParts(SENTS[sid].text, ANSWERS, forms)
     : fillParts(SENTS[sid].text, ANSWERS, null), 'sent-text is-ctx');
   before.forEach(sid => box.appendChild(ctx(sid)));
@@ -258,25 +257,34 @@ function renderScoreItem(i) {
   const item = el('section', `score-item ${ok ? 'is-ok' : 'is-ng'}`);
   item.id = `score-item-${i}`;
   item.appendChild(focusable(el('h3', 'result-head', `${i + 1} 問目　${ok ? '○ 正解' : '× 不正解'}`)));
-  if (q.unsure) item.appendChild(el('p', 'badge-unsure', '要確認（読みに自信がない答えです。原本で確かめてください）'));
-  item.appendChild(el('p', 'q-meta', chapterNames(q)));
-  if (q.kind === 'fill') {
-    for (const note of groupNotes(q)) item.appendChild(el('p', 'group-note', note));
-    item.appendChild(renderBlankResults(q, r, i));
-  } else {
+  appendExplHead(item, q);
+  if (q.kind === 'fill') item.appendChild(renderBlankResults(q, r, i));
+  else {
     const given = t.answers[i] === null ? '未入力' : answerLabel(Object.assign({}, q, { answer: t.answers[i] }));
     item.appendChild(el('p', 'your-answer', `あなたの答え: ${given} ／ 正解: ${answerLabel(q)}`));
   }
+  appendExpl(item, q);
+  return item;
+}
+
+/* 解説の頭（採点の画面と、勉強で答えを見た後の画面で同じ）: 要確認の札・章・組の追加の正解の説明 */
+function appendExplHead(box, q) {
+  if (q.unsure) box.appendChild(el('p', 'badge-unsure', '要確認（読みに自信がない答えです。原本で確かめてください）'));
+  box.appendChild(el('p', 'q-meta', chapterNames(q)));
+  if (q.kind === 'fill') for (const note of groupNotes(q)) box.appendChild(el('p', 'group-note', note));
+}
+
+/* 解説の本体（同じく共通）: 答えで埋めた問の文と前後の文（今の問の答えは <mark>）・PDF のページ・補足の関連文 */
+function appendExpl(box, q) {
   const expl = el('div', 'expl');
   expl.append(renderPassage(q, false), el('p', 'where', whereLabel(q.page, q.side)));
-  item.appendChild(expl);
+  box.appendChild(expl);
   if (q.related && SENTS[q.related.sent]) {
     const rel = SENTS[q.related.sent];
-    const box = el('aside', 'related');
-    box.append(el('p', 'related-head', `補足（${whereLabel(rel.page, rel.side)}）`), renderSentence(q.related.sent));
-    item.appendChild(box);
+    const aside = el('aside', 'related');
+    aside.append(el('p', 'related-head', `補足（${whereLabel(rel.page, rel.side)}）`), renderSentence(q.related.sent));
+    box.appendChild(aside);
   }
-  return item;
 }
 
 /* 欄ごとの ○×。× の欄（未入力を除く）にだけ「合っていた」を出し、押したら「取り消す」に変える */
@@ -302,8 +310,13 @@ function renderBlankResults(q, r, i) {
 function correctText(q, b) {
   const gi = (q.groups || []).findIndex(g => g.includes(b.k));
   if (gi >= 0 && extrasOf(q, gi + 1).length) return '正解: 上の候補のうち、ほかの欄に書いていないもの';
+  return `正解: ${blankAnswerText(b)}`;
+}
+
+/* 欄の答えの文（答え・単位・別の書き方）。「10（%）」「炭水化物（別の書き方: たんすいかぶつ）」 */
+function blankAnswerText(b) {
   const alt = b.also.length ? `（別の書き方: ${b.also.join('・')}）` : '';
-  return `正解: ${b.answer}${b.unit ? `（${b.unit}）` : ''}${alt}`;
+  return `${b.answer}${b.unit ? `（${b.unit}）` : ''}${alt}`;
 }
 
 /* 「合っていた」・「取り消す」。全欄 ○ になれば記録を ○ にし（解いた回数は増やさない）、戻れば採点直後の記録に戻す */

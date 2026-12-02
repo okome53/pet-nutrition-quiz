@@ -1,4 +1,4 @@
-/* tests/test_site.py の画面の確かめで使う、DOM の最小の代わり（ブラウザなしで exam.js・app.js を動かす）。
+/* tests/test_site.py の画面の確かめで使う、DOM の最小の代わり（ブラウザなしで exam.js・study.js・app.js を動かす）。
    black-apron-quiz の tests/fixtures/dom_stub.js を元に、この画面が使う選択子（タグ・.class・[name="x"]・:checked）と
    replaceWith・classList・保存領域（saved に持つ）を足した。時計は呼ぶたびに tick ミリ秒進む（解答の受付の待ちを越える） */
 let tick = 1000, now = 0; globalThis.performance = { now: () => (now += tick) };
@@ -39,7 +39,7 @@ const body = new N('body');
 function staticNode(tag, id, parent) { const n = new N(tag); n.id = id; (parent || body).appendChild(n); return n; }
 const form = staticNode('form', 'settings-form');
 staticNode('fieldset', 'chapter-field', form).appendChild(new N('legend'));
-for (const [name, values] of [['filter', ['all', 'wrong', 'unsolved']], ['size', ['10', '20', 'all']]]) {
+for (const [name, values] of [['mode', ['test', 'study']], ['filter', ['all', 'wrong', 'unsolved']], ['size', ['10', '20', 'all']]]) {
   values.forEach((v, i) => { const r = form.appendChild(new N('input')); Object.assign(r, { type: 'radio', name, value: v, checked: i === 0 }); });
 }
 globalThis.document = {

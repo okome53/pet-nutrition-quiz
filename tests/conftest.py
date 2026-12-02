@@ -74,9 +74,9 @@ def run_js(tmp_path: Path, parts: list[str], name: str = "run.js") -> str:
 
 
 def run_screen(tmp_path: Path, data_js: str, scenario: str, before: str = "") -> dict:
-    """画面（exam.js・app.js）を DOM の代わり（fixtures/dom_stub.js）の上で動かす。scenario が console.log した JSON を返す"""
+    """画面（exam.js・study.js・app.js）を DOM の代わり（fixtures/dom_stub.js）の上で動かす。scenario が console.log した JSON を返す"""
     parts = [(FIXTURES / "dom_stub.js").read_text(encoding="utf-8"), before, data_js]
-    parts += [(DOCS / name).read_text(encoding="utf-8") for name in ("core.js", "exam.js", "app.js")]
+    parts += [(DOCS / name).read_text(encoding="utf-8") for name in ("core.js", "exam.js", "study.js", "app.js")]
     return json.loads(run_js(tmp_path, [*parts, scenario], "screen.js"))
 
 

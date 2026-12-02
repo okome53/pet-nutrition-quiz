@@ -167,12 +167,6 @@ def test_context_parts_fill_other_blanks_and_hide_the_current_answers(tmp_path: 
     assert got[1] == [] and got[2] == []
 
 
-def test_screen_forms_keep_visible_words(tmp_path: Path) -> None:
-    """ほかの問の答えでも、見出しか問の文に見えている語は伏せない。今の問の答えは見えていても伏せる"""
-    got = run_core(tmp_path, "screenForms(['びたみん', '保存', '溶けにくく'], ['溶けにくく'], ['＊ビタミンについて', '溶けにくく、…を持つ'])")
-    assert got == ['保存', '溶けにくく']
-
-
 def test_inflect_forms(tmp_path: Path) -> None:
     """活用だけが違う形を足すのは、漢字を含み形容詞の活用で終わる語だけ"""
     got = run_core(tmp_path, "['溶けにくく', '溶けやすい', '少ない', 'はい', '総合栄養食', 'B群'].map(inflectForms)")
@@ -197,12 +191,6 @@ def test_mask_answers_skip_letters_inside_words(tmp_path: Path) -> None:
     assert got == [{"t": "text", "s": "463kcal、15㎏、ビタミン"}, {"t": "mask"}]
 
 
-def test_test_forms_join_every_question(tmp_path: Path) -> None:
-    """同じテストの問の答えをまとめる（○× と選択問題は伏せる語が無い）"""
-    got = run_core(tmp_path, f"testForms([{FORMS}, {js(TF)}, {js(CHOICE)}])")
-    assert sorted(got) == sorted(set(run_core(tmp_path, f"answerForms({FORMS})")))
-
-
 def test_real_data_vitamin_pair_masked(tmp_path: Path, real_build: dict) -> None:
     """実データの 06R-q02・q03: 前後の文に「溶け」の後ろの活用が見えたまま残らない"""
     got = run_core(tmp_path, f"""(() => {{ const D = {js(real_build)};
@@ -214,25 +202,30 @@ def test_real_data_vitamin_pair_masked(tmp_path: Path, real_build: dict) -> None
     assert not any(w in t for t in texts for w in ("溶けにく", "溶けやす", "とけにく", "とけやす"))
 
 
-def test_real_data_whole_test_masks_every_answer(tmp_path: Path, real_build: dict) -> None:
-    """実データの全問を 1 つのテストにしたとき、どの前後の文にもどの問の答えの形も残らない（数・英字の語の一部を除く）"""
-    got = run_core(tmp_path, f"""(() => {{ const D = {js(real_build)}; const forms = testForms(D.QUESTIONS);
-      return [forms.flatMap(inflectForms).map(normalize), D.QUESTIONS.filter(q => q.kind === 'fill').flatMap(q => q.before.concat(q.after))
-        .map(sid => contextParts(D.SENTS[sid].text, D.ANSWERS, forms).map(p => (p.t === 'mask' ? '\u0000' : p.s)).join(''))]; }})()""")
-    forms, texts = got
-    left = []
-    for text in texts:
-        norm = normalize(text)
-        for form in forms:
-            at = norm.find(form)
-            while form and at >= 0:
-                end = at + len(form)
-                in_word = any(f(form[0]) and at > 0 and f(norm[at - 1]) or f(form[-1]) and end < len(norm) and f(norm[end])
-                              for f in (str.isdigit, lambda c: "a" <= c <= "z"))
-                if not in_word:
-                    left.append((form, text))
-                at = norm.find(form, at + 1)
-    assert texts and left == []
+def test_real_data_context_hides_inflections_of_the_current_answer(tmp_path: Path, real_build: dict) -> None:
+    """実データの全問: 解く画面の前後の文に、今の問の答えの形も、活用だけが違う形も残らない（数・英字の語の一部を除く）。
+    前後の文には、ほかの問の答えが埋めたまま見えている（伏せるのは今の問の答えだけ）"""
+    got = run_core(tmp_path, f"""(() => {{ const D = {js(real_build)};
+      return D.QUESTIONS.filter(q => q.kind === 'fill').map(q => [answerForms(q).flatMap(inflectForms).map(normalize),
+        q.before.concat(q.after).map(sid => [contextParts(D.SENTS[sid].text, D.ANSWERS, answerForms(q))
+          .map(p => (p.t === 'mask' ? '\u0000' : p.s)).join(''), fillParts(D.SENTS[sid].text, D.ANSWERS, null)
+          .filter(p => p.t === 'ans').map(p => p.s)])]); }})()""")
+    left, shown_others = [], 0
+    for forms, contexts in got:
+        for text, filled in contexts:
+            norm = normalize(text)
+            shown_others += sum(1 for a in filled if a in text)
+            for form in set(forms):
+                at = norm.find(form)
+                while form and at >= 0:
+                    end = at + len(form)
+                    in_word = any(f(form[0]) and at > 0 and f(norm[at - 1]) or f(form[-1]) and end < len(norm) and f(norm[end])
+                                  for f in (str.isdigit, lambda c: "a" <= c <= "z"))
+                    if not in_word:
+                        left.append((form, text))
+                    at = norm.find(form, at + 1)
+    assert left == []
+    assert shown_others > 0   # ほかの問の空欄を埋めた答えが、伏せられずに前後の文に残っている
 
 
 def test_grade_tf_and_choice(tmp_path: Path) -> None:
@@ -350,15 +343,18 @@ def test_stats_and_chapter_stats(tmp_path: Path) -> None:
 
 
 def test_normalize_settings(tmp_path: Path) -> None:
+    """やり方（テスト・勉強）も保存した設定から読み直す。無い・形の違うやり方はテストにする"""
     slugs = ["s1", "s6", "s18"]
     got = run_core(tmp_path, f"""[normalizeSettings(null, {js(slugs)}),
-      normalizeSettings({{chapters: ['s6', 'nope'], filter: 'wrong', size: 'all'}}, {js(slugs)}),
-      normalizeSettings({{chapters: ['nope'], filter: 'x', size: 15}}, {js(slugs)}),
-      normalizeSettings({{chapters: 's6', filter: 'unsolved', size: 20}}, {js(slugs)})]""")
-    assert got == [{"chapters": slugs, "filter": "all", "size": 10},
-                   {"chapters": ["s6"], "filter": "wrong", "size": "all"},
-                   {"chapters": slugs, "filter": "all", "size": 10},
-                   {"chapters": slugs, "filter": "unsolved", "size": 20}]
+      normalizeSettings({{mode: 'study', chapters: ['s6', 'nope'], filter: 'wrong', size: 'all'}}, {js(slugs)}),
+      normalizeSettings({{mode: 'Study', chapters: ['nope'], filter: 'x', size: 15}}, {js(slugs)}),
+      normalizeSettings({{mode: ['study'], chapters: 's6', filter: 'unsolved', size: 20}}, {js(slugs)}),
+      normalizeSettings({{mode: 'test', chapters: ['s18']}}, {js(slugs)})]""")
+    assert got == [{"mode": "test", "chapters": slugs, "filter": "all", "size": 10},
+                   {"mode": "study", "chapters": ["s6"], "filter": "wrong", "size": "all"},
+                   {"mode": "test", "chapters": slugs, "filter": "all", "size": 10},
+                   {"mode": "test", "chapters": slugs, "filter": "unsolved", "size": 20},
+                   {"mode": "test", "chapters": ["s18"], "filter": "all", "size": 10}]
 
 
 def test_is_commit_enter_ignores_ime_composition(tmp_path: Path) -> None:

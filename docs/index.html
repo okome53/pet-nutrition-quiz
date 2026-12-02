@@ -23,10 +23,16 @@
   <p id="fatal" class="notice" role="alert" hidden></p>
 
   <section id="screen-top" aria-labelledby="top-heading" hidden>
-    <h1 id="top-heading" tabindex="-1">テストを始める</h1>
+    <h1 id="top-heading" tabindex="-1">テスト・勉強を始める</h1>
     <p id="empty-note" class="notice" hidden>まだ問題がありません。資料の転記が済んだページから順に入ります。</p>
 
     <form id="settings-form" novalidate>
+      <fieldset>
+        <legend>やり方</legend>
+        <label class="option"><input type="radio" name="mode" value="test" checked> テスト（全部答えてから採点する）</label>
+        <label class="option"><input type="radio" name="mode" value="study"> 勉強（1 問ずつ答えを見て、覚えていたかを記録する）</label>
+      </fieldset>
+
       <fieldset id="chapter-field">
         <legend>章（正答率は最後に解いた答えで数えます）</legend>
       </fieldset>
@@ -71,11 +77,13 @@
 
   <section id="screen-test" aria-label="テスト" hidden></section>
   <section id="screen-score" aria-label="採点と解説" hidden></section>
+  <section id="screen-study" aria-label="勉強" hidden></section>
 </main>
 
 <script src="questions.js"></script>
 <script src="core.js"></script>
 <script src="exam.js"></script>
+<script src="study.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -6,6 +6,8 @@
 
 const TEST_SIZES = [10, 20, 'all'];
 const FILTERS = ['all', 'wrong', 'unsolved'];
+/* やり方。test＝全部答えてから採点、study＝1 問ずつ答えを見て覚えていたかを記録 */
+const MODES = ['test', 'study'];
 /* 問 ID（scripts/validate.py の QUESTION_ID_RE と同じ形） */
 const RECORD_KEY_RE = /^\d{2}[LRF]-q\d{2,3}$/;
 const BLANK_MARK_RE = /\{\{b:([^{}]*)\}\}/g;
@@ -145,22 +147,9 @@ function groupNotes(q) {
   }).filter(Boolean);
 }
 
-/* 1 つの問の答えとして認める形（normalize 済み）。前後の文で伏せる語は testForms がテストの全問分をまとめる */
+/* 1 つの問の答えとして認める形（normalize 済み）。解く画面の前後の文では、今の問のこの形だけを伏せる（ほかの問の答えは伏せない） */
 function answerForms(q) {
   return q.kind === 'fill' ? q.blanks.concat(q.extra || []).flatMap(acceptedOf) : [];
-}
-
-/* 同じテストに出るすべての問の答えの形。解く画面の前後の文では、これを全部伏せる（ほかの問の答えも見せない） */
-function testForms(questions) {
-  return Array.from(new Set(questions.flatMap(answerForms)));
-}
-
-/* 解く画面の前後の文で伏せる語。同じテストの答え（all）のうち、同じ画面の見出しか問の文（shown）にそのまま見えている語は伏せない。
-   今の問の答え（own）は、見えていても必ず伏せる */
-function screenForms(all, own, shown) {
-  const seen = shown.map(normalize).join('\u0000');
-  const keep = new Set(own);
-  return all.filter(f => keep.has(f) || !seen.includes(f));
 }
 
 /* 形容詞の終わりの活用。長いものから当てる */
@@ -218,7 +207,7 @@ function maskAnswers(text, forms) {
   return out;
 }
 
-/* 解く画面の前後の文: ほかの問の空欄を答えで埋めた全文から、forms（解く画面では同じテストのすべての問の答え）を伏せる */
+/* 解く画面の前後の文: ほかの問の空欄を答えで埋めた全文から、forms（今の問の答えの形。answerForms）を伏せる */
 function contextParts(text, answers, forms) {
   return maskAnswers(fillParts(text, answers, null).map(p => p.s).join(''), forms);
 }
@@ -357,11 +346,12 @@ function buildTest(pool, size, rng) {
   return size === 'all' ? all : all.slice(0, size);
 }
 
-/* ブラウザに保存してあった設定を読み直す。形の違う項目は既定値に戻す。slugs は出題できる章。章の選択が空・不正なら全部 */
+/* ブラウザに保存してあった設定を読み直す。形の違う項目は既定値に戻す（やり方の既定はテスト）。slugs は出題できる章。章の選択が空・不正なら全部 */
 function normalizeSettings(raw, slugs) {
   const s = isPlainObject(raw) ? raw : {};
   const chosen = Array.isArray(s.chapters) ? slugs.filter(c => s.chapters.includes(c)) : [];
   return {
+    mode: MODES.includes(s.mode) ? s.mode : 'test',
     chapters: chosen.length ? chosen : slugs.slice(),
     filter: FILTERS.includes(s.filter) ? s.filter : 'all',
     size: TEST_SIZES.includes(s.size) ? s.size : 10,
@@ -375,8 +365,8 @@ function isCommitEnter(ev) {
 
 if (typeof module !== 'undefined') {
   module.exports = {
-    TEST_SIZES, FILTERS, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
-    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, testForms, screenForms, inflectForms, maskAnswers, contextParts,
+    TEST_SIZES, FILTERS, MODES, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
+    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, inflectForms, maskAnswers, contextParts,
     gradeQuestion, gradeTest, isQuestionOk, acceptBlank, isRecordOk, splitRecords, isWrong, recordAnswer, overrideRecord,
     withRecord, stats, chapterStats, testPool, buildTest, normalizeSettings, isCommitEnter,
   };
