@@ -1,0 +1,460 @@
+{
+ "page": 32,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "32L-s01",
+     "head": "④原因（犬の場合）",
+     "src": "print",
+     "ink": "black",
+     "text": "④原因（犬の場合）",
+     "red": []
+    },
+    {
+     "id": "32L-s02",
+     "head": "④原因（犬の場合）",
+     "src": "print",
+     "ink": "black",
+     "text": "・自己免疫的β細胞破壊",
+     "red": []
+    },
+    {
+     "id": "32L-s03",
+     "head": "④原因（犬の場合）",
+     "src": "print",
+     "ink": "black",
+     "text": "・慢性膵炎によるβ細胞障害",
+     "red": []
+    },
+    {
+     "id": "32L-s04",
+     "head": "④原因（犬の場合）",
+     "src": "print",
+     "ink": "black",
+     "text": "・ホルモン性（クッシング症候群、発情周期による黄体ホルモン）",
+     "red": []
+    },
+    {
+     "id": "32L-s05",
+     "head": "④原因（犬の場合）",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:32L-q01.1}}）素因（サモエド、ミニチュアシュナウザー、トイプードルなどに多い）",
+     "red": [
+      "・（",
+      "）素因",
+      "遺伝的"
+     ]
+    },
+    {
+     "id": "32L-s06",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "⑤ 治療",
+     "red": []
+    },
+    {
+     "id": "32L-s07",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "（1）インスリン投与",
+     "red": []
+    },
+    {
+     "id": "32L-s08",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "red",
+     "text": "・（{{b:32L-q02.1}}）にわたり必要",
+     "red": []
+    },
+    {
+     "id": "32L-s09",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・1日2回皮下注射が基本（中間型インスリンがよく使われる）",
+     "red": []
+    },
+    {
+     "id": "32L-s10",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・血糖値のモニタリング（血糖曲線）で調整",
+     "red": []
+    },
+    {
+     "id": "32L-s11",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "（2）栄養管理（犬の場合）",
+     "red": []
+    },
+    {
+     "id": "32L-s12",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "red",
+     "text": "・（{{b:32L-q03.1}}）",
+     "red": []
+    },
+    {
+     "id": "32L-s13",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・高繊維・低脂肪食（血糖上昇を緩やかにする）",
+     "red": []
+    },
+    {
+     "id": "32L-s14",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・1日2回の規則正しい食事",
+     "red": []
+    },
+    {
+     "id": "32L-s15",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "red",
+     "text": "・（{{b:32L-q04.1}}）",
+     "red": []
+    },
+    {
+     "id": "32L-s16",
+     "head": "猫",
+     "src": "print",
+     "ink": "black",
+     "text": "猫",
+     "red": []
+    },
+    {
+     "id": "32L-s17",
+     "head": "猫",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリン非依存型（2型に類似）が多い",
+     "red": []
+    },
+    {
+     "id": "32L-s18",
+     "head": "猫",
+     "src": "print",
+     "ink": "red",
+     "text": "・{{b:32L-q05.1}}や{{b:32L-q05.2}}がリスク",
+     "red": []
+    },
+    {
+     "id": "32L-s19",
+     "head": "猫",
+     "src": "print",
+     "ink": "black",
+     "text": "・初期は食事療法や経口血糖降下薬でコントロール可能なことも",
+     "red": []
+    },
+    {
+     "id": "32L-s20",
+     "head": "猫",
+     "src": "print",
+     "ink": "black",
+     "text": "・適切な管理で寛解（インスリン不要になる）する例もある",
+     "red": []
+    },
+    {
+     "id": "32L-s21",
+     "head": "インスリン非依存型糖尿病（NIDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "インスリン非依存型糖尿病（NIDDM）",
+     "red": []
+    },
+    {
+     "id": "32L-s22",
+     "head": "インスリン非依存型糖尿病（NIDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "①定義",
+     "red": []
+    },
+    {
+     "id": "32L-s23",
+     "head": "インスリン非依存型糖尿病（NIDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリンはまだ分泌されているが、\n（{{b:32L-q06.1}}）\n糖尿病。",
+     "red": [
+      "作用不足（インスリン抵抗性）や分泌量の相対的不足により",
+      "発症する"
+     ]
+    },
+    {
+     "id": "32L-s24",
+     "head": "インスリン非依存型糖尿病（NIDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "・ヒトの{{b:32L-q07.1}}に相当。",
+     "red": [
+      "・ヒトの2型糖尿病"
+     ]
+    },
+    {
+     "id": "32L-s25",
+     "head": "インスリン非依存型糖尿病（NIDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "・原則としてインスリン治療は不要だが、進行すれば必要になることもある。",
+     "red": []
+    },
+    {
+     "id": "32L-s26",
+     "head": "② 発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "② 発生機序",
+     "red": []
+    },
+    {
+     "id": "32L-s27",
+     "head": "② 発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "・肥満 → インスリン抵抗性の増大",
+     "red": []
+    },
+    {
+     "id": "32L-s28",
+     "head": "② 発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "・β細胞疲弊 → インスリン分泌の低下",
+     "red": []
+    },
+    {
+     "id": "32L-s29",
+     "head": "② 発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "・高血糖持続 → グルコース毒性 → β細胞機能さらに悪化",
+     "red": []
+    },
+    {
+     "id": "32L-s30",
+     "head": "② 発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "・「悪循環」により発症",
+     "red": []
+    },
+    {
+     "id": "32L-s31",
+     "head": "③ 好発",
+     "src": "print",
+     "ink": "black",
+     "text": "③ 好発",
+     "red": []
+    },
+    {
+     "id": "32L-s32",
+     "head": "③ 好発",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:32L-q08.1}}）に多い（糖尿病の大半）",
+     "red": [
+      "・（",
+      "）",
+      "猫"
+     ]
+    },
+    {
+     "id": "32L-s33",
+     "head": "③ 好発",
+     "src": "print",
+     "ink": "black",
+     "text": "・犬では稀（犬はほとんどIDDM）",
+     "red": []
+    },
+    {
+     "id": "32L-s34",
+     "head": "③ 好発",
+     "src": "print",
+     "ink": "black",
+     "text": "・中高齢・肥満猫が圧倒的に多い",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "32L-q01",
+     "sent": "32L-s05",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "遺伝的",
+       "also": [
+        "いでんてき"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q02",
+     "sent": "32L-s08",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "生涯",
+       "also": [
+        "しょうがい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q03",
+     "sent": "32L-s12",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "給餌とインスリンのタイミングを一致させる",
+       "also": [
+        "きゅうじとインスリンのタイミングをいっちさせる"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q04",
+     "sent": "32L-s15",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "おやつ間食は避ける",
+       "also": [
+        "おやつかんしょくはさける"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "「おやつ」と「間食」の間が少し空いている（区切りの記号は無い）。続けて書いた"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q05",
+     "sent": "32L-s18",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "肥満",
+       "also": [
+        "ひまん"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "高齢",
+       "also": [
+        "こうれい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q06",
+     "sent": "32L-s23",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "作用不足（インスリン抵抗性）や分泌量の相対的不足により発症する",
+       "also": [
+        "作用不足（インスリン抵抗性）や分泌量の相対的不足により"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "括弧の中に「作用不足（インスリン抵抗性）や分泌量の相対的不足により」、その下（括弧の外）に「発症する」が赤で書かれている。続けて読む答えとみて「発症する」まで答えにし、括弧の中だけの形を also に入れた。「抵抗性」の「抵」は崩れているが印刷の「インスリン抵抗性」（スライド 11）と同じ語と読んだ"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q07",
+     "sent": "32L-s24",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "2型糖尿病",
+       "also": [
+        "2がたとうにょうびょう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "32L-q08",
+     "sent": "32L-s32",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "猫",
+       "also": [
+        "ねこ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  }
+ }
+}

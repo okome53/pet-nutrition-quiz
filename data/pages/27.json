@@ -1,0 +1,1183 @@
+{
+  "page": 27,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "27L-s01",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "（2） 非心原性肺水腫",
+          "red": []
+        },
+        {
+          "id": "27L-s02",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "・心臓の異常がなくても肺水腫になる",
+          "red": []
+        },
+        {
+          "id": "27L-s03",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "・原因：",
+          "red": []
+        },
+        {
+          "id": "27L-s04",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "・急性呼吸窮迫症候群（ARDS）",
+          "red": []
+        },
+        {
+          "id": "27L-s05",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "red",
+          "text": "・{{b:27L-q01.1}}（肺炎）",
+          "red": []
+        },
+        {
+          "id": "27L-s06",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "red",
+          "text": "・外傷・{{b:27L-q02.1}}",
+          "red": []
+        },
+        {
+          "id": "27L-s07",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "・高山病、{{b:27L-q03.1}}",
+          "red": [
+            "溺水"
+          ]
+        },
+        {
+          "id": "27L-s08",
+          "head": "（2） 非心原性肺水腫",
+          "src": "print",
+          "ink": "red",
+          "text": "・過量輸液",
+          "red": []
+        },
+        {
+          "id": "27L-s09",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "病態生理",
+          "red": []
+        },
+        {
+          "id": "27L-s10",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "1.肺毛細血管から肺間質に液体が漏れる",
+          "red": []
+        },
+        {
+          "id": "27L-s11",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "2.間質圧上昇 → 肺胞内に液体貯留",
+          "red": []
+        },
+        {
+          "id": "27L-s12",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "3.肺胞ガス交換障害 → 酸素化低下",
+          "red": []
+        },
+        {
+          "id": "27L-s13",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "4.呼吸困難 → 呼吸不全",
+          "red": []
+        },
+        {
+          "id": "27L-s14",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "臨床症状",
+          "red": []
+        },
+        {
+          "id": "27L-s15",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・呼吸症状：",
+          "red": []
+        },
+        {
+          "id": "27L-s16",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:27L-q04.1}}（頻呼吸）",
+          "red": [
+            "呼吸数増加"
+          ]
+        },
+        {
+          "id": "27L-s17",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "red",
+          "text": "・開口呼吸、{{b:27L-q05.1}}",
+          "red": []
+        },
+        {
+          "id": "27L-s18",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:27L-q06.1}}）（口唇・舌の紫色化）",
+          "red": [
+            "口唇・舌の紫色化"
+          ]
+        },
+        {
+          "id": "27L-s19",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:27L-q07.1}}）（特に犬）",
+          "red": []
+        },
+        {
+          "id": "27L-s20",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・体位変化で呼吸改善を試みる（座位や立位で楽になることがある）",
+          "red": []
+        },
+        {
+          "id": "27L-s21",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・急性の場合：{{b:27L-q08.1}}、{{b:27L-q08.2}}",
+          "red": [
+            "ショック、意識レベル低下"
+          ]
+        },
+        {
+          "id": "27L-s22",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "診断",
+          "red": []
+        },
+        {
+          "id": "27L-s23",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・身体検査：呼吸困難、肺雑音（ラ音、クラックル）",
+          "red": []
+        },
+        {
+          "id": "27L-s24",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・胸部X線：",
+          "red": []
+        },
+        {
+          "id": "27L-s25",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・肺血管の拡張",
+          "red": []
+        },
+        {
+          "id": "27L-s26",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・肺野の浸潤影（心原性では「パッチ状浸潤」「心陰影拡大」）",
+          "red": []
+        },
+        {
+          "id": "27L-s27",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心エコー：左心房圧上昇の評価",
+          "red": []
+        },
+        {
+          "id": "27L-s28",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・動脈血ガス：低酸素血症",
+          "red": []
+        },
+        {
+          "id": "27L-s29",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "治療",
+          "red": []
+        },
+        {
+          "id": "27L-s30",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "緊急管理",
+          "red": []
+        },
+        {
+          "id": "27L-s31",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:27L-q09.1}}：低酸素血症の改善",
+          "red": [
+            "酸素投与"
+          ]
+        },
+        {
+          "id": "27L-s32",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:27L-q10.1}}（フロセミド）：肺水腫除去",
+          "red": [
+            "利尿薬"
+          ]
+        },
+        {
+          "id": "27L-s33",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・強心薬（ピモベンダン）：左心不全の場合",
+          "red": []
+        },
+        {
+          "id": "27L-s34",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・血管拡張薬：後負荷軽減（ACE阻害薬など）",
+          "red": []
+        },
+        {
+          "id": "27L-s35",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "非心原性の場合",
+          "red": []
+        },
+        {
+          "id": "27L-s36",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・原因疾患の治療（感染症、ARDS、外傷など）",
+          "red": []
+        },
+        {
+          "id": "27L-s37",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・過量輸液の調整",
+          "red": []
+        },
+        {
+          "id": "27L-s38",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "ポイント",
+          "red": []
+        },
+        {
+          "id": "27L-s39",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・心原性肺水腫は {{b:27L-q11.1}}の合併症",
+          "red": [
+            "左心不全の合併症"
+          ]
+        },
+        {
+          "id": "27L-s40",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:27L-q12.1}}、{{b:27L-q12.2}}）で多く発生する",
+          "red": []
+        },
+        {
+          "id": "27L-s41",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・臨床症状は{{b:27L-q13.1}}＋咳＋{{b:27L-q13.2}}",
+          "red": [
+            "呼吸困難＋咳＋チアノーゼ"
+          ]
+        },
+        {
+          "id": "27L-s42",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・緊急処置は {{b:27L-q14.1}}＋{{b:27L-q14.2}}＋心不全管理",
+          "red": [
+            "酸素投与＋利尿薬＋心不全管理"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "27L-q01",
+          "sent": "27L-s05",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "感染症",
+              "also": [
+                "かんせんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q02",
+          "sent": "27L-s06",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ショック",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q03",
+          "sent": "27L-s07",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "溺水",
+              "also": [
+                "できすい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q04",
+          "sent": "27L-s16",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "呼吸数増加",
+              "also": [
+                "こきゅうすうぞうか"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q05",
+          "sent": "27L-s17",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "努力呼吸",
+              "also": [
+                "どりょくこきゅう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q06",
+          "sent": "27L-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "チアノーゼ",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q07",
+          "sent": "27L-s19",
+          "groups": [],
+          "unsure": "行頭の「・（ ）」だけがピンクで印刷され、中身は赤の手書き。資料が答えを書かせる所とみて paren にした",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "咳",
+              "also": [
+                "せき"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q08",
+          "sent": "27L-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ショック",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "意識レベル低下",
+              "also": [
+                "いしきれべるていか"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q09",
+          "sent": "27L-s31",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "酸素投与",
+              "also": [
+                "さんそとうよ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q10",
+          "sent": "27L-s32",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "利尿薬",
+              "also": [
+                "りにょうやく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q11",
+          "sent": "27L-s39",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "左心不全",
+              "also": [
+                "さしんふぜん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q12",
+          "sent": "27L-s40",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": "括弧は印刷の行の上にあり「で多く発生する」は次の行。1 つの文として続けた。1 つの括弧に読点で区切った 2 語が書かれている。列挙として 2 つの空欄（順不同）にした。",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "僧帽弁閉鎖不全症",
+              "also": [
+                "そうぼうべんへいさふぜんしょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「僧帽弁」「筋」が崩れている。同じ資料の印字（27R スライド 13「僧帽弁閉鎖不全症」「拡張型心筋症」）と同じ語と読んだ"
+            },
+            {
+              "k": 2,
+              "answer": "拡張型心筋症",
+              "also": [
+                "かくちょうがたしんきんしょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q13",
+          "sent": "27L-s41",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "呼吸困難",
+              "also": [
+                "こきゅうこんなん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "チアノーゼ",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27L-q14",
+          "sent": "27L-s42",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "酸素投与",
+              "also": [
+                "さんそとうよ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "利尿薬",
+              "also": [
+                "りにょうやく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "27L-s08",
+          "text": "過量輸液",
+          "why": "文全体がピンクの印字の 1 語で、空欄にすると文がすべて空欄になる"
+        }
+      ],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "27R-s01",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "心疾患と栄養管理",
+          "red": []
+        },
+        {
+          "id": "27R-s02",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "1.犬猫の心疾患の特徴",
+          "red": []
+        },
+        {
+          "id": "27R-s03",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "犬",
+          "red": []
+        },
+        {
+          "id": "27R-s04",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:27R-q01.1}}（MR）：小型犬に多い",
+          "red": [
+            "僧帽弁閉鎖不全症"
+          ]
+        },
+        {
+          "id": "27R-s05",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:27R-q02.1}}（DCM）：大型犬に多い（特にドーベルマン、ボクサーなど）",
+          "red": [
+            "拡張型心筋症"
+          ]
+        },
+        {
+          "id": "27R-s06",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "猫",
+          "red": []
+        },
+        {
+          "id": "27R-s07",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:27R-q03.1}}（HCM）：猫の心疾患の大部分を占める",
+          "red": [
+            "肥大型心筋症"
+          ]
+        },
+        {
+          "id": "27R-s08",
+          "head": "心疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "・遺伝的素因（メインクーン、ラグドールなど）",
+          "red": []
+        },
+        {
+          "id": "27R-s09",
+          "head": "2. 病態生理（共通点）",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 病態生理（共通点）",
+          "red": []
+        },
+        {
+          "id": "27R-s10",
+          "head": "2. 病態生理（共通点）",
+          "src": "print",
+          "ink": "black",
+          "text": "・心ポンプ機能低下 → 循環不全",
+          "red": []
+        },
+        {
+          "id": "27R-s11",
+          "head": "2. 病態生理（共通点）",
+          "src": "print",
+          "ink": "black",
+          "text": "・血流うっ滞 → （{{b:27R-q04.1}}）、胸水、腹水",
+          "red": [
+            "胸水、腹水"
+          ]
+        },
+        {
+          "id": "27R-s12",
+          "head": "2. 病態生理（共通点）",
+          "src": "print",
+          "ink": "black",
+          "text": "・慢性的な交感神経・RAAS活性化 → 体液貯留・心臓への負担増加",
+          "red": []
+        },
+        {
+          "id": "27R-s13",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 栄養管理の基本方針",
+          "red": []
+        },
+        {
+          "id": "27R-s14",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "（1） エネルギー",
+          "red": []
+        },
+        {
+          "id": "27R-s15",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "・慢性心不全では 基礎代謝が上昇",
+          "red": []
+        },
+        {
+          "id": "27R-s16",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "・適切なカロリー供給で 心臓の筋肉と全身の筋肉を維持",
+          "red": []
+        },
+        {
+          "id": "27R-s17",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "・食欲低下しやすいため、嗜好性の高い食事が重要",
+          "red": []
+        },
+        {
+          "id": "27R-s18",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "（2） ナトリウム制限",
+          "red": []
+        },
+        {
+          "id": "27R-s19",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "・過剰Naは体液貯留を悪化させるため、（{{b:27R-q05.1}}）が推奨",
+          "red": []
+        },
+        {
+          "id": "27R-s20",
+          "head": "3. 栄養管理の基本方針",
+          "src": "print",
+          "ink": "black",
+          "text": "・ただし過度の制限は食欲不振や栄養失調につながるので、疾患ステージに応じた制限が大切",
+          "red": []
+        },
+        {
+          "id": "27R-s21",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "（3） タウリン・カルニチン",
+          "red": []
+        },
+        {
+          "id": "27R-s22",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "・特に猫ではタウリン欠乏 → {{b:27R-q06.1}}を引き起こす",
+          "red": [
+            "タウリン欠乏",
+            "心筋症"
+          ]
+        },
+        {
+          "id": "27R-s23",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬でもタウリンやL-カルニチン不足がDCMの一因になることがある",
+          "red": []
+        },
+        {
+          "id": "27R-s24",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "・栄養補給で改善が期待できる例もある",
+          "red": []
+        },
+        {
+          "id": "27R-s25",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "（4） 蛋白質",
+          "red": []
+        },
+        {
+          "id": "27R-s26",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:27R-q07.1}}）が必要（筋肉・心筋維持のため）",
+          "red": [
+            "が必要"
+          ]
+        },
+        {
+          "id": "27R-s27",
+          "head": "（3） タウリン・カルニチン",
+          "src": "print",
+          "ink": "black",
+          "text": "・腎疾患が併発していない限り、むやみに制限しない",
+          "red": []
+        },
+        {
+          "id": "27R-s28",
+          "head": "（5） 脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "（5） 脂肪酸",
+          "red": []
+        },
+        {
+          "id": "27R-s29",
+          "head": "（5） 脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・オメガ3脂肪酸（EPA・DHA）：抗炎症作用、心筋保護作用",
+          "red": []
+        },
+        {
+          "id": "27R-s30",
+          "head": "（5） 脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・不整脈や心筋障害の進行抑制が期待される",
+          "red": []
+        },
+        {
+          "id": "27R-s31",
+          "head": "（5） 脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "（6） その他栄養素",
+          "red": []
+        },
+        {
+          "id": "27R-s32",
+          "head": "（5） 脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・抗酸化物質（ビタミンE、C、セレン）：心筋酸化ストレス軽減",
+          "red": []
+        },
+        {
+          "id": "27R-s33",
+          "head": "（5） 脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・カリウム・マグネシウム：不整脈予防（利尿薬使用中は欠乏しやすい）",
+          "red": []
+        },
+        {
+          "id": "27R-s34",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "4. 疾患別の栄養管理の違い",
+          "red": []
+        },
+        {
+          "id": "27R-s35",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "犬の僧帽弁閉鎖不全症（MR）",
+          "red": []
+        },
+        {
+          "id": "27R-s36",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "・進行度に応じて（{{b:27R-q08.1}}）",
+          "red": []
+        },
+        {
+          "id": "27R-s37",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "・筋肉維持のため十分なタンパク質",
+          "red": []
+        },
+        {
+          "id": "27R-s38",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "・進行例ではオメガ3脂肪酸補給が推奨される",
+          "red": []
+        },
+        {
+          "id": "27R-s39",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "犬の拡張型心筋症（DCM）",
+          "red": []
+        },
+        {
+          "id": "27R-s40",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "・タウリン・L-カルニチン補給が有効な場合あり",
+          "red": []
+        },
+        {
+          "id": "27R-s41",
+          "head": "4. 疾患別の栄養管理の違い",
+          "src": "print",
+          "ink": "black",
+          "text": "・低ナトリウム＋高品質タンパク質＋オメガ3脂肪酸",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "27R-q01",
+          "sent": "27R-s04",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "僧帽弁閉鎖不全症",
+              "also": [
+                "そうぼうべんへいさふぜんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q02",
+          "sent": "27R-s05",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "拡張型心筋症",
+              "also": [
+                "かくちょうがたしんきんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q03",
+          "sent": "27R-s07",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "肥大型心筋症",
+              "also": [
+                "ひだいがたしんきんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q04",
+          "sent": "27R-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "肺水腫",
+              "also": [
+                "はいすいしゅ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q05",
+          "sent": "27R-s19",
+          "groups": [],
+          "unsure": "印刷の閉じ括弧は手書きの「食」と重なって見えない。開き括弧があるので閉じ括弧も印刷されているとみて写した",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "低ナトリウム食",
+              "also": [
+                "ていなとりうむしょく"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q06",
+          "sent": "27R-s22",
+          "groups": [],
+          "unsure": "（評価で、答えが見出しか同じ文に見えているため空欄から外した）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "心筋症",
+              "also": [
+                "しんきんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q07",
+          "sent": "27R-s26",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "十分量の良質タンパク質",
+              "also": [
+                "じゅうぶんりょうのりょうしつたんぱくしつ",
+                "良質タンパク質"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「量」の上に点が付いて「量」と読みにくい。「十分量」と読んだ"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "27R-q08",
+          "sent": "27R-s36",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ナトリウム制限",
+              "also": [
+                "なとりうむせいげん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}

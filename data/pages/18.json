@@ -1,0 +1,1260 @@
+{
+  "page": 18,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "18L-s01",
+          "head": "4. 膣・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "4. 膣・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s02",
+          "head": "4. 膣・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "交尾器官。分娩時には産道となる。",
+          "red": []
+        },
+        {
+          "id": "18L-s03",
+          "head": "5. 外部生殖器・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "5. 外部生殖器・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s04",
+          "head": "5. 外部生殖器・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "膣前庭：尿道口が開口\n陰門（外陰部）：発情期に充血、腫大",
+          "red": []
+        },
+        {
+          "id": "18L-s05",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌとネコの性周期・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s06",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・性成熟（繁殖ができる体に成熟すること）",
+          "red": []
+        },
+        {
+          "id": "18L-s07",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "小型犬は（{{b:18L-q01.1}}）ヵ月齢、大型犬は（{{b:18L-q01.2}}）ヵ月齢\nネコは（{{b:18L-q01.3}}）ヵ月齢",
+          "red": []
+        },
+        {
+          "id": "18L-s08",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "＊イヌの発情周期",
+          "red": []
+        },
+        {
+          "id": "18L-s09",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "一繁殖期に一回の発情をする（{{b:18L-q02.1}}）動物で、交尾とは関係ない。",
+          "red": []
+        },
+        {
+          "id": "18L-s10",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "（{{b:18L-q03.1}}）動物である。",
+          "red": []
+        },
+        {
+          "id": "18L-s11",
+          "head": "イヌとネコの性周期・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "一定の周期（年に1〜2回）で発情するが、季節とは関係しない。",
+          "red": []
+        },
+        {
+          "id": "18L-s12",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・発情前期：外陰部が腫大して、硬くなる。\n発情出血が始まる。\n※オスイヌを寄せつけるが、交尾はさせない。",
+          "red": []
+        },
+        {
+          "id": "18L-s13",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・発情期：外陰部は腫大したままだが、柔らかくなる。",
+          "red": []
+        },
+        {
+          "id": "18L-s14",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "この時期の（{{b:18L-q04.1}}）日前に排卵が起こる。",
+          "red": []
+        },
+        {
+          "id": "18L-s15",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "※オスイヌに交尾を許す。",
+          "red": []
+        },
+        {
+          "id": "18L-s16",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・発情後期：排卵後の細胞が（{{b:18L-q05.1}}）となり、黄体ホルモンを分泌する。",
+          "red": []
+        },
+        {
+          "id": "18L-s17",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "受精すれば妊娠期となるが、受精しない場合でも体は妊娠期と同じ状態になる。（：偽妊娠）",
+          "red": []
+        },
+        {
+          "id": "18L-s18",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・無発情期：卵胞も黄体も機能していない時期。",
+          "red": []
+        },
+        {
+          "id": "18L-s19",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "＊ネコの発情周期",
+          "red": []
+        },
+        {
+          "id": "18L-s20",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "一繁殖に数回の発情を示す（{{b:18L-q06.1}}）動物。",
+          "red": []
+        },
+        {
+          "id": "18L-s21",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "交尾刺激で排卵する（{{b:18L-q07.1}}）排卵動物。",
+          "red": []
+        },
+        {
+          "id": "18L-s22",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "季節に関係して発情をする（{{b:18L-q08.1}}）繁殖動物。",
+          "red": []
+        },
+        {
+          "id": "18L-s23",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "繁殖期には・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s24",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "・発情前期：（{{b:18L-q09.1}}）日\n・発情期　：（{{b:18L-q09.2}}）日\n・発情後期：（{{b:18L-q09.3}}）日　これを数回繰り返す。",
+          "red": []
+        },
+        {
+          "id": "18L-s25",
+          "head": "＊ネコの発情周期",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコの発情兆候：奇声、頭をこする付ける、腰を高く上げ足踏みする、尾を左右に避ける、床を転げまわる、外陰部から透明な分泌物が出る、など。",
+          "red": []
+        },
+        {
+          "id": "18L-s26",
+          "head": "イヌとネコの交尾行動・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌとネコの交尾行動・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s27",
+          "head": "イヌとネコの交尾行動・・・",
+          "src": "hand",
+          "ink": "black",
+          "text": "{{b:18L-q10.1}}",
+          "red": []
+        },
+        {
+          "id": "18L-s28",
+          "head": "イヌとネコの交尾行動・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌ：交尾後、10〜30分の（{{b:18L-q11.1}}）が見られる。",
+          "red": []
+        },
+        {
+          "id": "18L-s29",
+          "head": "イヌとネコの交尾行動・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ネコ：メスがオスに攻撃的になり、その後ローリングを行う（何回か繰り返す）",
+          "red": []
+        },
+        {
+          "id": "18L-s30",
+          "head": "妊娠と出産・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "妊娠と出産・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s31",
+          "head": "妊娠と出産・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "イヌの妊娠期間：（{{b:18L-q12.1}}）日\nネコの妊娠期間：（{{b:18L-q12.2}}）日",
+          "red": []
+        },
+        {
+          "id": "18L-s32",
+          "head": "妊娠と出産・・・",
+          "src": "hand",
+          "ink": "black",
+          "text": "大体{{b:18L-q13.1}}日くらい平均で",
+          "red": [
+            "63日"
+          ]
+        },
+        {
+          "id": "18L-s33",
+          "head": "妊娠と出産・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・妊娠兆候：初期（1か月くらいまで）は、食欲が若干低下することもある。",
+          "red": []
+        },
+        {
+          "id": "18L-s34",
+          "head": "妊娠と出産・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "その後、食欲が増加し、妊娠後期には（{{b:18L-q14.1}}）倍になる。",
+          "red": []
+        },
+        {
+          "id": "18L-s35",
+          "head": "妊娠と出産・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "体重増加、腹部膨満、乳腺肥大、乳汁分泌など。",
+          "red": []
+        },
+        {
+          "id": "18L-s36",
+          "head": "妊娠判断・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "妊娠判断・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s37",
+          "head": "妊娠判断・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・超音波検査：胎子の生命が判断できる。\n（イヌ：排卵後24日以降、ネコ：15日以降）",
+          "red": []
+        },
+        {
+          "id": "18L-s38",
+          "head": "妊娠判断・・・",
+          "src": "hand",
+          "ink": "black",
+          "text": "大体{{b:18L-q15.1}}経ってたら判断できる",
+          "red": [
+            "1ヵ月"
+          ]
+        },
+        {
+          "id": "18L-s39",
+          "head": "妊娠判断・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "・レントゲン検査：胎子の頭数がわかる。（{{b:18L-q16.1}}日以降）",
+          "red": []
+        },
+        {
+          "id": "18L-s40",
+          "head": "妊娠判断・・・",
+          "src": "hand",
+          "ink": "black",
+          "text": "出産予定日の{{b:18L-q17.1}}に撮るのが望ましい",
+          "red": [
+            "数日前"
+          ]
+        },
+        {
+          "id": "18L-s41",
+          "head": "分娩について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "分娩について・・・",
+          "red": []
+        },
+        {
+          "id": "18L-s42",
+          "head": "分娩について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "1. 準備段階：直腸音の低下（24〜36時間前）{{b:18L-q18.1}}というように急激に\n低下する。\nその後再び上昇する。\n営巣行動、落ち着きがなくなる。",
+          "red": []
+        },
+        {
+          "id": "18L-s43",
+          "head": "分娩について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 第1段階（1〜12時間）：子宮の収縮（：{{b:18L-q19.1}}）開始。",
+          "red": []
+        },
+        {
+          "id": "18L-s44",
+          "head": "分娩について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "ますます落ち着きがなくなる。",
+          "red": []
+        },
+        {
+          "id": "18L-s45",
+          "head": "分娩について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "（{{b:18L-q20.1}}）（：透明）が出てくることがある（：一次破水）",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "18L-q01",
+          "sent": "18L-s07",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "8〜10",
+              "also": [],
+              "unit": "ヵ月",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "10〜12",
+              "also": [],
+              "unit": "ヵ月",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "6〜10",
+              "also": [],
+              "unit": "ヵ月",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q02",
+          "sent": "18L-s09",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "単発情",
+              "also": [
+                "たんはつじょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q03",
+          "sent": "18L-s10",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "自然排卵",
+              "also": [
+                "しぜんはいらん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q04",
+          "sent": "18L-s14",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "3",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q05",
+          "sent": "18L-s16",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "黄体",
+              "also": [
+                "おうたい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q06",
+          "sent": "18L-s20",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "多発情",
+              "also": [
+                "たはつじょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "1 字目は「タ」を 2 つ重ねた形（「タタ発情」にも見える）。「多」の崩し字と読んだ。文の「数回の発情」とも合う"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q07",
+          "sent": "18L-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "交尾",
+              "also": [
+                "こうび"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q08",
+          "sent": "18L-s22",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "季節",
+              "also": [
+                "きせつ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q09",
+          "sent": "18L-s24",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "2〜3",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "2〜10",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "3〜14",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q10",
+          "sent": "18L-s27",
+          "groups": [],
+          "unsure": "題の右に黒の手書き 1 語。印刷の語の横の手書き（1 語）として題を head にした。字は「コイクルロック」とはっきり読める（「コイタルロック」の書き違いかもしれないが、書かれたまま写した）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "コイクルロック",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q11",
+          "sent": "18L-s28",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "交尾結合",
+              "also": [
+                "こうびけつごう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q12",
+          "sent": "18L-s31",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "58〜68",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "62〜65",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q13",
+          "sent": "18L-s32",
+          "groups": [],
+          "unsure": "2 つの妊娠期間の右に「]」でまとめて引いた黒の手書き。「63日」だけが赤。数の「63」を空欄にした",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "63",
+              "also": [],
+              "unit": "日",
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q14",
+          "sent": "18L-s34",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "2",
+              "also": [],
+              "unit": "倍",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q15",
+          "sent": "18L-s38",
+          "groups": [],
+          "unsure": "超音波検査の行から吹き出しで書いた黒の手書き。「1ヵ月」だけが赤。赤の語を空欄にした",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "1ヵ月",
+              "also": [
+                "いっかげつ"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": "「ヵ」は小さい「カ」と読んだ。「1ヶ月」とも書ける形"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q16",
+          "sent": "18L-s39",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "42",
+              "also": [],
+              "unit": "日",
+              "src": "paren",
+              "unsure": "括弧の中の答えは黒の手書き（ほかの答えは赤）"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q17",
+          "sent": "18L-s40",
+          "groups": [],
+          "unsure": "レントゲン検査の行から吹き出しで書いた黒の手書き。「数日前」だけが赤。赤の語を空欄にした。「撮る」は崩れているが「撮」と読んだ",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "数日前",
+              "also": [
+                "すうじつまえ"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q18",
+          "sent": "18L-s42",
+          "groups": [],
+          "unsure": "「直腸音」は印字のまま（「直腸温」の誤字かもしれない）。答えは括弧の無い空いた所に書いた赤の手書きで、印刷の「というように」に続くので答えを書かせる所とみて paren にした（突き合わせで括弧が無いことを確かめ hand にした）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "39℃〜37℃",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": "「39℃」の「9」は「8」にも見えるが、後ろの 37℃ へ下がる流れから 39 と読んだ。「℃」は「°C」の形で書かれている"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q19",
+          "sent": "18L-s43",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "陣痛",
+              "also": [
+                "じんつう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18L-q20",
+          "sent": "18L-s45",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "尿膜",
+              "also": [
+                "にょうまく"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "2 字目は「膜」か「腺」。右側が「莫」の形に見えるので「膜」とした"
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "18R-s01",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "3. 第2段階：腹部の緊張・収縮が始まる（：いきみ）",
+          "red": []
+        },
+        {
+          "id": "18R-s02",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "いきみ開始から胎子が出るまで（{{b:18R-q01.1}}）分。",
+          "red": []
+        },
+        {
+          "id": "18R-s03",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "※頭位と尾位が半々であるが、尾位であっても異常ではない。",
+          "red": []
+        },
+        {
+          "id": "18R-s04",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "4. 第3段階：胎盤の排出（：：いわゆる後産）",
+          "red": []
+        },
+        {
+          "id": "18R-s05",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "胎盤を食べようとする。",
+          "red": []
+        },
+        {
+          "id": "18R-s06",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "巣を汚さないようにする本能であるが、下痢をするので取り上げる方がいい。",
+          "red": []
+        },
+        {
+          "id": "18R-s07",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "5. 産褥期：生殖器が妊娠前に戻るまでの期間。",
+          "red": []
+        },
+        {
+          "id": "18R-s08",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "外陰部から（{{b:18R-q02.1}}）色っぽい分泌物（：{{b:18R-q02.2}}）が出る。\n（4〜6週間）",
+          "red": []
+        },
+        {
+          "id": "18R-s09",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "完全な回復には12〜15週かかる。",
+          "red": []
+        },
+        {
+          "id": "18R-s10",
+          "head": "避妊手術と去勢手術について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "避妊手術と去勢手術について・・・",
+          "red": []
+        },
+        {
+          "id": "18R-s11",
+          "head": "避妊手術と去勢手術について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "＊どうして不妊手術をするの？",
+          "red": []
+        },
+        {
+          "id": "18R-s12",
+          "head": "避妊手術と去勢手術について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "かつては・・・",
+          "red": []
+        },
+        {
+          "id": "18R-s13",
+          "head": "避妊手術と去勢手術について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "望まない繁殖を減らすため。\n野良犬、野良猫を減らすため。　など",
+          "red": []
+        },
+        {
+          "id": "18R-s14",
+          "head": "避妊手術と去勢手術について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "最近では・・・{{b:18R-q03.1}}が強い！",
+          "red": []
+        },
+        {
+          "id": "18R-s15",
+          "head": "避妊手術と去勢手術について・・・",
+          "src": "print",
+          "ink": "black",
+          "text": "（子宮蓄膿症、乳腺腫瘍、前立腺肥大、会陰ヘルニア　などなど・・・）",
+          "red": []
+        },
+        {
+          "id": "18R-s16",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊避妊手術の方法・・・卵巣と子宮を全摘出する。",
+          "red": []
+        },
+        {
+          "id": "18R-s17",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊去勢手術の方法・・・精巣を摘出する。\n※潜在精巣は開腹して、腹腔内から精巣を探す。\n鼠径部でとまってる場合もある。",
+          "red": []
+        },
+        {
+          "id": "18R-s18",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊手術の適正時期・・・一般的に、（{{b:18R-q04.1}}）ヵ月齢が適正。",
+          "red": []
+        },
+        {
+          "id": "18R-s19",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "※小型犬だと、乳歯がまだ生え変わりが完了していないことがある。\n乳歯遺残の子は、麻酔をかけた時と一緒に抜歯したいので\n永久歯に生え変わるまで待つこともある。",
+          "red": []
+        },
+        {
+          "id": "18R-s20",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "主なメリット",
+          "red": []
+        },
+        {
+          "id": "18R-s21",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "＊乳腺腫瘍の発生リスク・・・",
+          "red": []
+        },
+        {
+          "id": "18R-s22",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "・初回発情（{{b:18R-q05.1}}）に手術をすれば、ほぼ予防できる。",
+          "red": []
+        },
+        {
+          "id": "18R-s23",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "・1回発情が来た子は、次の発情が来る前に手術をすれば、まだ予防効果はある。",
+          "red": []
+        },
+        {
+          "id": "18R-s24",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "・2回目以降の発情が来てしまったら、乳腺腫瘍の発生リスクはあまり変わらない。",
+          "red": []
+        },
+        {
+          "id": "18R-s25",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "※子宮蓄膿症に関しては予防できるので、手術をオススメする！",
+          "red": []
+        },
+        {
+          "id": "18R-s26",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "＊発情期のストレス軽減と問題行動の抑制・・・",
+          "red": []
+        },
+        {
+          "id": "18R-s27",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "・発情期に伴う出血、行動の変化（徘徊、攻撃性など）、\n偽妊娠（想像妊娠）などの不快な症状や行動をなくすことができます。",
+          "red": []
+        },
+        {
+          "id": "18R-s28",
+          "head": "主なメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "・発情期特有のストレスから解放され、情緒が安定し、\n飼い主さんとの穏やかな生活を送ることができます。",
+          "red": []
+        },
+        {
+          "id": "18R-s29",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊望まない妊娠の防止・・・",
+          "red": []
+        },
+        {
+          "id": "18R-s30",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・避妊手術は確実な避妊方法であり、望まない妊娠による多頭飼育や\n新たな飼い主探しの負担を防ぎます。",
+          "red": []
+        },
+        {
+          "id": "18R-s31",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "＊生活の質の向上・・・",
+          "red": []
+        },
+        {
+          "id": "18R-s32",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "・手術により、発情に伴う体調不良やストレスが軽減され、\nより快適に過ごせるようになります。",
+          "red": []
+        },
+        {
+          "id": "18R-s33",
+          "head": null,
+          "src": "print",
+          "ink": "black",
+          "text": "これらのメリットは、{{b:18R-q06.1}}上で重要な選択肢となります。",
+          "red": []
+        },
+        {
+          "id": "18R-s34",
+          "head": "主なデメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "主なデメリット",
+          "red": []
+        },
+        {
+          "id": "18R-s35",
+          "head": "主なデメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "＊{{b:18R-q07.1}}",
+          "red": []
+        },
+        {
+          "id": "18R-s36",
+          "head": "主なデメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "全身麻酔下での手術となるため、呼吸不全や心不全、\nアレルギー反応などのリスクが常に伴います。\n高齢犬や健康状態に問題がある場合は特にリスクが高まります。",
+          "red": []
+        },
+        {
+          "id": "18R-s37",
+          "head": "主なデメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "＊{{b:18R-q08.1}}",
+          "red": []
+        },
+        {
+          "id": "18R-s38",
+          "head": "主なデメリット",
+          "src": "print",
+          "ink": "black",
+          "text": "ホルモンバランスの変化により代謝が低下し、\n食欲が増すことで太りやすくなることがあります。\n肥満は他の病気（糖尿病、関節疾患など）を引き起こす原因にもなります。",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "18R-q01",
+          "sent": "18R-s02",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "10〜30",
+              "also": [],
+              "unit": "分",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q02",
+          "sent": "18R-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "黒〜緑",
+              "also": [
+                "くろ〜みどり"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "悪露",
+              "also": [
+                "おろ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q03",
+          "sent": "18R-s14",
+          "groups": [],
+          "unsure": "答えは括弧の無い空いた所に書いた赤の手書き（下に赤の線）。印刷の「が強い！」に続くので答えを書かせる所とみて paren にした",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "生殖器の疾患の予防のため",
+              "also": [
+                "せいしょくきのしっかんのよぼうのため",
+                "生殖器の疾患の予防"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q04",
+          "sent": "18R-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "6〜7",
+              "also": [],
+              "unit": "ヵ月",
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q05",
+          "sent": "18R-s22",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "前",
+              "also": [
+                "まえ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q06",
+          "sent": "18R-s33",
+          "groups": [],
+          "unsure": "答えは括弧の無い空いた所に 2 行で書いた赤の手書き。印刷の「上で重要な」に続くので答えを書かせる所とみて paren にした。「QOL」は崩れて「aoL」にも見えるが、前の「生活の質」から QOL と読んだ",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ペットの健康寿命を延ばし、飼い主とペット双方の生活の質（QOL）を向上させる",
+              "also": [
+                "ぺっとのけんこうじゅみょうをのばし、かいぬしとぺっとそうほうのせいかつのしつ（QOL）をこうじょうさせる"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q07",
+          "sent": "18R-s35",
+          "groups": [],
+          "unsure": "「＊」の後の空いた所に赤の手書き。見出しの位置の答えを書かせる所とみて paren にした",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "全身麻酔のリスク",
+              "also": [
+                "ぜんしんますいのりすく",
+                "全身麻酔"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "18R-q08",
+          "sent": "18R-s37",
+          "groups": [],
+          "unsure": "「＊」の後の空いた所に赤の手書き。見出しの位置の答えを書かせる所とみて paren にした",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "肥満になりやすくなる",
+              "also": [
+                "ひまんになりやすくなる",
+                "肥満"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "18R-s06",
+          "text": "（「下痢」の下の赤の下線）",
+          "why": "赤ペンの下線で、字の書き込みは無い。印刷の語に引いた印"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}

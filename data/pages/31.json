@@ -1,0 +1,286 @@
+{
+ "page": 31,
+ "halves": {
+  "R": {
+   "sents": [
+    {
+     "id": "31R-s01",
+     "head": "疾患別栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "疾患別栄養管理\n糖尿病",
+     "red": []
+    },
+    {
+     "id": "31R-s02",
+     "head": "糖尿病",
+     "src": "print",
+     "ink": "black",
+     "text": "糖尿病",
+     "red": []
+    },
+    {
+     "id": "31R-s03",
+     "head": "糖尿病",
+     "src": "print",
+     "ink": "black",
+     "text": "1.定義と病態",
+     "red": []
+    },
+    {
+     "id": "31R-s04",
+     "head": "糖尿病",
+     "src": "print",
+     "ink": "red",
+     "text": "・慢性的な{{b:31R-q01.1}}を特徴とする{{b:31R-q01.2}}",
+     "red": []
+    },
+    {
+     "id": "31R-s05",
+     "head": "糖尿病",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリンの分泌不足または作用低下により、ブドウ糖を細胞内に取り込めない",
+     "red": []
+    },
+    {
+     "id": "31R-s06",
+     "head": "糖尿病",
+     "src": "print",
+     "ink": "black",
+     "text": "・結果として脂肪やタンパク質を分解し、体重減少やケトン体産生が起こる",
+     "red": []
+    },
+    {
+     "id": "31R-s07",
+     "head": "2. 犬と猫の特徴",
+     "src": "print",
+     "ink": "black",
+     "text": "2. 犬と猫の特徴",
+     "red": []
+    },
+    {
+     "id": "31R-s08",
+     "head": "2. 犬と猫の特徴",
+     "src": "print",
+     "ink": "black",
+     "text": "犬",
+     "red": []
+    },
+    {
+     "id": "31R-s09",
+     "head": "2. 犬と猫の特徴",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリン依存型（1型に類似）が多い",
+     "red": []
+    },
+    {
+     "id": "31R-s10",
+     "head": "2. 犬と猫の特徴",
+     "src": "print",
+     "ink": "black",
+     "text": "・中高齢、雌犬に多い",
+     "red": []
+    },
+    {
+     "id": "31R-s11",
+     "head": "2. 犬と猫の特徴",
+     "src": "print",
+     "ink": "black",
+     "text": "・発症後はインスリン注射が必須",
+     "red": []
+    },
+    {
+     "id": "31R-s12",
+     "head": "インスリン依存型糖尿病（IDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "インスリン依存型糖尿病（IDDM）",
+     "red": []
+    },
+    {
+     "id": "31R-s13",
+     "head": "インスリン依存型糖尿病（IDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "① 定義",
+     "red": []
+    },
+    {
+     "id": "31R-s14",
+     "head": "インスリン依存型糖尿病（IDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリンの分泌が（{{b:31R-q02.1}}）ため、体外からのインスリン投与が必須となる糖尿病。",
+     "red": [
+      "ほぼ枯渇している"
+     ]
+    },
+    {
+     "id": "31R-s15",
+     "head": "インスリン依存型糖尿病（IDDM）",
+     "src": "print",
+     "ink": "black",
+     "text": "・ヒトの{{b:31R-q03.1}}に相当。",
+     "red": [
+      "・ヒトの1型糖尿病"
+     ]
+    },
+    {
+     "id": "31R-s16",
+     "head": "②発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "②発生機序",
+     "red": []
+    },
+    {
+     "id": "31R-s17",
+     "head": "②発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "・膵臓のβ細胞の破壊・機能消失",
+     "red": []
+    },
+    {
+     "id": "31R-s18",
+     "head": "②発生機序",
+     "src": "print",
+     "ink": "black",
+     "text": "・結果：ブドウ糖を細胞内に取り込めず、持続的な高血糖 → 脂肪やタンパク質の異常代謝",
+     "red": []
+    },
+    {
+     "id": "31R-s19",
+     "head": "③好発",
+     "src": "print",
+     "ink": "black",
+     "text": "③好発",
+     "red": []
+    },
+    {
+     "id": "31R-s20",
+     "head": "③好発",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:31R-q04.1}}）で圧倒的に多い（糖尿病の大半がインスリン依存型）",
+     "red": [
+      "・（",
+      "）で圧倒的に多い",
+      "犬"
+     ]
+    },
+    {
+     "id": "31R-s21",
+     "head": "③好発",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫ではまれ（ほとんどはインスリン非依存型）",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "31R-q01",
+     "sent": "31R-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "高血糖",
+       "also": [
+        "こうけっとう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "代謝疾患",
+       "also": [
+        "たいしゃしっかん"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "31R-q02",
+     "sent": "31R-s14",
+     "groups": [],
+     "unsure": "括弧はピンクの印刷、中の字は赤の手書きとみた",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "ほぼ枯渇している",
+       "also": [
+        "ほぼこかつしている"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "31R-q03",
+     "sent": "31R-s15",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "1型糖尿病",
+       "also": [
+        "1がたとうにょうびょう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "31R-q04",
+     "sent": "31R-s20",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "犬",
+       "also": [
+        "いぬ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "字の右上に離れた点があり、「大」の右上に点を打った「犬」と読んだ（「太」「大」ではない）"
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "31R-s11",
+     "text": "1日2回",
+     "why": "「必須」の右に赤で小さく書いた補足。印刷の文の外の数のメモで、文に同じ語が無く、手がかりの見出しも無いので問にしなかった"
+    },
+    {
+     "near": "31R-s11",
+     "text": "注射が必須（赤の下線）",
+     "why": "印刷の「注射が必須」の下に引いた赤の下線。語の書き込みは無い"
+    }
+   ],
+   "no_answer": []
+  }
+ }
+}

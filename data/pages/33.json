@@ -1,0 +1,399 @@
+{
+ "page": 33,
+ "halves": {
+  "R": {
+   "sents": [
+    {
+     "id": "33R-s01",
+     "head": "④原因・リスク因子",
+     "src": "print",
+     "ink": "black",
+     "text": "④原因・リスク因子",
+     "red": []
+    },
+    {
+     "id": "33R-s02",
+     "head": "④原因・リスク因子",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:33R-q01.1}}）（最重要因子）",
+     "red": [
+      "・（",
+      "）",
+      "肥満"
+     ]
+    },
+    {
+     "id": "33R-s03",
+     "head": "④原因・リスク因子",
+     "src": "print",
+     "ink": "black",
+     "text": "・高炭水化物食の長期給与",
+     "red": []
+    },
+    {
+     "id": "33R-s04",
+     "head": "④原因・リスク因子",
+     "src": "print",
+     "ink": "black",
+     "text": "・去勢・避妊後（ホルモンバランス変化）",
+     "red": []
+    },
+    {
+     "id": "33R-s05",
+     "head": "④原因・リスク因子",
+     "src": "print",
+     "ink": "black",
+     "text": "・薬剤性（糖質コルチコイド、プロゲスチン）",
+     "red": []
+    },
+    {
+     "id": "33R-s06",
+     "head": "④原因・リスク因子",
+     "src": "print",
+     "ink": "black",
+     "text": "・品種：バーミーズ猫などで多いとされる",
+     "red": []
+    },
+    {
+     "id": "33R-s07",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "⑤ 治療",
+     "red": []
+    },
+    {
+     "id": "33R-s08",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "（1）栄養管理（猫の場合）",
+     "red": []
+    },
+    {
+     "id": "33R-s09",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・高タンパク・低炭水化物食",
+     "red": []
+    },
+    {
+     "id": "33R-s10",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・血糖上昇を抑え、インスリン分泌の負担を減らす",
+     "red": []
+    },
+    {
+     "id": "33R-s11",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・適正体重への減量",
+     "red": []
+    },
+    {
+     "id": "33R-s12",
+     "head": "⑤ 治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・少量頻回給餌（自然な食性に近づける）",
+     "red": []
+    },
+    {
+     "id": "33R-s13",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "（2）薬物療法",
+     "red": []
+    },
+    {
+     "id": "33R-s14",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "・経口血糖降下薬（スルホニル尿素系）が使われる場合もあるが、効果は限定的",
+     "red": []
+    },
+    {
+     "id": "33R-s15",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "・多くはインスリン治療が必要になる",
+     "red": []
+    },
+    {
+     "id": "33R-s16",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "（3）インスリン療法",
+     "red": []
+    },
+    {
+     "id": "33R-s17",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "・初期は食事管理だけでコントロールできる例もある",
+     "red": []
+    },
+    {
+     "id": "33R-s18",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "・ただし進行するとインスリン投与が必要",
+     "red": []
+    },
+    {
+     "id": "33R-s19",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "・適切な管理で**寛解（インスリン不要になる）**することもある",
+     "red": []
+    },
+    {
+     "id": "33R-s20",
+     "head": "3. 臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "3. 臨床症状",
+     "red": []
+    },
+    {
+     "id": "33R-s21",
+     "head": "3. 臨床症状",
+     "src": "print",
+     "ink": "red",
+     "text": "・（{{b:33R-q02.1}}）",
+     "red": []
+    },
+    {
+     "id": "33R-s22",
+     "head": "3. 臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・被毛不良、元気消失",
+     "red": []
+    },
+    {
+     "id": "33R-s23",
+     "head": "3. 臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・進行例では{{b:33R-q03.1}}（嘔吐、脱水、昏睡）",
+     "red": [
+      "ケトアシドーシス"
+     ]
+    },
+    {
+     "id": "33R-s24",
+     "head": "糖尿病性ケトアシドーシス（DKA）",
+     "src": "print",
+     "ink": "black",
+     "text": "糖尿病性ケトアシドーシス（DKA）",
+     "red": []
+    },
+    {
+     "id": "33R-s25",
+     "head": "糖尿病性ケトアシドーシス（DKA）",
+     "src": "print",
+     "ink": "black",
+     "text": "定義",
+     "red": []
+    },
+    {
+     "id": "33R-s26",
+     "head": "糖尿病性ケトアシドーシス（DKA）",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリン不足が重度・持続 → ブドウ糖を利用できず、脂肪を代謝に利用",
+     "red": []
+    },
+    {
+     "id": "33R-s27",
+     "head": "糖尿病性ケトアシドーシス（DKA）",
+     "src": "print",
+     "ink": "black",
+     "text": "・脂肪分解 → {{b:33R-q04.1}}（アセトン、アセト酢酸、β-ヒドロキシ酪酸）が{{b:33R-q04.2}}",
+     "red": [
+      "ケトン体",
+      "が大量産生"
+     ]
+    },
+    {
+     "id": "33R-s28",
+     "head": "糖尿病性ケトアシドーシス（DKA）",
+     "src": "print",
+     "ink": "black",
+     "text": "・血中にケトンが蓄積 → {{b:33R-q05.1}}を引き起こす",
+     "red": [
+      "代謝性アシドーシスを引き起こす"
+     ]
+    },
+    {
+     "id": "33R-s29",
+     "head": "糖尿病性ケトアシドーシス（DKA）",
+     "src": "print",
+     "ink": "black",
+     "text": "・命に関わる緊急疾患",
+     "red": []
+    },
+    {
+     "id": "33R-s30",
+     "head": "発症のきっかけ（誘因）",
+     "src": "print",
+     "ink": "black",
+     "text": "発症のきっかけ（誘因）",
+     "red": []
+    },
+    {
+     "id": "33R-s31",
+     "head": "発症のきっかけ（誘因）",
+     "src": "print",
+     "ink": "black",
+     "text": "・インスリン投与の中断",
+     "red": []
+    },
+    {
+     "id": "33R-s32",
+     "head": "発症のきっかけ（誘因）",
+     "src": "print",
+     "ink": "black",
+     "text": "・感染症（尿路感染、皮膚感染など）",
+     "red": []
+    },
+    {
+     "id": "33R-s33",
+     "head": "発症のきっかけ（誘因）",
+     "src": "print",
+     "ink": "black",
+     "text": "・膵炎、クッシング症候群、ネオプラジアなどの併発疾患",
+     "red": []
+    },
+    {
+     "id": "33R-s34",
+     "head": "発症のきっかけ（誘因）",
+     "src": "print",
+     "ink": "black",
+     "text": "・ストレスや薬剤（ステロイド）",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "33R-q01",
+     "sent": "33R-s02",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "肥満",
+       "also": [
+        "ひまん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "33R-q02",
+     "sent": "33R-s21",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "多飲多尿多食にもかかわらず体重減少",
+       "also": [
+        "たいんたにょうたしょくにもかかわらずたいじゅうげんしょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "「多飲」「多尿」「多食にも…」の間が空いている（区切りの記号は無い）。続けて書いた"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "33R-q03",
+     "sent": "33R-s23",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "ケトアシドーシス",
+       "also": [],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "33R-q04",
+     "sent": "33R-s27",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "ケトン体",
+       "also": [
+        "ケトンたい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "大量産生",
+       "also": [
+        "たいりょうさんせい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "33R-q05",
+     "sent": "33R-s28",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "代謝性アシドーシス",
+       "also": [
+        "たいしゃせいアシドーシス"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  }
+ }
+}

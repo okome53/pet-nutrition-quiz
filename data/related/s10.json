@@ -44,5 +44,68 @@
     "via": "手術"
   },
   "14L-q03": null,
-  "14L-q04": null
+  "14L-q04": null,
+  "17L-q01": null,
+  "17R-q01": null,
+  "17R-q02": null,
+  "17R-q03": null,
+  "17R-q04": {
+    "sent": "04R-s07",
+    "via": "テストステロン"
+  },
+  "17R-q05": {
+    "sent": "13R-s08",
+    "via": "雄性ホルモン"
+  },
+  "17R-q06": null,
+  "17R-q07": null,
+  "17R-q08": null,
+  "17R-q09": null,
+  "17R-q10": null,
+  "17R-q11": null,
+  "17R-q12": {
+    "sent": "21L-s22",
+    "via": "エストロゲン"
+  },
+  "17R-q13": null,
+  "18L-q01": null,
+  "18L-q02": null,
+  "18L-q03": null,
+  "18L-q04": null,
+  "18L-q05": {
+    "sent": "32L-s04",
+    "via": "黄体ホルモン"
+  },
+  "18L-q06": null,
+  "18L-q07": null,
+  "18L-q08": null,
+  "18L-q09": null,
+  "18L-q10": null,
+  "18L-q11": null,
+  "18L-q12": {
+    "sent": "11R-s07",
+    "via": "妊娠期"
+  },
+  "18L-q13": null,
+  "18L-q14": {
+    "sent": "12L-s07",
+    "via": "妊娠"
+  },
+  "18L-q15": null,
+  "18L-q16": {
+    "sent": "11R-s16",
+    "via": "レントゲン検査"
+  },
+  "18L-q17": null,
+  "18L-q18": null,
+  "18L-q19": null,
+  "18L-q20": null,
+  "18R-q01": null,
+  "18R-q02": null,
+  "18R-q03": null,
+  "18R-q04": null,
+  "18R-q05": null,
+  "18R-q06": null,
+  "18R-q07": null,
+  "18R-q08": null
 }

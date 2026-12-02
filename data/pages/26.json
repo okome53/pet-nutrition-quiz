@@ -1,0 +1,854 @@
+{
+  "page": 26,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "26L-s01",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "（3） 食物繊維",
+          "red": []
+        },
+        {
+          "id": "26L-s02",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "・可溶性・不溶性繊維で満腹感を増加",
+          "red": []
+        },
+        {
+          "id": "26L-s03",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "・腸内細菌環境の改善にも寄与",
+          "red": []
+        },
+        {
+          "id": "26L-s04",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "（4） おやつ・嗜好品の制限",
+          "red": []
+        },
+        {
+          "id": "26L-s05",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "red",
+          "text": "・{{b:26L-q01.1}}を把握",
+          "red": []
+        },
+        {
+          "id": "26L-s06",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "・低カロリーおやつ・野菜などに置き換え",
+          "red": []
+        },
+        {
+          "id": "26L-s07",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "（5） 食事回数と量",
+          "red": []
+        },
+        {
+          "id": "26L-s08",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "・少量を1日2〜3回に分けて給餌",
+          "red": []
+        },
+        {
+          "id": "26L-s09",
+          "head": "（3） 食物繊維",
+          "src": "print",
+          "ink": "black",
+          "text": "・空腹感を抑え、過食防止",
+          "red": []
+        },
+        {
+          "id": "26L-s10",
+          "head": "5. 運動療法",
+          "src": "print",
+          "ink": "black",
+          "text": "5. 運動療法",
+          "red": []
+        },
+        {
+          "id": "26L-s11",
+          "head": "5. 運動療法",
+          "src": "print",
+          "ink": "black",
+          "text": "・毎日適度な運動（散歩・遊び）",
+          "red": []
+        },
+        {
+          "id": "26L-s12",
+          "head": "5. 運動療法",
+          "src": "print",
+          "ink": "black",
+          "text": "・筋肉量維持のため軽い負荷運動も推奨",
+          "red": []
+        },
+        {
+          "id": "26L-s13",
+          "head": "5. 運動療法",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫は室内遊び、キャットタワー利用などで活動促進",
+          "red": []
+        },
+        {
+          "id": "26L-s14",
+          "head": "6. サプリメント・補助",
+          "src": "print",
+          "ink": "black",
+          "text": "6. サプリメント・補助",
+          "red": []
+        },
+        {
+          "id": "26L-s15",
+          "head": "6. サプリメント・補助",
+          "src": "print",
+          "ink": "black",
+          "text": "・オメガ3脂肪酸：抗炎症作用、心血管保護",
+          "red": []
+        },
+        {
+          "id": "26L-s16",
+          "head": "6. サプリメント・補助",
+          "src": "print",
+          "ink": "black",
+          "text": "・L-カルニチン：脂肪代謝サポート",
+          "red": []
+        },
+        {
+          "id": "26L-s17",
+          "head": "6. サプリメント・補助",
+          "src": "print",
+          "ink": "black",
+          "text": "・食物繊維強化：満腹感、腸内環境改善",
+          "red": []
+        },
+        {
+          "id": "26L-s18",
+          "head": "7. 指導ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "7. 指導ポイント",
+          "red": []
+        },
+        {
+          "id": "26L-s19",
+          "head": "7. 指導ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "肥満は単なる体重増加ではなく、{{b:26L-q02.1}}のリスク",
+          "red": [
+            "生活習慣病のリスク"
+          ]
+        },
+        {
+          "id": "26L-s20",
+          "head": "7. 指導ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "1.減量は（{{b:26L-q03.1}}＋{{b:26L-q03.2}}＋{{b:26L-q03.3}}）の三本柱",
+          "red": []
+        },
+        {
+          "id": "26L-s21",
+          "head": "7. 指導ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "2.急激な減量は筋肉減少・肝疾患リスク → 緩やかな減量（週{{b:26L-q04.1}}%）が安全",
+          "red": [
+            "週1〜2%"
+          ]
+        },
+        {
+          "id": "26L-s22",
+          "head": "7. 指導ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "3.体重管理には定期的な測定とBCS評価が重要",
+          "red": []
+        },
+        {
+          "id": "26L-s23",
+          "head": "まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "まとめ",
+          "red": []
+        },
+        {
+          "id": "26L-s24",
+          "head": "まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "・肥満は犬猫に多く、{{b:26L-q05.1}}・{{b:26L-q05.2}}・{{b:26L-q05.3}}が主な原因",
+          "red": [
+            "高カロリー食・運動不足・内分泌異常"
+          ]
+        },
+        {
+          "id": "26L-s25",
+          "head": "まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "・健康リスクが多岐にわたり、長期的な{{b:26L-q06.1}}と{{b:26L-q06.2}}が必須",
+          "red": [
+            "長期的な食事管理と運動療法"
+          ]
+        },
+        {
+          "id": "26L-s26",
+          "head": "まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "・栄養管理では{{b:26L-q07.1}}・{{b:26L-q07.2}}・繊維強化・{{b:26L-q07.3}}が基本",
+          "red": [
+            "高タンパク・低脂肪・繊維強化・少量頻回給餌"
+          ]
+        },
+        {
+          "id": "26L-s27",
+          "head": "疾患別栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患別栄養管理\n心疾患",
+          "red": [],
+          "chapter": "s13"
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "26L-q01",
+          "sent": "26L-s05",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "カロリー",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26L-q02",
+          "sent": "26L-s19",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "生活習慣病",
+              "also": [
+                "せいかつしゅうかんびょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26L-q03",
+          "sent": "26L-s20",
+          "groups": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "unsure": "（1 つの括弧に区切って書かれた語を、語ごとの空欄・順不同にした）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "食事",
+              "also": [
+                "しょくじ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "2 語目は崩れていて「運」のしんにょうと「動」の「力」が読める程度。「三本柱」の 2 本目で、同じ資料のまとめ（スライド 11）に「運動療法」があるので「運動」と読んだ"
+            },
+            {
+              "k": 2,
+              "answer": "運動",
+              "also": [
+                "うんどう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "行動管理",
+              "also": [
+                "こうどうかんり"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26L-q04",
+          "sent": "26L-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "1〜2",
+              "also": [],
+              "unit": "%",
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26L-q05",
+          "sent": "26L-s24",
+          "groups": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "高カロリー食",
+              "also": [
+                "こうかろりーしょく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "運動不足",
+              "also": [
+                "うんどうぶそく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "内分泌異常",
+              "also": [
+                "ないぶんぴついじょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26L-q06",
+          "sent": "26L-s25",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "食事管理",
+              "also": [
+                "しょくじかんり"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "運動療法",
+              "also": [
+                "うんどうりょうほう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26L-q07",
+          "sent": "26L-s26",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "高タンパク",
+              "also": [
+                "こうたんぱく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "低脂肪",
+              "also": [
+                "ていしぼう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "少量頻回給餌",
+              "also": [
+                "しょうりょうひんかいきゅうじ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "26R-s01",
+          "head": "大動脈血栓塞栓症",
+          "src": "print",
+          "ink": "blue",
+          "text": "大動脈血栓塞栓症",
+          "red": []
+        },
+        {
+          "id": "26R-s02",
+          "head": "大動脈血栓塞栓症",
+          "src": "print",
+          "ink": "black",
+          "text": "・血栓（血のかたまり）が大動脈に詰まることで、下半身や後肢への血流が遮断される病態",
+          "red": [
+            "血栓（血のかたまり）が大動脈に詰まる"
+          ]
+        },
+        {
+          "id": "26R-s03",
+          "head": "大動脈血栓塞栓症",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:26R-q02.1}}）で特に多く、犬でも稀に報告あり",
+          "red": [
+            "で特に多く"
+          ]
+        },
+        {
+          "id": "26R-s04",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "好発",
+          "red": []
+        },
+        {
+          "id": "26R-s05",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫：肥大型心筋症（HCM）が背景にあることが多い",
+          "red": []
+        },
+        {
+          "id": "26R-s06",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬：まれ（心疾患、腫瘍、免疫介在性疾患などが背景）",
+          "red": []
+        },
+        {
+          "id": "26R-s07",
+          "head": "原因・リスク因子",
+          "src": "print",
+          "ink": "black",
+          "text": "原因・リスク因子",
+          "red": []
+        },
+        {
+          "id": "26R-s08",
+          "head": "原因・リスク因子",
+          "src": "print",
+          "ink": "black",
+          "text": "・血流停滞：左心房拡大 → 血栓形成",
+          "red": []
+        },
+        {
+          "id": "26R-s09",
+          "head": "原因・リスク因子",
+          "src": "print",
+          "ink": "black",
+          "text": "・血液凝固異常：高凝固状態",
+          "red": []
+        },
+        {
+          "id": "26R-s10",
+          "head": "原因・リスク因子",
+          "src": "print",
+          "ink": "black",
+          "text": "・血管内皮障害：心筋症や炎症など",
+          "red": []
+        },
+        {
+          "id": "26R-s11",
+          "head": "原因・リスク因子",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫では（{{b:26R-q03.1}}＋{{b:26R-q03.2}}）が最も典型的",
+          "red": []
+        },
+        {
+          "id": "26R-s12",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "病態生理",
+          "red": []
+        },
+        {
+          "id": "26R-s13",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "1.左心房内で（{{b:26R-q04.1}}）形成",
+          "red": [
+            "形成"
+          ]
+        },
+        {
+          "id": "26R-s14",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "2.血栓が大動脈に流出（通常は後肢や{{b:26R-q05.1}}）",
+          "red": [
+            "後肢や骨盤動脈"
+          ]
+        },
+        {
+          "id": "26R-s15",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "3.後肢への血流遮断 → 下半身虚血",
+          "red": []
+        },
+        {
+          "id": "26R-s16",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "4.末梢組織の壊死・疼痛 → 運動不能",
+          "red": []
+        },
+        {
+          "id": "26R-s17",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "臨床症状",
+          "red": []
+        },
+        {
+          "id": "26R-s18",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "red",
+          "text": "・{{b:26R-q06.1}}が多い",
+          "red": []
+        },
+        {
+          "id": "26R-s19",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・後肢の麻痺や疼痛（触れると痛がる）",
+          "red": []
+        },
+        {
+          "id": "26R-s20",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:26R-q07.1}}、{{b:26R-q07.2}}）",
+          "red": []
+        },
+        {
+          "id": "26R-s21",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・拍動消失（後肢動脈）",
+          "red": []
+        },
+        {
+          "id": "26R-s22",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・排尿障害や便秘（重度例）",
+          "red": []
+        },
+        {
+          "id": "26R-s23",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・呼吸困難（肺うっ血・心不全合併の場合）",
+          "red": []
+        },
+        {
+          "id": "26R-s24",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "診断",
+          "red": []
+        },
+        {
+          "id": "26R-s25",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・身体検査：後肢の冷感、麻痺、脈拍消失",
+          "red": []
+        },
+        {
+          "id": "26R-s26",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心エコー：左心房拡大、心筋症の評価",
+          "red": []
+        },
+        {
+          "id": "26R-s27",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・胸部X線：心拡大や肺水腫評価",
+          "red": []
+        },
+        {
+          "id": "26R-s28",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・血液検査：CBC・凝固系・腎機能",
+          "red": []
+        },
+        {
+          "id": "26R-s29",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・画像診断：ドップラーで血流評価",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "26R-q02",
+          "sent": "26R-s03",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "猫",
+              "also": [
+                "ねこ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26R-q03",
+          "sent": "26R-s11",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": "印刷の閉じ括弧は手書きの「大」と重なって見えない。開き括弧があるので閉じ括弧も印刷されているとみて写した（1 つの括弧に区切って書かれた語を、語ごとの空欄・順不同にした）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "肥大型心筋症",
+              "also": [
+                "ひだいがたしんきんしょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「筋」は崩れて「節」のようにも見え、「房」も小さく潰れている。同じ資料の印字（スライド 62「肥大型心筋症」・63「左心房拡大」）と同じ語と読んだ"
+            },
+            {
+              "k": 2,
+              "answer": "左心房拡大",
+              "also": [
+                "さしんぼうかくだい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26R-q04",
+          "sent": "26R-s13",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "血栓",
+              "also": [
+                "けっせん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26R-q05",
+          "sent": "26R-s14",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "骨盤動脈",
+              "also": [
+                "こつばんどうみゃく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26R-q06",
+          "sent": "26R-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "急性発症",
+              "also": [
+                "きゅうせいはっしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "26R-q07",
+          "sent": "26R-s20",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": "行頭の「・（ ）」だけがピンクで印刷され、中身は赤の手書き。資料が答えを書かせる所とみて paren にした。1 つの括弧に読点で区切った 2 語が書かれている。列挙として 2 つの空欄（順不同）にした。",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "後肢冷感",
+              "also": [
+                "こうしれいかん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "蒼白",
+              "also": [
+                "そうはく"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "26R-s02",
+          "text": "血栓（血のかたまり）が大動脈に詰まる",
+          "why": "空欄にすると答え（血栓・大動脈）が見出し「大動脈血栓塞栓症」に見えている"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}

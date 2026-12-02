@@ -1,0 +1,704 @@
+{
+  "page": 22,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "22L-s01",
+          "head": "消化器症状（約10〜20%で併発）",
+          "src": "print",
+          "ink": "black",
+          "text": "消化器症状（約10〜20%で併発）",
+          "red": []
+        },
+        {
+          "id": "22L-s02",
+          "head": "消化器症状（約10〜20%で併発）",
+          "src": "print",
+          "ink": "black",
+          "text": "・慢性下痢、軟便",
+          "red": []
+        },
+        {
+          "id": "22L-s03",
+          "head": "消化器症状（約10〜20%で併発）",
+          "src": "print",
+          "ink": "black",
+          "text": "・嘔吐",
+          "red": []
+        },
+        {
+          "id": "22L-s04",
+          "head": "消化器症状（約10〜20%で併発）",
+          "src": "print",
+          "ink": "black",
+          "text": "・ガス過多",
+          "red": []
+        },
+        {
+          "id": "22L-s05",
+          "head": "栄養管理（食事療法）",
+          "src": "print",
+          "ink": "black",
+          "text": "栄養管理（食事療法）",
+          "red": []
+        },
+        {
+          "id": "22L-s06",
+          "head": "栄養管理（食事療法）",
+          "src": "print",
+          "ink": "black",
+          "text": "（1）{{b:22L-q01.1}}（novel protein diet）\n・動物が初めて食べるタンパク源を使用\n・例：鹿肉、カンガルー、ダック、ウサギ、サーモンなど",
+          "red": [
+            "新奇タンパク食"
+          ]
+        },
+        {
+          "id": "22L-s07",
+          "head": "栄養管理（食事療法）",
+          "src": "print",
+          "ink": "black",
+          "text": "（2）{{b:22L-q02.1}}（hydrolyzed protein diet）\n・タンパク質を低分子に分解 → 免疫系が抗原と認識しにくい\n・例：大豆・鶏の加水分解タンパク",
+          "red": [
+            "加水分解タンパク食"
+          ]
+        },
+        {
+          "id": "22L-s08",
+          "head": "栄養管理（食事療法）",
+          "src": "print",
+          "ink": "black",
+          "text": "（3）{{b:22L-q03.1}}\n・タンパク質を完全にアミノ酸まで分解 → 最もアレルゲン性が低い",
+          "red": [
+            "アミノ酸ベース食"
+          ]
+        },
+        {
+          "id": "22L-s09",
+          "head": "アトピー性皮膚炎",
+          "src": "print",
+          "ink": "blue",
+          "text": "アトピー性皮膚炎",
+          "red": []
+        },
+        {
+          "id": "22L-s10",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "1. 定義",
+          "red": []
+        },
+        {
+          "id": "22L-s11",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "・遺伝的素因を持つ犬猫が、（{{b:22L-q04.1}}）のアレルゲン（ダニ、花粉、カビ、ハウスダストなど）に対して過敏な免疫反応を起こし、慢性的な皮膚炎・かゆみを呈する疾患。",
+          "red": [
+            "環境中",
+            "のアレルゲン"
+          ]
+        },
+        {
+          "id": "22L-s12",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬では比較的よく見られる。",
+          "red": []
+        },
+        {
+          "id": "22L-s13",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫では「非ノミ非食物性過敏性皮膚炎」と呼ばれることもある。",
+          "red": []
+        },
+        {
+          "id": "22L-s14",
+          "head": "2. 発症要因",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 発症要因",
+          "red": []
+        },
+        {
+          "id": "22L-s15",
+          "head": "2. 発症要因",
+          "src": "print",
+          "ink": "black",
+          "text": "・遺伝的要因（{{b:22L-q05.1}}）、（{{b:22L-q05.2}}）、フレンチブルドッグ、レトリバー系などに好発",
+          "red": [
+            "柴犬",
+            "シーズー"
+          ]
+        },
+        {
+          "id": "22L-s16",
+          "head": "2. 発症要因",
+          "src": "print",
+          "ink": "black",
+          "text": "・環境要因：通年性（ハウスダスト、ダニ）、季節性（花粉）",
+          "red": []
+        },
+        {
+          "id": "22L-s17",
+          "head": "2. 発症要因",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮膚バリア機能低下：角質細胞間脂質（セラミド）の不足 → アレルゲン侵入が容易に",
+          "red": []
+        },
+        {
+          "id": "22L-s18",
+          "head": "3. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 病態生理",
+          "red": []
+        },
+        {
+          "id": "22L-s19",
+          "head": "3. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮膚の{{b:22L-q06.1}} → アレルゲン侵入",
+          "red": [
+            "皮膚のバリア機能低下"
+          ]
+        },
+        {
+          "id": "22L-s20",
+          "head": "3. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・樹状細胞がアレルゲンを提示 → Th2優位の免疫反応",
+          "red": []
+        },
+        {
+          "id": "22L-s21",
+          "head": "3. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・IL-4、IL-13 などのサイトカイン分泌 → IgE産生 → 肥満細胞活性化 → ヒスタミン放出 → かゆみ・炎症",
+          "red": []
+        },
+        {
+          "id": "22L-s22",
+          "head": "3. 病態生理",
+          "src": "print",
+          "ink": "red",
+          "text": "・慢性化すると皮膚が厚くなり、{{b:22L-q07.1}}（細菌・{{b:22L-q07.2}}）が併発",
+          "red": []
+        },
+        {
+          "id": "22L-s23",
+          "head": "4. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "4. 臨床症状",
+          "red": []
+        },
+        {
+          "id": "22L-s24",
+          "head": "4. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・強いかゆみ（顔、耳、足先、腹部、脇の下などに好発）",
+          "red": []
+        },
+        {
+          "id": "22L-s25",
+          "head": "4. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・発赤、丘疹、膿皮症",
+          "red": []
+        },
+        {
+          "id": "22L-s26",
+          "head": "4. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・外耳炎の反復",
+          "red": []
+        },
+        {
+          "id": "22L-s27",
+          "head": "4. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮膚の乾燥、色素沈着、苔癬化（皮膚の肥厚）",
+          "red": []
+        },
+        {
+          "id": "22L-s28",
+          "head": "4. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・二次感染による悪化（細菌、酵母菌）",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "22L-q01",
+          "sent": "22L-s06",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "新奇タンパク食",
+              "also": [
+                "しんきたんぱくしょく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22L-q02",
+          "sent": "22L-s07",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "加水分解タンパク食",
+              "also": [
+                "かすいぶんかいたんぱくしょく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22L-q03",
+          "sent": "22L-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "アミノ酸ベース食",
+              "also": [
+                "あみのさんべーすしょく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22L-q04",
+          "sent": "22L-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "環境中",
+              "also": [
+                "かんきょうちゅう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22L-q05",
+          "sent": "22L-s15",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "柴犬",
+              "also": [
+                "しばいぬ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "シーズー",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22L-q06",
+          "sent": "22L-s19",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "バリア機能低下",
+              "also": [
+                "ばりあきのうていか"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22L-q07",
+          "sent": "22L-s22",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "二次感染",
+              "also": [
+                "にじかんせん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "マラセチア",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "22R-s01",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "栄養管理の目的",
+          "red": []
+        },
+        {
+          "id": "22R-s02",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮膚バリアの強化",
+          "red": []
+        },
+        {
+          "id": "22R-s03",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・炎症・かゆみの軽減",
+          "red": []
+        },
+        {
+          "id": "22R-s04",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・二次感染の予防",
+          "red": []
+        },
+        {
+          "id": "22R-s05",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・薬物の必要量を減らすサポート",
+          "red": []
+        },
+        {
+          "id": "22R-s06",
+          "head": "脂漏症",
+          "src": "print",
+          "ink": "blue",
+          "text": "脂漏症",
+          "red": []
+        },
+        {
+          "id": "22R-s07",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "1. 定義",
+          "red": []
+        },
+        {
+          "id": "22R-s08",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮脂の分泌異常や角化異常により、（{{b:22R-q01.1}}）",
+          "red": [
+            "皮膚や被毛にフケ・ベタつき悪臭を伴う状態"
+          ]
+        },
+        {
+          "id": "22R-s09",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬では比較的よく見られる。猫ではやや少ない。",
+          "red": []
+        },
+        {
+          "id": "22R-s10",
+          "head": "1. 定義",
+          "src": "print",
+          "ink": "black",
+          "text": "・原発性脂漏症（遺伝性・体質性）と 二次性脂漏症（他疾患に伴う）に分類される。",
+          "red": []
+        },
+        {
+          "id": "22R-s11",
+          "head": "2. 原因",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 原因",
+          "red": []
+        },
+        {
+          "id": "22R-s12",
+          "head": "原発性脂漏症",
+          "src": "print",
+          "ink": "blue",
+          "text": "原発性脂漏症",
+          "red": []
+        },
+        {
+          "id": "22R-s13",
+          "head": "原発性脂漏症",
+          "src": "print",
+          "ink": "black",
+          "text": "・遺伝的な角化異常\n・好発犬種：アメリカンコッカースパニエル、バセットハウンド、ウエストハイランドホワイトテリア など",
+          "red": []
+        },
+        {
+          "id": "22R-s14",
+          "head": "二次性脂漏症",
+          "src": "print",
+          "ink": "blue",
+          "text": "二次性脂漏症",
+          "red": []
+        },
+        {
+          "id": "22R-s15",
+          "head": "二次性脂漏症",
+          "src": "print",
+          "ink": "black",
+          "text": "・内分泌疾患：甲状腺機能低下症、副腎皮質機能亢進症（クッシング症候群）\n・アレルギー：アトピー性皮膚炎、食物アレルギー\n・感染：マラセチア皮膚炎、膿皮症\n・栄養不良：必須脂肪酸、亜鉛、ビタミン欠乏",
+          "red": []
+        },
+        {
+          "id": "22R-s16",
+          "head": "3. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 臨床症状",
+          "red": []
+        },
+        {
+          "id": "22R-s17",
+          "head": "3. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:22R-q02.1}}）：乾いたフケが多く出る、被毛がパサつく",
+          "red": [
+            "脂漏性乾性型"
+          ]
+        },
+        {
+          "id": "22R-s18",
+          "head": "3. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:22R-q03.1}}）：皮膚・被毛がベタつく、脂っぽい臭い",
+          "red": [
+            "臨漏性油性型"
+          ]
+        },
+        {
+          "id": "22R-s19",
+          "head": "3. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・かゆみは疾患の背景によって異なる（アトピーや感染が併発すると強い）",
+          "red": []
+        },
+        {
+          "id": "22R-s20",
+          "head": "3. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・二次感染（細菌・マラセチア）で悪化しやすい",
+          "red": []
+        },
+        {
+          "id": "22R-s21",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "4. 病態生理",
+          "red": []
+        },
+        {
+          "id": "22R-s22",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮脂分泌異常＋角化異常 → 表皮ターンオーバーの短縮\n（正常は約21日 → 脂漏症では7日程度）",
+          "red": []
+        },
+        {
+          "id": "22R-s23",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・脂質バランスの異常 → 皮膚バリア低下",
+          "red": []
+        },
+        {
+          "id": "22R-s24",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・常在菌（マラセチア）の増殖 → 炎症・悪臭・かゆみ",
+          "red": []
+        },
+        {
+          "id": "22R-s25",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "栄養管理の目的",
+          "red": []
+        },
+        {
+          "id": "22R-s26",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・皮膚・被毛の健全化",
+          "red": []
+        },
+        {
+          "id": "22R-s27",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・バリア機能の強化",
+          "red": []
+        },
+        {
+          "id": "22R-s28",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・角化の正常化",
+          "red": []
+        },
+        {
+          "id": "22R-s29",
+          "head": "栄養管理の目的",
+          "src": "print",
+          "ink": "black",
+          "text": "・二次感染の予防",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "22R-q01",
+          "sent": "22R-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "皮膚や被毛にフケ・ベタつき悪臭を伴う状態",
+              "also": [
+                "ひふやひもうにふけ・べたつきあくしゅうをともなうじょうたい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「ベタつき」と「悪臭」の間に点が無く、「つき」の「き」が「悪」に重なる。点は補わず書かれたとおりに写した"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22R-q02",
+          "sent": "22R-s17",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "脂漏性乾性型",
+              "also": [
+                "しろうせいかんせいがた"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "22R-q03",
+          "sent": "22R-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "臨漏性油性型",
+              "also": [
+                "脂漏性油性型",
+                "しろうせいゆせいがた"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "1 字目は「臨」（臣と品）に見え、上の「脂漏性乾性型」の「脂」と形が違う。書かれたとおり「臨」を答えにし、「脂漏性」（上の行・題の「脂漏症」の書き方）の形を also に入れた。「脂」の書き損じと思われる"
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "page": 30,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "30L-s01",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "好発",
+          "red": []
+        },
+        {
+          "id": "30L-s02",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬で多い（特に大型犬・巨犬種）",
+          "red": []
+        },
+        {
+          "id": "30L-s03",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・ドーベルマン、グレート・デーン、ボクサー、ニューファンドランド、セント・バーナードなど",
+          "red": []
+        },
+        {
+          "id": "30L-s04",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫ではまれ（昔は{{b:30L-q01.1}}で見られたが、現在の総合栄養食ではほぼ消失）",
+          "red": [
+            "タウリン欠乏"
+          ]
+        },
+        {
+          "id": "30L-s05",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "原因",
+          "red": []
+        },
+        {
+          "id": "30L-s06",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・多くは {{b:30L-q02.1}}（原因不明）",
+          "red": [
+            "特発性（原因不明）"
+          ]
+        },
+        {
+          "id": "30L-s07",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・遺伝的素因（犬種ごとに報告あり）",
+          "red": []
+        },
+        {
+          "id": "30L-s08",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・二次性：栄養欠乏（猫のタウリン欠乏）、毒物、感染など",
+          "red": []
+        },
+        {
+          "id": "30L-s09",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "病態生理",
+          "red": []
+        },
+        {
+          "id": "30L-s10",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・心室が拡張し、収縮力が低下（低心拍出）",
+          "red": []
+        },
+        {
+          "id": "30L-s11",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "red",
+          "text": "・血液を全身に送り出せず、また心腔内に血液が{{b:30L-q03.1}}",
+          "red": []
+        },
+        {
+          "id": "30L-s12",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心不全：肺うっ血・肺水腫",
+          "red": []
+        },
+        {
+          "id": "30L-s13",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・右心不全：腹水・胸水",
+          "red": []
+        },
+        {
+          "id": "30L-s14",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "臨床症状",
+          "red": []
+        },
+        {
+          "id": "30L-s15",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・初期は無症状 → 徐々に進行",
+          "red": []
+        },
+        {
+          "id": "30L-s16",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・咳、呼吸困難、（{{b:30L-q04.1}}）、失神",
+          "red": [
+            "・咳"
+          ]
+        },
+        {
+          "id": "30L-s17",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・食欲不振、体重減少、腹部膨満（右心不全）",
+          "red": []
+        },
+        {
+          "id": "30L-s18",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・聴診：不整脈（心房細動や心室性期外収縮）、\n心雑音は必ずしも目立たない",
+          "red": []
+        },
+        {
+          "id": "30L-s19",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "診断",
+          "red": []
+        },
+        {
+          "id": "30L-s20",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・胸部X線：心拡大（特に左心室・左心房）、肺うっ血像",
+          "red": []
+        },
+        {
+          "id": "30L-s21",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心エコー：心室拡張、収縮力低下（駆出率低下）",
+          "red": []
+        },
+        {
+          "id": "30L-s22",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心電図：不整脈（心房細動、心室性不整脈）",
+          "red": []
+        },
+        {
+          "id": "30L-s23",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・血液検査：BNPやトロポニン上昇することもある",
+          "red": []
+        },
+        {
+          "id": "30L-s24",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "治療",
+          "red": []
+        },
+        {
+          "id": "30L-s25",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "内科治療",
+          "red": []
+        },
+        {
+          "id": "30L-s26",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・ピモベンダン（強心＋血管拡張）",
+          "red": []
+        },
+        {
+          "id": "30L-s27",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・ACE阻害薬（後負荷軽減）",
+          "red": []
+        },
+        {
+          "id": "30L-s28",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・利尿薬（肺水腫・胸水の管理）",
+          "red": []
+        },
+        {
+          "id": "30L-s29",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・抗不整脈薬（心房細動や心室性不整脈に応じて）",
+          "red": []
+        },
+        {
+          "id": "30L-s30",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "栄養管理",
+          "red": []
+        },
+        {
+          "id": "30L-s31",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫：タウリン補給（欠乏が原因の場合）",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "30L-q01",
+          "sent": "30L-s04",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "タウリン欠乏",
+              "also": [
+                "タウリンけつぼう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30L-q02",
+          "sent": "30L-s06",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "特発性",
+              "also": [
+                "とくはつせい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30L-q03",
+          "sent": "30L-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "うっ滞",
+              "also": [
+                "うったい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30L-q04",
+          "sent": "30L-s16",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "運動不耐性",
+              "also": [
+                "うんどうふたいせい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "手書きの「運」「動」の字形が崩れているが、続く「不耐性」と 28 ページ右の表の「運動不耐性」から運動不耐性と読んだ"
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "30R-s01",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "予後",
+          "red": []
+        },
+        {
+          "id": "30R-s02",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・一般的に{{b:30R-q01.1}}\n（診断後の生存期間は数か月〜1年程度）",
+          "red": [
+            "予後不良"
+          ]
+        },
+        {
+          "id": "30R-s03",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・ドーベルマンなどは急性の心臓突然死も多い",
+          "red": []
+        },
+        {
+          "id": "30R-s04",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "ポイント",
+          "red": []
+        },
+        {
+          "id": "30R-s05",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬では大型犬に多い（小型犬は僧帽弁閉鎖不全症、大型犬はDCM）",
+          "red": [
+            "大型犬に多い"
+          ]
+        },
+        {
+          "id": "30R-s06",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・収縮不全型 → 心拡大 → 心不全",
+          "red": []
+        },
+        {
+          "id": "30R-s07",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・聴診よりも心エコーや心電図で診断",
+          "red": []
+        },
+        {
+          "id": "30R-s08",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・治療は内科管理が中心、{{b:30R-q03.1}}は困難",
+          "red": [
+            "根治は困難"
+          ]
+        },
+        {
+          "id": "30R-s09",
+          "head": "肥大型心筋症",
+          "src": "print",
+          "ink": "black",
+          "text": "肥大型心筋症",
+          "red": []
+        },
+        {
+          "id": "30R-s10",
+          "head": "肥大型心筋症",
+          "src": "print",
+          "ink": "red",
+          "text": "・（{{b:30R-q04.1}}）心筋疾患",
+          "red": []
+        },
+        {
+          "id": "30R-s11",
+          "head": "肥大型心筋症",
+          "src": "print",
+          "ink": "black",
+          "text": "・主に左心室心筋（特に心室中隔や自由壁）が分厚くなる",
+          "red": []
+        },
+        {
+          "id": "30R-s12",
+          "head": "肥大型心筋症",
+          "src": "print",
+          "ink": "black",
+          "text": "・心腔が狭くなり、拡張障害が生じる → {{b:30R-q05.1}}に血液を\nうまく取り込めない",
+          "red": [
+            "拡張期に血液をうまく取り込めない"
+          ]
+        },
+        {
+          "id": "30R-s13",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "好発",
+          "red": []
+        },
+        {
+          "id": "30R-s14",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫に多い（最も多い心疾患）",
+          "red": []
+        },
+        {
+          "id": "30R-s15",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・メインクーン、（{{b:30R-q06.1}}）、ペルシャ、ノルウェージャン、（{{b:30R-q06.2}}）など\nは遺伝性素因あり",
+          "red": [
+            "メインクーン",
+            "ペルシャ",
+            "ノルウェージャン"
+          ]
+        },
+        {
+          "id": "30R-s16",
+          "head": "好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬ではまれ（心筋症といえば犬はDCM、猫はHCMと覚えやすい）",
+          "red": []
+        },
+        {
+          "id": "30R-s17",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "原因",
+          "red": []
+        },
+        {
+          "id": "30R-s18",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・多くは（{{b:30R-q07.1}}・{{b:30R-q07.2}}）",
+          "red": []
+        },
+        {
+          "id": "30R-s19",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫では特定遺伝子変異（メインクーン・ラグドールで報告）",
+          "red": []
+        },
+        {
+          "id": "30R-s20",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・二次性：甲状腺機能亢進症、高血圧などによる二次的心筋肥大",
+          "red": []
+        },
+        {
+          "id": "30R-s21",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "病態生理",
+          "red": []
+        },
+        {
+          "id": "30R-s22",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "red",
+          "text": "・（{{b:30R-q08.1}}）",
+          "red": []
+        },
+        {
+          "id": "30R-s23",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "心筋が硬くなり拡張期に血液を受け入れにくい\n（拡張障害性心不全）",
+          "red": []
+        },
+        {
+          "id": "30R-s24",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心房が拡大 → （{{b:30R-q09.1}}）形成リスク上昇\n（動脈塞栓症の原因に）",
+          "red": [
+            "形成リスク上昇",
+            "（動脈塞栓症の原因に）"
+          ]
+        },
+        {
+          "id": "30R-s25",
+          "head": "病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・拍出率は正常〜高値のことも多い（DCMと逆）",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "30R-q01",
+          "sent": "30R-s02",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "予後不良",
+              "also": [
+                "よごふりょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q03",
+          "sent": "30R-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "根治",
+              "also": [
+                "こんち"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q04",
+          "sent": "30R-s10",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "心筋が異常に肥厚する",
+              "also": [
+                "しんきんがいじょうにひこうする"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "手書きの「筋」が「節」に近い形だが、文脈と次の文の「心筋」から「筋」と読んだ"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q05",
+          "sent": "30R-s12",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "拡張期",
+              "also": [
+                "かくちょうき"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q06",
+          "sent": "30R-s15",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ラグドール",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "アメリカンショートヘア",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q07",
+          "sent": "30R-s18",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": "（1 つの括弧に区切って書かれた語を、語ごとの空欄・順不同にした）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "特発性",
+              "also": [
+                "とくはつせい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "手書きの「遺」のしんにょうが崩れて「遣」に近いが、「遺伝性」と読んだ。括弧 1 つに 2 語が書かれているので 1 つの空欄にした"
+            },
+            {
+              "k": 2,
+              "answer": "遺伝性",
+              "also": [
+                "いでんせい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q08",
+          "sent": "30R-s22",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "左心室の壁が厚くなり、心室腔が狭くなる",
+              "also": [
+                "さしんしつのかべがあつくなり、しんしつくうがせまくなる"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "手書きの「狭」の偏が扌（「挟」）に近い形だが、意味から「狭」と読んだ"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "30R-q09",
+          "sent": "30R-s24",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "血栓",
+              "also": [
+                "けっせん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "30R-s05",
+          "text": "1分間で20〜25正常",
+          "why": "スライド右上の赤ペンの書き込み（下線つき）。スライドの内容と別のメモ（呼吸数・心拍数の数え方か）で問にしない"
+        },
+        {
+          "near": "30R-s05",
+          "text": "↑+10",
+          "why": "「20〜25」の下から上向きの矢印と「+10」（1 字目は「4」にも見え「40」の読みもある。600dpi で拡大しても決まらない）。同じメモの一部"
+        },
+        {
+          "near": "30R-s05",
+          "text": "60秒",
+          "why": "スライド右側の赤ペンの書き込み。同じメモの一部"
+        },
+        {
+          "near": "30R-s05",
+          "text": "10秒×6",
+          "why": "「60秒」の下の赤ペンの書き込み。数え方のメモで問にしない"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}

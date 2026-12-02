@@ -1,0 +1,915 @@
+{
+  "page": 28,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "28L-s01",
+          "head": "猫の肥大型心筋症（HCM）",
+          "src": "print",
+          "ink": "black",
+          "text": "猫の肥大型心筋症（HCM）",
+          "red": []
+        },
+        {
+          "id": "28L-s02",
+          "head": "猫の肥大型心筋症（HCM）",
+          "src": "print",
+          "ink": "black",
+          "text": "・タウリン不足が原因ではない場合が多いが、補給は安全で推奨される",
+          "red": []
+        },
+        {
+          "id": "28L-s03",
+          "head": "猫の肥大型心筋症（HCM）",
+          "src": "print",
+          "ink": "black",
+          "text": "・高タンパク・適正カロリー維持",
+          "red": []
+        },
+        {
+          "id": "28L-s04",
+          "head": "猫の肥大型心筋症（HCM）",
+          "src": "print",
+          "ink": "black",
+          "text": "・食欲低下への対応（嗜好性の高い食事）",
+          "red": []
+        },
+        {
+          "id": "28L-s05",
+          "head": "僧帽弁閉鎖不全症",
+          "src": "print",
+          "ink": "black",
+          "text": "僧帽弁閉鎖不全症",
+          "red": []
+        },
+        {
+          "id": "28L-s06",
+          "head": "僧帽弁閉鎖不全症",
+          "src": "print",
+          "ink": "black",
+          "text": "・僧帽弁：{{b:28L-q01.1}}と{{b:28L-q01.2}}の間にある弁",
+          "red": [
+            "左心房と左心室の間"
+          ]
+        },
+        {
+          "id": "28L-s07",
+          "head": "僧帽弁閉鎖不全症",
+          "src": "print",
+          "ink": "black",
+          "text": "・役割：左心室の収縮時に血液が逆流しないようにする",
+          "red": []
+        },
+        {
+          "id": "28L-s08",
+          "head": "僧帽弁閉鎖不全症",
+          "src": "print",
+          "ink": "black",
+          "text": "・疾患：僧帽弁が変性して閉じなくなり、{{b:28L-q02.1}}へ血液が{{b:28L-q02.2}}する",
+          "red": [
+            "左心房へ血液が逆流する"
+          ]
+        },
+        {
+          "id": "28L-s09",
+          "head": "2. 好発",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 好発",
+          "red": []
+        },
+        {
+          "id": "28L-s10",
+          "head": "2. 好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・犬に多い（特に小型犬・中高齢犬）",
+          "red": []
+        },
+        {
+          "id": "28L-s11",
+          "head": "2. 好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・例：（{{b:28L-q03.1}}）、プードル、（{{b:28L-q03.2}}）、\nマルチーズなど",
+          "red": []
+        },
+        {
+          "id": "28L-s12",
+          "head": "2. 好発",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫では比較的まれで、心筋症の方が多い",
+          "red": []
+        },
+        {
+          "id": "28L-s13",
+          "head": "3. 原因",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 原因",
+          "red": []
+        },
+        {
+          "id": "28L-s14",
+          "head": "3. 原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・僧帽弁粘液腫様変性（MMVD）：最も多い原因",
+          "red": []
+        },
+        {
+          "id": "28L-s15",
+          "head": "3. 原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・弁が分厚く変形 → {{b:28L-q04.1}}",
+          "red": [
+            "完全に閉じなくなる"
+          ]
+        },
+        {
+          "id": "28L-s16",
+          "head": "3. 原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・腱索断裂によっても悪化",
+          "red": []
+        },
+        {
+          "id": "28L-s17",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "4. 病態生理",
+          "red": []
+        },
+        {
+          "id": "28L-s18",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心室収縮期に血液が左心房へ逆流",
+          "red": []
+        },
+        {
+          "id": "28L-s19",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心房・肺静脈にうっ血 → （{{b:28L-q05.1}}）の原因",
+          "red": []
+        },
+        {
+          "id": "28L-s20",
+          "head": "4. 病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心室の容量負荷 → 心拡大 → 心不全へ",
+          "red": []
+        },
+        {
+          "id": "28L-s21",
+          "head": "5. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "5. 臨床症状",
+          "red": []
+        },
+        {
+          "id": "28L-s22",
+          "head": "5. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・無症状期 → 徐々に進行",
+          "red": []
+        },
+        {
+          "id": "28L-s23",
+          "head": "5. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・軽度：{{b:28L-q06.1}}（特に夜間や運動後）、呼吸促迫",
+          "red": [
+            "咳"
+          ]
+        },
+        {
+          "id": "28L-s24",
+          "head": "5. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・進行：呼吸困難、チアノーゼ、失神、運動不耐性",
+          "red": []
+        },
+        {
+          "id": "28L-s25",
+          "head": "5. 臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・聴診：左心尖部での収縮期雑音が典型",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "28L-q01",
+          "sent": "28L-s06",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "左心房",
+              "also": [
+                "さしんぼう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "左心室",
+              "also": [
+                "さしんしつ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28L-q02",
+          "sent": "28L-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "左心房",
+              "also": [
+                "さしんぼう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "逆流",
+              "also": [
+                "ぎゃくりゅう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28L-q03",
+          "sent": "28L-s11",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "キャバリア",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "チワワ",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28L-q04",
+          "sent": "28L-s15",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "完全に閉じなくなる",
+              "also": [
+                "かんぜんにとじなくなる"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28L-q05",
+          "sent": "28L-s19",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "肺水腫",
+              "also": [
+                "はいすいしゅ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28L-q06",
+          "sent": "28L-s23",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "咳",
+              "also": [
+                "せき"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "28L-s11",
+          "text": "心臓注意",
+          "why": "赤ペンの余白の書き込み（犬種の列の左から矢印）。メモで問にしない。字は「心臓注意」と読んだが、最後の字は「意」か崩れていて確かでない"
+        }
+      ],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "28R-s01",
+          "head": "疾患　心筋/弁の変化　心室・心房の特徴　血流の特徴",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患　心筋/弁の変化　心室・心房の特徴　血流の特徴",
+          "red": []
+        },
+        {
+          "id": "28R-s02",
+          "head": "疾患　心筋/弁の変化　心室・心房の特徴　血流の特徴",
+          "src": "print",
+          "ink": "black",
+          "text": "MR\n心筋/弁の変化：{{b:28R-q01.1}}（粘液腫様変性）\n心室・心房の特徴：左心房拡大\n血流の特徴：左心室 → 左心房へ逆流",
+          "red": [
+            "弁の変性"
+          ]
+        },
+        {
+          "id": "28R-s03",
+          "head": "疾患　心筋/弁の変化　心室・心房の特徴　血流の特徴",
+          "src": "print",
+          "ink": "black",
+          "text": "DCM\n心筋/弁の変化：心筋薄化・拡張\n心室・心房の特徴：左右心室拡張、左心房拡大\n血流の特徴：収縮力低下 → 拍出不全",
+          "red": []
+        },
+        {
+          "id": "28R-s04",
+          "head": "疾患　心筋/弁の変化　心室・心房の特徴　血流の特徴",
+          "src": "print",
+          "ink": "black",
+          "text": "HCM\n心筋/弁の変化：{{b:28R-q02.1}}\n心室・心房の特徴：左心室腔狭小、左心房拡大\n血流の特徴：拡張障害 → 血流取り込み不良",
+          "red": [
+            "心筋肥厚"
+          ]
+        },
+        {
+          "id": "28R-s05",
+          "head": "疾患　初期症状　進行症状　特徴的症状",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患　初期症状　進行症状　特徴的症状",
+          "red": []
+        },
+        {
+          "id": "28R-s06",
+          "head": "疾患　初期症状　進行症状　特徴的症状",
+          "src": "print",
+          "ink": "black",
+          "text": "MR\n初期症状：{{b:28R-q03.1}}、{{b:28R-q03.2}}\n進行症状：呼吸困難、{{b:28R-q03.3}}\n特徴的症状：左心尖部収縮期雑音",
+          "red": [
+            "咳、運動不耐性",
+            "肺水腫"
+          ]
+        },
+        {
+          "id": "28R-s07",
+          "head": "疾患　初期症状　進行症状　特徴的症状",
+          "src": "print",
+          "ink": "black",
+          "text": "DCM\n初期症状：無症状〜運動不耐性\n進行症状：呼吸困難、失神、右心不全\n特徴的症状：心不全＋不整脈",
+          "red": []
+        },
+        {
+          "id": "28R-s08",
+          "head": "疾患　初期症状　進行症状　特徴的症状",
+          "src": "print",
+          "ink": "black",
+          "text": "HCM\n初期症状：{{b:28R-q04.1}}\n進行症状：呼吸困難、嗜眠\n特徴的症状：動脈塞栓症（後肢麻痺）",
+          "red": [
+            "無症状"
+          ]
+        },
+        {
+          "id": "28R-s09",
+          "head": "疾患　聴診　画像診断　補助検査",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患　聴診　画像診断　補助検査",
+          "red": []
+        },
+        {
+          "id": "28R-s10",
+          "head": "疾患　聴診　画像診断　補助検査",
+          "src": "print",
+          "ink": "black",
+          "text": "MR\n聴診：収縮期雑音\n画像診断：心エコーで{{b:28R-q05.1}}、{{b:28R-q05.2}}\n補助検査：BNP、胸部X線",
+          "red": [
+            "心エコーで弁逆流、心拡大"
+          ]
+        },
+        {
+          "id": "28R-s11",
+          "head": "疾患　聴診　画像診断　補助検査",
+          "src": "print",
+          "ink": "black",
+          "text": "DCM\n聴診：不整脈\n画像診断：心エコーで{{b:28R-q06.1}}・{{b:28R-q06.2}}\n補助検査：心電図、BNP",
+          "red": [
+            "心エコーで心拡大・収縮低下"
+          ]
+        },
+        {
+          "id": "28R-s12",
+          "head": "疾患　聴診　画像診断　補助検査",
+          "src": "print",
+          "ink": "black",
+          "text": "HCM\n聴診：ギャロップ音、不整脈\n画像診断：心エコーで{{b:28R-q07.1}}・{{b:28R-q07.2}}\n補助検査：心電図、血栓リスク評価",
+          "red": [
+            "心エコーで心筋肥厚・左心房拡大"
+          ]
+        },
+        {
+          "id": "28R-s13",
+          "head": "疾患　内科治療　特記事項",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患　内科治療　特記事項",
+          "red": []
+        },
+        {
+          "id": "28R-s14",
+          "head": "疾患　内科治療　特記事項",
+          "src": "print",
+          "ink": "black",
+          "text": "MR\n内科治療：ACE阻害薬、利尿薬、ピモベンダン、酸素\n特記事項：弁の根治は外科のみ（稀）",
+          "red": []
+        },
+        {
+          "id": "28R-s15",
+          "head": "疾患　内科治療　特記事項",
+          "src": "print",
+          "ink": "black",
+          "text": "DCM\n内科治療：ピモベンダン、ACE阻害薬、利尿薬、抗不整脈薬\n特記事項：{{b:28R-q08.1}}、{{b:28R-q08.2}}注意",
+          "red": [
+            "予後不良、突然死注意"
+          ]
+        },
+        {
+          "id": "28R-s16",
+          "head": "疾患　内科治療　特記事項",
+          "src": "print",
+          "ink": "black",
+          "text": "HCM\n内科治療：β遮断薬、カルシウム拮抗薬、利尿薬、抗血栓薬\n特記事項：{{b:28R-q09.1}}リスク管理が重要",
+          "red": [
+            "血栓症リスク管理が重要"
+          ]
+        },
+        {
+          "id": "28R-s17",
+          "head": "肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "肺水腫",
+          "red": []
+        },
+        {
+          "id": "28R-s18",
+          "head": "肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "・肺の間質・肺胞に（{{b:28R-q10.1}}）状態",
+          "red": []
+        },
+        {
+          "id": "28R-s19",
+          "head": "肺水腫",
+          "src": "print",
+          "ink": "black",
+          "text": "・肺のガス交換が障害され、呼吸不全の原因となる",
+          "red": []
+        },
+        {
+          "id": "28R-s20",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "原因",
+          "red": []
+        },
+        {
+          "id": "28R-s21",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "肺水腫は大きく {{b:28R-q11.1}} と {{b:28R-q11.2}} に分類されます。",
+          "red": [
+            "心原性",
+            "非心原性"
+          ]
+        },
+        {
+          "id": "28R-s22",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "（1）心原性肺水腫",
+          "red": []
+        },
+        {
+          "id": "28R-s23",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心不全が原因",
+          "red": []
+        },
+        {
+          "id": "28R-s24",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心房圧が上昇 → 肺静脈圧上昇 → 肺毛細血管から液体漏出",
+          "red": []
+        },
+        {
+          "id": "28R-s25",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・主な疾患：",
+          "red": []
+        },
+        {
+          "id": "28R-s26",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・僧帽弁閉鎖不全症（MR）",
+          "red": []
+        },
+        {
+          "id": "28R-s27",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・拡張型心筋症（DCM）",
+          "red": []
+        },
+        {
+          "id": "28R-s28",
+          "head": "原因",
+          "src": "print",
+          "ink": "black",
+          "text": "・高血圧や弁膜症による左心負荷",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "28R-q01",
+          "sent": "28R-s02",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "弁の変性",
+              "also": [
+                "べんのへんせい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q02",
+          "sent": "28R-s04",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "心筋肥厚",
+              "also": [
+                "しんきんひこう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q03",
+          "sent": "28R-s06",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "咳",
+              "also": [
+                "せき"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "運動不耐性",
+              "also": [
+                "うんどうふたいせい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "肺水腫",
+              "also": [
+                "はいすいしゅ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q04",
+          "sent": "28R-s08",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "無症状",
+              "also": [
+                "むしょうじょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q05",
+          "sent": "28R-s10",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "弁逆流",
+              "also": [
+                "べんぎゃくりゅう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "心拡大",
+              "also": [
+                "しんかくだい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q06",
+          "sent": "28R-s11",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "心拡大",
+              "also": [
+                "しんかくだい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "収縮低下",
+              "also": [
+                "しゅうしゅくていか"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q07",
+          "sent": "28R-s12",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "心筋肥厚",
+              "also": [
+                "しんきんひこう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "左心房拡大",
+              "also": [
+                "さしんぼうかくだい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q08",
+          "sent": "28R-s15",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "予後不良",
+              "also": [
+                "よごふりょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "突然死",
+              "also": [
+                "とつぜんし"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q09",
+          "sent": "28R-s16",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）。「血栓症」「管理」の字に灰色のかすれが重なるが、赤字の印刷として「血栓症リスク管理が重要」と読んだ",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "血栓症",
+              "also": [
+                "けっせんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q10",
+          "sent": "28R-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "過剰な液体が貯留した",
+              "also": [
+                "かじょうなえきたいがちょりゅうした"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "28R-q11",
+          "sent": "28R-s21",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "心原性",
+              "also": [
+                "しんげんせい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "非心原性",
+              "also": [
+                "ひしんげんせい"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}

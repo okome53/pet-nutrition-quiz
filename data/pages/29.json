@@ -1,0 +1,794 @@
+{
+  "page": 29,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "29L-s01",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "臨床症状",
+          "red": []
+        },
+        {
+          "id": "29L-s02",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "red",
+          "text": "・（{{b:29L-q01.1}}）のことも多い",
+          "red": []
+        },
+        {
+          "id": "29L-s03",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・労作不耐性、呼吸困難、嗜眠",
+          "red": []
+        },
+        {
+          "id": "29L-s04",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:29L-q02.1}}（後肢の急性麻痺、疼痛、後肢冷感）が特徴的",
+          "red": [
+            "動脈塞栓症"
+          ]
+        },
+        {
+          "id": "29L-s05",
+          "head": "臨床症状",
+          "src": "print",
+          "ink": "black",
+          "text": "・聴診：心雑音（流出路狭窄による）、またはギャロップ音",
+          "red": []
+        },
+        {
+          "id": "29L-s06",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "診断",
+          "red": []
+        },
+        {
+          "id": "29L-s07",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・胸部X線：左心房拡大、肺うっ血",
+          "red": []
+        },
+        {
+          "id": "29L-s08",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心エコー：心筋肥厚（左心室壁や中隔）、左心房拡大、流出路狭窄",
+          "red": []
+        },
+        {
+          "id": "29L-s09",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心電図：不整脈（心房細動など）",
+          "red": []
+        },
+        {
+          "id": "29L-s10",
+          "head": "診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・血液検査：NT-proBNP、トロポニンT上昇のことあり",
+          "red": []
+        },
+        {
+          "id": "29L-s11",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "治療",
+          "red": []
+        },
+        {
+          "id": "29L-s12",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "内科治療",
+          "red": []
+        },
+        {
+          "id": "29L-s13",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・β遮断薬（アテノロールなど）：心拍数低下、拡張時間の延長",
+          "red": []
+        },
+        {
+          "id": "29L-s14",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・カルシウム拮抗薬（ジルチアゼム）：拡張能改善",
+          "red": []
+        },
+        {
+          "id": "29L-s15",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・利尿薬：肺水腫の管理（慎重に）",
+          "red": []
+        },
+        {
+          "id": "29L-s16",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・抗血栓薬：血栓塞栓症予防（アスピリン、クロピドグレル）",
+          "red": []
+        },
+        {
+          "id": "29L-s17",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "原因治療",
+          "red": []
+        },
+        {
+          "id": "29L-s18",
+          "head": "治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・甲状腺機能亢進症や高血圧がある場合はそちらを治療",
+          "red": []
+        },
+        {
+          "id": "29L-s19",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "予後",
+          "red": []
+        },
+        {
+          "id": "29L-s20",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・無症状のまま寿命を全うする猫もいる",
+          "red": []
+        },
+        {
+          "id": "29L-s21",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・一方で動脈塞栓症や急性心不全で（{{b:29L-q03.1}}）\nするケースも多い",
+          "red": [
+            "するケースも多い"
+          ]
+        },
+        {
+          "id": "29L-s22",
+          "head": "予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・病型・猫種・合併症により大きく異なる",
+          "red": []
+        },
+        {
+          "id": "29L-s23",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "ポイント",
+          "red": []
+        },
+        {
+          "id": "29L-s24",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・猫に多く、犬はまれ（犬はDCM、猫はHCMと覚える）",
+          "red": [
+            "猫に多く"
+          ]
+        },
+        {
+          "id": "29L-s25",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・心筋が{{b:29L-q05.1}} → 拡張障害",
+          "red": [
+            "心筋が厚くなる"
+          ]
+        },
+        {
+          "id": "29L-s26",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・左心房拡大 → {{b:29L-q06.1}}リスク（{{b:29L-q06.2}}）",
+          "red": [
+            "血栓リスク（動脈塞栓症）"
+          ]
+        },
+        {
+          "id": "29L-s27",
+          "head": "ポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・治療はβ遮断薬・カルシウム拮抗薬＋抗血栓薬が中心",
+          "red": []
+        },
+        {
+          "id": "29L-s28",
+          "head": "犬と猫の主要心疾患：比較まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "犬と猫の主要心疾患：比較まとめ",
+          "red": []
+        },
+        {
+          "id": "29L-s29",
+          "head": "犬と猫の主要心疾患：比較まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患　好発動物　主な犬種/猫種　年齢傾向",
+          "red": []
+        },
+        {
+          "id": "29L-s30",
+          "head": "犬と猫の主要心疾患：比較まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "MR\n好発動物：犬中心（{{b:29L-q07.1}}）\n主な犬種/猫種：{{b:29L-q07.2}}、プードル、{{b:29L-q07.3}}、マルチーズ\n年齢傾向：中高齢",
+          "red": [
+            "犬",
+            "小型犬",
+            "キャバリア",
+            "チワワ"
+          ]
+        },
+        {
+          "id": "29L-s31",
+          "head": "犬と猫の主要心疾患：比較まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "DCM\n好発動物：犬中心（{{b:29L-q08.1}}）\n主な犬種/猫種：ドーベルマン、グレートデーン、ボクサー\n年齢傾向：中高齢",
+          "red": [
+            "犬",
+            "大型犬"
+          ]
+        },
+        {
+          "id": "29L-s32",
+          "head": "犬と猫の主要心疾患：比較まとめ",
+          "src": "print",
+          "ink": "black",
+          "text": "HCM\n好発動物：猫中心\n主な犬種/猫種：{{b:29L-q09.1}}、{{b:29L-q09.2}}\n年齢傾向：若年〜成猫",
+          "red": [
+            "猫",
+            "メインクーン",
+            "ラグドール"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "29L-q01",
+          "sent": "29L-s02",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "無症状",
+              "also": [
+                "むしょうじょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q02",
+          "sent": "29L-s04",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "動脈塞栓症",
+              "also": [
+                "どうみゃくそくせんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q03",
+          "sent": "29L-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "突然死",
+              "also": [
+                "とつぜんし"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q05",
+          "sent": "29L-s25",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "厚くなる",
+              "also": [
+                "あつくなる"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q06",
+          "sent": "29L-s26",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "血栓",
+              "also": [
+                "けっせん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "動脈塞栓症",
+              "also": [
+                "どうみゃくそくせんしょう"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q07",
+          "sent": "29L-s30",
+          "groups": [
+            [
+              2,
+              3
+            ]
+          ],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）。赤字は 4 つ（犬・小型犬・キャバリア・チワワ）あり、1 文 3 つまでなので「犬」は空欄にしなかった",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "小型犬",
+              "also": [
+                "こがたけん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "キャバリア",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "チワワ",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q08",
+          "sent": "29L-s31",
+          "groups": [],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）。「グレートデーン」は表では中黒なしで印刷（30 ページ左の好発は「グレート・デーン」）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "大型犬",
+              "also": [
+                "おおがたけん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29L-q09",
+          "sent": "29L-s32",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": "表の形はセルごとに改行し「列名：中身」として写した（SCHEMA に表の決まりが無いため。列名は資料の見出し行の語）（評価で、答えが見出しか同じ文に見えているため空欄から外した）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "メインクーン",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "ラグドール",
+              "also": [],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "29L-s24",
+          "text": "猫に多く",
+          "why": "空欄にすると答え（猫）が同じ文の「猫はHCMと覚える」に見えている"
+        }
+      ],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "29R-s01",
+          "head": "6. 診断",
+          "src": "print",
+          "ink": "black",
+          "text": "6. 診断",
+          "red": []
+        },
+        {
+          "id": "29R-s02",
+          "head": "6. 診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・身体検査：聴診で{{b:29R-q01.1}}",
+          "red": [
+            "聴診で雑音"
+          ]
+        },
+        {
+          "id": "29R-s03",
+          "head": "6. 診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・胸部X線：心拡大（特に左心房拡大）、肺水腫像",
+          "red": []
+        },
+        {
+          "id": "29R-s04",
+          "head": "6. 診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・心エコー：僧帽弁の変性、逆流ジェットの確認",
+          "red": []
+        },
+        {
+          "id": "29R-s05",
+          "head": "6. 診断",
+          "src": "print",
+          "ink": "black",
+          "text": "・血液検査：NT-proBNP（心負荷のマーカー）",
+          "red": []
+        },
+        {
+          "id": "29R-s06",
+          "head": "7. 治療",
+          "src": "print",
+          "ink": "black",
+          "text": "7. 治療",
+          "red": []
+        },
+        {
+          "id": "29R-s07",
+          "head": "7. 治療",
+          "src": "print",
+          "ink": "black",
+          "text": "内科治療（対症療法）",
+          "red": []
+        },
+        {
+          "id": "29R-s08",
+          "head": "7. 治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・ACE阻害薬：エナラプリル、ベナゼプリル（後負荷軽減）",
+          "red": []
+        },
+        {
+          "id": "29R-s09",
+          "head": "7. 治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・利尿薬：フロセミド（肺水腫対策）",
+          "red": []
+        },
+        {
+          "id": "29R-s10",
+          "head": "7. 治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・強心薬：ピモベンダン（収縮力増強＋拡張改善）",
+          "red": []
+        },
+        {
+          "id": "29R-s11",
+          "head": "7. 治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・酸素吸入：急性肺水腫時",
+          "red": []
+        },
+        {
+          "id": "29R-s12",
+          "head": "外科治療",
+          "src": "print",
+          "ink": "black",
+          "text": "外科治療",
+          "red": []
+        },
+        {
+          "id": "29R-s13",
+          "head": "外科治療",
+          "src": "print",
+          "ink": "black",
+          "text": "・弁置換術や弁形成術\n（犬では一部施設のみで実施可能、一般的ではない）",
+          "red": []
+        },
+        {
+          "id": "29R-s14",
+          "head": "8. 予後",
+          "src": "print",
+          "ink": "black",
+          "text": "8. 予後",
+          "red": []
+        },
+        {
+          "id": "29R-s15",
+          "head": "8. 予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・無症状期は長いこともある（数年）",
+          "red": []
+        },
+        {
+          "id": "29R-s16",
+          "head": "8. 予後",
+          "src": "print",
+          "ink": "black",
+          "text": "・心不全症状が出ると予後は{{b:29R-q02.1}}（平均1〜2年程度）",
+          "red": [
+            "予後は短縮"
+          ]
+        },
+        {
+          "id": "29R-s17",
+          "head": "理解のポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "理解のポイント",
+          "red": []
+        },
+        {
+          "id": "29R-s18",
+          "head": "理解のポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:29R-q03.1}}に多く、猫ではまれ",
+          "red": [
+            "犬に多く"
+          ]
+        },
+        {
+          "id": "29R-s19",
+          "head": "理解のポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・僧帽弁が変性 → 血液が逆流 → 左心系のうっ血",
+          "red": []
+        },
+        {
+          "id": "29R-s20",
+          "head": "理解のポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・聴診で雑音 → エコーで確定",
+          "red": []
+        },
+        {
+          "id": "29R-s21",
+          "head": "理解のポイント",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:29R-q04.1}}が中心（ACE阻害薬・利尿薬・ピモベンダン）",
+          "red": [
+            "内科管理が中心"
+          ]
+        },
+        {
+          "id": "29R-s22",
+          "head": "拡張型心筋症",
+          "src": "print",
+          "ink": "black",
+          "text": "拡張型心筋症",
+          "red": []
+        },
+        {
+          "id": "29R-s23",
+          "head": "拡張型心筋症",
+          "src": "print",
+          "ink": "red",
+          "text": "・心筋の{{b:29R-q05.1}}が低下し、心室が拡張する進行性の心筋疾患",
+          "red": []
+        },
+        {
+          "id": "29R-s24",
+          "head": "拡張型心筋症",
+          "src": "print",
+          "ink": "black",
+          "text": "・心筋が薄く・弱くなり → 拡張 → 拍出不全 → 心不全につながる",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "29R-q01",
+          "sent": "29R-s02",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "雑音",
+              "also": [
+                "ざつおん"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29R-q02",
+          "sent": "29R-s16",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "短縮",
+              "also": [
+                "たんしゅく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29R-q03",
+          "sent": "29R-s18",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "犬",
+              "also": [
+                "いぬ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29R-q04",
+          "sent": "29R-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "内科管理",
+              "also": [
+                "ないかかんり"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "29R-q05",
+          "sent": "29R-s23",
+          "groups": [],
+          "unsure": "（評価で、答えが見出しか同じ文に見えているため空欄から外した）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "収縮力",
+              "also": [
+                "しゅうしゅくりょく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}

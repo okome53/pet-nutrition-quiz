@@ -1,0 +1,703 @@
+{
+ "page": 25,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "25L-s01",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "治療",
+     "red": []
+    },
+    {
+     "id": "25L-s02",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "緊急管理",
+     "red": []
+    },
+    {
+     "id": "25L-s03",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・鎮痛：オピオイド（ブプレノルフィン、モルヒネ）",
+     "red": []
+    },
+    {
+     "id": "25L-s04",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・酸素投与：呼吸状態に応じて",
+     "red": []
+    },
+    {
+     "id": "25L-s05",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・抗血小板薬：アスピリン、クロピドグレル",
+     "red": []
+    },
+    {
+     "id": "25L-s06",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・{{b:25L-q01.1}}：ヘパリン（使用施設限定）",
+     "red": [
+      "抗凝固薬"
+     ]
+    },
+    {
+     "id": "25L-s07",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・支持療法：輸液、心不全管理",
+     "red": []
+    },
+    {
+     "id": "25L-s08",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "長期管理",
+     "red": []
+    },
+    {
+     "id": "25L-s09",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・原因心疾患（HCMなど）の治療",
+     "red": []
+    },
+    {
+     "id": "25L-s10",
+     "head": "治療",
+     "src": "print",
+     "ink": "red",
+     "text": "・再発予防として{{b:25L-q02.1}}・{{b:25L-q02.2}}継続",
+     "red": []
+    },
+    {
+     "id": "25L-s11",
+     "head": "治療",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫の場合、{{b:25L-q03.1}}では{{b:25L-q03.2}}が多い",
+     "red": [
+      "重度麻痺では予後不良が多い"
+     ]
+    },
+    {
+     "id": "25L-s12",
+     "head": "予後",
+     "src": "print",
+     "ink": "black",
+     "text": "予後",
+     "red": []
+    },
+    {
+     "id": "25L-s13",
+     "head": "予後",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫では発症後の生存率は低く、{{b:25L-q04.1}}で{{b:25L-q04.2}}または安楽死になることが多い",
+     "red": [
+      "数日〜数週間で死亡"
+     ]
+    },
+    {
+     "id": "25L-s14",
+     "head": "予後",
+     "src": "print",
+     "ink": "black",
+     "text": "・犬では原因疾患の管理により長期生存も可能",
+     "red": []
+    },
+    {
+     "id": "25L-s15",
+     "head": "ポイント",
+     "src": "print",
+     "ink": "black",
+     "text": "ポイント",
+     "red": []
+    },
+    {
+     "id": "25L-s16",
+     "head": "ポイント",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫でHCM → 左心房拡大 → 血栓形成 → 後肢麻痺 が典型パターン",
+     "red": []
+    },
+    {
+     "id": "25L-s17",
+     "head": "ポイント",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:25L-q05.1}}）・後肢麻痺・疼痛・{{b:25L-q05.2}} が特徴",
+     "red": [
+      "後肢麻痺・疼痛・脈拍消失"
+     ]
+    },
+    {
+     "id": "25L-s18",
+     "head": "ポイント",
+     "src": "print",
+     "ink": "black",
+     "text": "・緊急処置＋心疾患管理＋抗血小板薬 が治療の基本",
+     "red": []
+    },
+    {
+     "id": "25L-s19",
+     "head": "ポイント",
+     "src": "print",
+     "ink": "black",
+     "text": "・犬では稀だが心疾患や高凝固状態で注意",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "25L-q01",
+     "sent": "25L-s06",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "抗凝固薬",
+       "also": [
+        "こうぎょうこやく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25L-q02",
+     "sent": "25L-s10",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "抗血小板薬",
+       "also": [
+        "こうけっしょうばんやく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "抗凝固薬",
+       "also": [
+        "こうぎょうこやく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25L-q03",
+     "sent": "25L-s11",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "重度麻痺",
+       "also": [
+        "じゅうどまひ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "予後不良",
+       "also": [
+        "よごふりょう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25L-q04",
+     "sent": "25L-s13",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "数日〜数週間",
+       "also": [
+        "すうじつ〜すうしゅうかん"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "死亡",
+       "also": [
+        "しぼう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25L-q05",
+     "sent": "25L-s17",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "突然発症",
+       "also": [
+        "とつぜんはっしょう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "脈拍消失",
+       "also": [
+        "みゃくはくしょうしつ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  },
+  "R": {
+   "sents": [
+    {
+     "id": "25R-s01",
+     "head": "疾患別栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "疾患別栄養管理\n肥満",
+     "red": []
+    },
+    {
+     "id": "25R-s02",
+     "head": "肥満",
+     "src": "print",
+     "ink": "black",
+     "text": "肥満",
+     "red": []
+    },
+    {
+     "id": "25R-s03",
+     "head": "肥満",
+     "src": "print",
+     "ink": "black",
+     "text": "1. 定義",
+     "red": []
+    },
+    {
+     "id": "25R-s04",
+     "head": "肥満",
+     "src": "print",
+     "ink": "black",
+     "text": "・体脂肪が適正より{{b:25R-q01.1}}に{{b:25R-q01.2}}した状態",
+     "red": [
+      "適正より過剰に蓄積"
+     ]
+    },
+    {
+     "id": "25R-s05",
+     "head": "肥満",
+     "src": "print",
+     "ink": "black",
+     "text": "・犬では体重の（{{b:25R-q02.1}}）%以上超過、猫では（{{b:25R-q02.2}}）%以上超過を目安に肥満とされる",
+     "red": [
+      "%以上",
+      "%以上"
+     ]
+    },
+    {
+     "id": "25R-s06",
+     "head": "肥満",
+     "src": "print",
+     "ink": "black",
+     "text": "・体格指数や体型スコア（BCS, Body Condition Score）で評価",
+     "red": []
+    },
+    {
+     "id": "25R-s07",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "2. 原因",
+     "red": []
+    },
+    {
+     "id": "25R-s08",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "（1） 食事・運動",
+     "red": []
+    },
+    {
+     "id": "25R-s09",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "・高カロリー食の過剰摂取",
+     "red": []
+    },
+    {
+     "id": "25R-s10",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "・運動不足・室内飼育",
+     "red": []
+    },
+    {
+     "id": "25R-s11",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "red",
+     "text": "・{{b:25R-q03.1}}の与えすぎ",
+     "red": []
+    },
+    {
+     "id": "25R-s12",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "（2） 内分泌疾患",
+     "red": []
+    },
+    {
+     "id": "25R-s13",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "・甲状腺機能低下症（犬）",
+     "red": []
+    },
+    {
+     "id": "25R-s14",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "・クッシング症候群（犬）",
+     "red": []
+    },
+    {
+     "id": "25R-s15",
+     "head": "2. 原因",
+     "src": "print",
+     "ink": "black",
+     "text": "・性ホルモン異常（去勢後の犬猫）",
+     "red": []
+    },
+    {
+     "id": "25R-s16",
+     "head": "（3） 遺伝・品種要因",
+     "src": "print",
+     "ink": "black",
+     "text": "（3） 遺伝・品種要因",
+     "red": []
+    },
+    {
+     "id": "25R-s17",
+     "head": "（3） 遺伝・品種要因",
+     "src": "print",
+     "ink": "black",
+     "text": "・ゴールデン・ラブラドール・ビーグル・シーズーなど",
+     "red": []
+    },
+    {
+     "id": "25R-s18",
+     "head": "（3） 遺伝・品種要因",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫では室内飼い・アメリカンショートヘア・ブリティッシュショートヘアなど",
+     "red": []
+    },
+    {
+     "id": "25R-s19",
+     "head": "（3） 遺伝・品種要因",
+     "src": "print",
+     "ink": "black",
+     "text": "（4） 年齢",
+     "red": []
+    },
+    {
+     "id": "25R-s20",
+     "head": "（3） 遺伝・品種要因",
+     "src": "print",
+     "ink": "black",
+     "text": "・高齢になるほど基礎代謝が低下",
+     "red": []
+    },
+    {
+     "id": "25R-s21",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "3. 臨床症状・影響",
+     "red": []
+    },
+    {
+     "id": "25R-s22",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "・外見：腹部垂下、腰部のくびれ消失",
+     "red": []
+    },
+    {
+     "id": "25R-s23",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "・動きが鈍い、疲れやすい",
+     "red": []
+    },
+    {
+     "id": "25R-s24",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "・呼吸が荒い、運動耐性低下",
+     "red": []
+    },
+    {
+     "id": "25R-s25",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "・皮膚病・膝関節症・椎間板疾患など整形外科リスク増加",
+     "red": []
+    },
+    {
+     "id": "25R-s26",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "・糖尿病、脂肪肝、心血管疾患のリスク増",
+     "red": []
+    },
+    {
+     "id": "25R-s27",
+     "head": "3. 臨床症状・影響",
+     "src": "print",
+     "ink": "black",
+     "text": "・（{{b:25R-q04.1}}）",
+     "red": []
+    },
+    {
+     "id": "25R-s28",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "4. 栄養管理（減量プログラム）",
+     "red": []
+    },
+    {
+     "id": "25R-s29",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "（1） エネルギー制限",
+     "red": []
+    },
+    {
+     "id": "25R-s30",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "・現在の体重に応じた1日必要カロリーを（{{b:25R-q05.1}}）%に設定",
+     "red": [
+      "1日必要カロリーを",
+      "%に設定"
+     ]
+    },
+    {
+     "id": "25R-s31",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "・目標体重に基づく計算も重要",
+     "red": []
+    },
+    {
+     "id": "25R-s32",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "（2） 高タンパク・低脂肪食",
+     "red": []
+    },
+    {
+     "id": "25R-s33",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "・タンパク質：筋肉維持、満腹感",
+     "red": []
+    },
+    {
+     "id": "25R-s34",
+     "head": "4. 栄養管理（減量プログラム）",
+     "src": "print",
+     "ink": "black",
+     "text": "・脂肪：カロリー制限のため控えめ",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "25R-q01",
+     "sent": "25R-s04",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "過剰",
+       "also": [
+        "かじょう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "蓄積",
+       "also": [
+        "ちくせき"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25R-q02",
+     "sent": "25R-s05",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "15〜20",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": "1 字目が斜めの線 1 本で「/5」にも見える。「〜20」と続く範囲なので「15」と読んだ"
+      },
+      {
+       "k": 2,
+       "answer": "20",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25R-q03",
+     "sent": "25R-s11",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "おやつ",
+       "also": [],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25R-q04",
+     "sent": "25R-s27",
+     "groups": [],
+     "unsure": "行頭の「・（ ）」だけがピンクで印刷され、中身は赤の手書き。資料が答えを書かせる所とみて paren にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "麻酔リスク増",
+       "also": [
+        "ますいりすくぞう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "25R-q05",
+     "sent": "25R-s30",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "70〜80",
+       "also": [],
+       "unit": "%",
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  }
+ }
+}

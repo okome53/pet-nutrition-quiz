@@ -1,0 +1,429 @@
+{
+  "page": 15,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "15L-s01",
+          "head": "第7問",
+          "src": "print",
+          "ink": "black",
+          "text": "第7問",
+          "red": []
+        },
+        {
+          "id": "15L-s02",
+          "head": "第7問",
+          "src": "print",
+          "ink": "black",
+          "text": "猫が寝るときによく「丸くなって眠る」理由として最も正しいのは？",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "15L-q01",
+          "sent": "15L-s02",
+          "choices": [
+            {
+              "k": "A",
+              "t": "習慣的なポーズだから"
+            },
+            {
+              "k": "B",
+              "t": "寒さから体温を逃がさないため"
+            },
+            {
+              "k": "C",
+              "t": "体を守るための本能"
+            },
+            {
+              "k": "D",
+              "t": "背骨が硬いから伸びられない"
+            }
+          ],
+          "answer": "B",
+          "unsure": null
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "15L-s02",
+          "text": "（Cのパターンもある）",
+          "why": "丸を付けた B の右に添えた補足。後半が薄く消しかけたように見える。C も正解になりうるという注記で、選択問題の正解は丸の B のままにした"
+        }
+      ],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "15R-s01",
+          "head": "解剖生理学～人と犬猫の比較～",
+          "src": "print",
+          "ink": "black",
+          "text": "解剖生理学\n～人と犬猫の比較～",
+          "red": []
+        },
+        {
+          "id": "15R-s02",
+          "head": "Q1. 嗅覚",
+          "src": "print",
+          "ink": "black",
+          "text": "Q1. 嗅覚",
+          "red": []
+        },
+        {
+          "id": "15R-s03",
+          "head": "Q1. 嗅覚",
+          "src": "print",
+          "ink": "black",
+          "text": "ヒトと犬、嗅覚細胞の数はどちらが多い？",
+          "red": []
+        },
+        {
+          "id": "15R-s04",
+          "head": "Q1. 嗅覚",
+          "src": "hand",
+          "ink": "black",
+          "text": "ヒト→約{{b:15R-q02.1}}個　犬→約{{b:15R-q02.2}}個",
+          "red": []
+        },
+        {
+          "id": "15R-s05",
+          "head": "Q2. 視覚",
+          "src": "print",
+          "ink": "black",
+          "text": "Q2. 視覚",
+          "red": []
+        },
+        {
+          "id": "15R-s06",
+          "head": "Q2. 視覚",
+          "src": "print",
+          "ink": "black",
+          "text": "犬猫の色覚はヒトと同じ三色型である。",
+          "red": []
+        },
+        {
+          "id": "15R-s07",
+          "head": "Q2. 視覚",
+          "src": "hand",
+          "ink": "black",
+          "text": "犬猫は{{b:15R-q04.1}}：{{b:15R-q04.2}}と{{b:15R-q04.3}}○見える\n赤は×見えない",
+          "red": []
+        },
+        {
+          "id": "15R-s08",
+          "head": "Q3. 味覚",
+          "src": "print",
+          "ink": "black",
+          "text": "Q3. 味覚",
+          "red": []
+        },
+        {
+          "id": "15R-s09",
+          "head": "Q3. 味覚",
+          "src": "print",
+          "ink": "black",
+          "text": "「甘味」を感じにくいのはどちら？：{{b:15R-q05.1}}",
+          "red": []
+        },
+        {
+          "id": "15R-s10",
+          "head": "Q3. 味覚",
+          "src": "hand",
+          "ink": "black",
+          "text": "（特に）（{{b:15R-q06.1}}が{{b:15R-q06.2}}）",
+          "red": []
+        },
+        {
+          "id": "15R-s11",
+          "head": "Q4. 消化",
+          "src": "print",
+          "ink": "black",
+          "text": "Q4. 消化",
+          "red": []
+        },
+        {
+          "id": "15R-s12",
+          "head": "Q4. 消化",
+          "src": "print",
+          "ink": "black",
+          "text": "ヒトと犬、唾液にアミラーゼ\n(デンプン分解酵素)が多いのはどちら？",
+          "red": []
+        },
+        {
+          "id": "15R-s13",
+          "head": "Q4. 消化",
+          "src": "hand",
+          "ink": "black",
+          "text": "犬は{{b:15R-q08.1}}\n（{{b:15R-q08.2}}も）",
+          "red": []
+        },
+        {
+          "id": "15R-s14",
+          "head": "Q5. 骨格",
+          "src": "print",
+          "ink": "black",
+          "text": "Q5. 骨格",
+          "red": []
+        },
+        {
+          "id": "15R-s15",
+          "head": "Q5. 骨格",
+          "src": "print",
+          "ink": "black",
+          "text": "犬猫とヒト、鎖骨が発達しているのはどちら？",
+          "red": []
+        },
+        {
+          "id": "15R-s16",
+          "head": "Q5. 骨格",
+          "src": "hand",
+          "ink": "black",
+          "text": "犬猫は{{b:15R-q10.1}}",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "15R-q01",
+          "sent": "15R-s03",
+          "choices": [
+            {
+              "k": "A",
+              "t": "ヒト"
+            },
+            {
+              "k": "B",
+              "t": "犬"
+            }
+          ],
+          "answer": "B",
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "15R-q02",
+          "sent": "15R-s04",
+          "groups": [],
+          "unsure": "手書きは印刷の「ヒト」「犬」から下へ矢印を引いた先に「約500万個」「約2億個」と書いたもの。どちらの数かが分かるよう、矢印の元の印刷の語を文の頭に置いて「→」でつないだ（語は足していない）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "500万",
+              "also": [],
+              "unit": "個",
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "2億",
+              "also": [],
+              "unit": "個",
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "tf",
+          "id": "15R-q03",
+          "sent": "15R-s06",
+          "answer": false,
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "15R-q04",
+          "sent": "15R-s07",
+          "groups": [
+            [
+              2,
+              3
+            ]
+          ],
+          "unsure": "「赤」の後に読点のような点があり「赤、は」にも見える。点は文の区切りとみなさず「赤は」と写した",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "二色型",
+              "also": [
+                "にしょくがた"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "青",
+              "also": [
+                "あお"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "黄色",
+              "also": [
+                "きいろ"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "15R-q05",
+          "sent": "15R-s09",
+          "groups": [],
+          "unsure": "選択肢の印刷が無いどちら問題なので、スライドの下に「A.」と書いた答えを答えの欄とみて、問の文の後ろに「：」と空欄を置いた（04R・13R の「答えを書く問」の書き方）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "犬猫",
+              "also": [
+                "いぬねこ",
+                "犬、猫"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "15R-q06",
+          "sent": "15R-s10",
+          "groups": [],
+          "unsure": "「（特に）」は答え「犬猫」の「猫」の下から上向きの矢印で指したもの（特に猫が甘味を感じにくい）。矢印は写さなかった",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "甘味受容体",
+              "also": [
+                "かんみじゅようたい"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "欠損",
+              "also": [
+                "けっそん"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "15R-q07",
+          "sent": "15R-s12",
+          "choices": [
+            {
+              "k": "A",
+              "t": "ヒト"
+            },
+            {
+              "k": "B",
+              "t": "犬"
+            }
+          ],
+          "answer": "A",
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "15R-q08",
+          "sent": "15R-s13",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ほとんどない",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "猫",
+              "also": [
+                "ねこ"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "15R-q09",
+          "sent": "15R-s15",
+          "choices": [
+            {
+              "k": "A",
+              "t": "犬猫"
+            },
+            {
+              "k": "B",
+              "t": "ヒト"
+            }
+          ],
+          "answer": "B",
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "15R-q10",
+          "sent": "15R-s16",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "退化",
+              "also": [
+                "たいか"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "15R-s03",
+          "text": "（40倍）",
+          "why": "答え「A.犬」の右に添えた補足（犬の嗅覚細胞がヒトの約40倍）。2 億÷500 万の比で、前の手書きの文の言い換えなので問にしなかった"
+        },
+        {
+          "near": "15R-s03",
+          "text": "〃",
+          "why": "答え「A.犬」の下線の右端に付けた 2 本の短い線。印で、字ではない"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}

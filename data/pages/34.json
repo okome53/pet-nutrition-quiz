@@ -1,0 +1,746 @@
+{
+ "page": 34,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "34L-s01",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "臨床症状",
+     "red": []
+    },
+    {
+     "id": "34L-s02",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・多飲多尿、多食から進行し",
+     "red": []
+    },
+    {
+     "id": "34L-s03",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・嘔吐、下痢、脱水",
+     "red": []
+    },
+    {
+     "id": "34L-s04",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・無気力、虚脱",
+     "red": []
+    },
+    {
+     "id": "34L-s05",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・アセトン臭（甘酸っぱい口臭）",
+     "red": []
+    },
+    {
+     "id": "34L-s06",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・呼吸異常（クスマウル呼吸：深く大きな呼吸）",
+     "red": []
+    },
+    {
+     "id": "34L-s07",
+     "head": "臨床症状",
+     "src": "print",
+     "ink": "black",
+     "text": "・最重症では昏睡",
+     "red": []
+    },
+    {
+     "id": "34L-s08",
+     "head": "診断",
+     "src": "print",
+     "ink": "black",
+     "text": "診断",
+     "red": []
+    },
+    {
+     "id": "34L-s09",
+     "head": "診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・血糖：著明な{{b:34L-q01.1}}（300〜600 mg/dL 以上）",
+     "red": [
+      "著明な高血糖"
+     ]
+    },
+    {
+     "id": "34L-s10",
+     "head": "診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・尿検査：糖尿＋ケトン尿",
+     "red": []
+    },
+    {
+     "id": "34L-s11",
+     "head": "診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・血液ガス：代謝性アシドーシス（pH低下、HCO₃⁻低下）",
+     "red": []
+    },
+    {
+     "id": "34L-s12",
+     "head": "診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・{{b:34L-q02.1}}・{{b:34L-q02.2}}（Na⁺, K⁺, Pの低下が多い）",
+     "red": [
+      "・脱水・電解質異常"
+     ]
+    },
+    {
+     "id": "34L-s13",
+     "head": "治療（救急対応）",
+     "src": "print",
+     "ink": "black",
+     "text": "治療（救急対応）",
+     "red": []
+    },
+    {
+     "id": "34L-s14",
+     "head": "治療（救急対応）",
+     "src": "print",
+     "ink": "black",
+     "text": "1.輸液療法\n● 脱水補正、循環維持\n● 電解質補正（特にK⁺）",
+     "red": []
+    },
+    {
+     "id": "34L-s15",
+     "head": "治療（救急対応）",
+     "src": "print",
+     "ink": "black",
+     "text": "2.インスリン投与\n● 低用量の短時間作用型インスリンを持続投与または間欠投与\n● 急激な血糖低下を避ける",
+     "red": []
+    },
+    {
+     "id": "34L-s16",
+     "head": "治療（救急対応）",
+     "src": "print",
+     "ink": "black",
+     "text": "3.電解質補正\nK⁺, P欠乏に注意しながら補給",
+     "red": []
+    },
+    {
+     "id": "34L-s17",
+     "head": "治療（救急対応）",
+     "src": "print",
+     "ink": "black",
+     "text": "4.併発疾患の治療\n感染症や膵炎などトリガーを除去",
+     "red": []
+    },
+    {
+     "id": "34L-s18",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "black",
+     "text": "栄養管理（安定後）",
+     "red": []
+    },
+    {
+     "id": "34L-s19",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "black",
+     "text": "・急性期は食欲不振が多いため無理に経口投与せず、点滴管理が優先",
+     "red": []
+    },
+    {
+     "id": "34L-s20",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "black",
+     "text": "・回復期は以下を考慮：",
+     "red": []
+    },
+    {
+     "id": "34L-s21",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "black",
+     "text": "・犬：高繊維・低脂肪食",
+     "red": []
+    },
+    {
+     "id": "34L-s22",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫：高タンパク・低炭水化物食",
+     "red": []
+    },
+    {
+     "id": "34L-s23",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "red",
+     "text": "・{{b:34L-q03.1}}で安定したエネルギー供給",
+     "red": []
+    },
+    {
+     "id": "34L-s24",
+     "head": "栄養管理（安定後）",
+     "src": "print",
+     "ink": "red",
+     "text": "・インスリン投与の{{b:34L-q04.1}}と{{b:34L-q04.2}}を合わせる",
+     "red": []
+    },
+    {
+     "id": "34L-s25",
+     "head": "4. 診断",
+     "src": "print",
+     "ink": "black",
+     "text": "4. 診断",
+     "red": []
+    },
+    {
+     "id": "34L-s26",
+     "head": "4. 診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・空腹時の高血糖（通常 200 mg/dL以上）",
+     "red": []
+    },
+    {
+     "id": "34L-s27",
+     "head": "4. 診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・持続的な糖尿（尿検査）",
+     "red": []
+    },
+    {
+     "id": "34L-s28",
+     "head": "4. 診断",
+     "src": "print",
+     "ink": "black",
+     "text": "・フルクトサミン測定で血糖コントロールの長期指標を確認",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "34L-q01",
+     "sent": "34L-s09",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "高血糖",
+       "also": [
+        "こうけっとう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34L-q02",
+     "sent": "34L-s12",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "脱水",
+       "also": [
+        "だっすい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "電解質異常",
+       "also": [
+        "でんかいしついじょう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34L-q03",
+     "sent": "34L-s23",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "少量頻回",
+       "also": [
+        "しょうりょうひんかい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34L-q04",
+     "sent": "34L-s24",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "タイミング",
+       "also": [],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "給餌",
+       "also": [
+        "きゅうじ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "34L-s26",
+     "text": "空腹時（赤の下線）",
+     "why": "印刷の「空腹時」の下に引いた赤の下線。語の書き込みは無い"
+    }
+   ],
+   "no_answer": []
+  },
+  "R": {
+   "sents": [
+    {
+     "id": "34R-s01",
+     "head": "5. 栄養管理の原則",
+     "src": "print",
+     "ink": "black",
+     "text": "5. 栄養管理の原則",
+     "red": []
+    },
+    {
+     "id": "34R-s02",
+     "head": "5. 栄養管理の原則",
+     "src": "print",
+     "ink": "black",
+     "text": "共通のポイント",
+     "red": []
+    },
+    {
+     "id": "34R-s03",
+     "head": "5. 栄養管理の原則",
+     "src": "print",
+     "ink": "black",
+     "text": "●体重管理：肥満の改善が必須（特に猫）",
+     "red": []
+    },
+    {
+     "id": "34R-s04",
+     "head": "5. 栄養管理の原則",
+     "src": "print",
+     "ink": "black",
+     "text": "●食事の時間とインスリン注射のタイミングを合わせる（犬では特に重要）",
+     "red": []
+    },
+    {
+     "id": "34R-s05",
+     "head": "5. 栄養管理の原則",
+     "src": "print",
+     "ink": "black",
+     "text": "●安定したカロリーと炭水化物摂取で血糖値の変動を抑える",
+     "red": []
+    },
+    {
+     "id": "34R-s06",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "犬の栄養管理",
+     "red": []
+    },
+    {
+     "id": "34R-s07",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・食事の特徴",
+     "red": []
+    },
+    {
+     "id": "34R-s08",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・高繊維・低脂肪食：可溶性・不溶性繊維で糖吸収を緩やかに",
+     "red": []
+    },
+    {
+     "id": "34R-s09",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・適正タンパク質量",
+     "red": []
+    },
+    {
+     "id": "34R-s10",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・{{b:34R-q01.1}}は避ける（膵炎リスク増加）",
+     "red": [
+      "・高脂肪は避ける"
+     ]
+    },
+    {
+     "id": "34R-s11",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・給餌タイミング",
+     "red": []
+    },
+    {
+     "id": "34R-s12",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "red",
+     "text": "・1日{{b:34R-q02.1}}、{{b:34R-q02.2}}してからインスリン注射",
+     "red": []
+    },
+    {
+     "id": "34R-s13",
+     "head": "犬の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・特別食：療法食（高繊維タイプ、低脂肪タイプ）",
+     "red": []
+    },
+    {
+     "id": "34R-s14",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "猫の栄養管理",
+     "red": []
+    },
+    {
+     "id": "34R-s15",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・食事の特徴",
+     "red": []
+    },
+    {
+     "id": "34R-s16",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・高タンパク・低炭水化物食（野生の猫の食性に近づける）",
+     "red": []
+    },
+    {
+     "id": "34R-s17",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "red",
+     "text": "・{{b:34R-q03.1}}で血糖変動を抑える",
+     "red": []
+    },
+    {
+     "id": "34R-s18",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・食欲不振時は無理な糖質制限よりも{{b:34R-q04.1}}を優先",
+     "red": [
+      "十分なエネルギー摂取を優先"
+     ]
+    },
+    {
+     "id": "34R-s19",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・給餌タイミング",
+     "red": []
+    },
+    {
+     "id": "34R-s20",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・少量頻回（インスリン投与の有無に応じて調整）",
+     "red": []
+    },
+    {
+     "id": "34R-s21",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "red",
+     "text": "・1日{{b:34R-q05.1}}、{{b:34R-q05.2}}してからインスリン注射",
+     "red": []
+    },
+    {
+     "id": "34R-s22",
+     "head": "猫の栄養管理",
+     "src": "print",
+     "ink": "black",
+     "text": "・特別食：糖コントロール用療法食（高タンパク・低炭水化物タイプ）",
+     "red": []
+    },
+    {
+     "id": "34R-s23",
+     "head": "6. サプリメント・補助",
+     "src": "print",
+     "ink": "black",
+     "text": "6. サプリメント・補助",
+     "red": []
+    },
+    {
+     "id": "34R-s24",
+     "head": "6. サプリメント・補助",
+     "src": "print",
+     "ink": "black",
+     "text": "・クロム、抗酸化物質（ビタミンE、C）：インスリン感受性改善の報告あり",
+     "red": []
+    },
+    {
+     "id": "34R-s25",
+     "head": "6. サプリメント・補助",
+     "src": "print",
+     "ink": "black",
+     "text": "・オメガ3脂肪酸：抗炎症・インスリン抵抗性軽減",
+     "red": []
+    },
+    {
+     "id": "34R-s26",
+     "head": "6. サプリメント・補助",
+     "src": "print",
+     "ink": "black",
+     "text": "・L-カルニチン（特に猫）：脂肪代謝改善、肥満対策",
+     "red": []
+    },
+    {
+     "id": "34R-s27",
+     "head": "まとめ",
+     "src": "print",
+     "ink": "black",
+     "text": "まとめ",
+     "red": []
+    },
+    {
+     "id": "34R-s28",
+     "head": "まとめ",
+     "src": "print",
+     "ink": "red",
+     "text": "・糖尿病は犬猫ともに増えている{{b:34R-q06.1}}",
+     "red": []
+    },
+    {
+     "id": "34R-s29",
+     "head": "まとめ",
+     "src": "print",
+     "ink": "black",
+     "text": "・犬は1型様 → インスリン必須、食物繊維重視",
+     "red": []
+    },
+    {
+     "id": "34R-s30",
+     "head": "まとめ",
+     "src": "print",
+     "ink": "black",
+     "text": "・猫は2型様 → 減量＋低炭水化物食で寛解可能",
+     "red": []
+    },
+    {
+     "id": "34R-s31",
+     "head": "まとめ",
+     "src": "print",
+     "ink": "black",
+     "text": "・食事管理はインスリン治療と同等に重要",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "34R-q01",
+     "sent": "34R-s10",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "高脂肪",
+       "also": [
+        "こうしぼう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34R-q02",
+     "sent": "34R-s12",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "2回",
+       "also": [
+        "にかい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "給餌",
+       "also": [
+        "きゅうじ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34R-q03",
+     "sent": "34R-s17",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "糖質制限",
+       "also": [
+        "とうしつせいげん"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34R-q04",
+     "sent": "34R-s18",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "十分なエネルギー摂取",
+       "also": [
+        "じゅうぶんなエネルギーせっしゅ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34R-q05",
+     "sent": "34R-s21",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "2回",
+       "also": [
+        "にかい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "給餌",
+       "also": [
+        "きゅうじ"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "34R-q06",
+     "sent": "34R-s28",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "生活習慣病",
+       "also": [
+        "せいかつしゅうかんびょう"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "34R-s03",
+     "text": "体重管理（赤の下線）",
+     "why": "印刷の「体重管理」の下に引いた赤の二重の下線。語の書き込みは無い"
+    },
+    {
+     "near": "34R-s04",
+     "text": "食事の時間とインスリン注射のタイミングを合わせる（赤の下線）",
+     "why": "印刷の文の下に引いた赤の二重の波線。語の書き込みは無い"
+    }
+   ],
+   "no_answer": []
+  }
+ }
+}

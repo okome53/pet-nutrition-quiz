@@ -1,0 +1,744 @@
+{
+ "page": 17,
+ "halves": {
+  "L": {
+   "sents": [
+    {
+     "id": "17L-s01",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "＊尿失禁の可能性",
+     "red": []
+    },
+    {
+     "id": "17L-s02",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "まれに、ホルモンバランスの変化により尿失禁を発症することがあります。\n特にメスの中・大型犬で、生後3ヶ月未満での手術ではリスクが高いとされています。",
+     "red": []
+    },
+    {
+     "id": "17L-s03",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "＊縫合しによるしこり",
+     "red": []
+    },
+    {
+     "id": "17L-s04",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "手術の際、縫合糸に反応して腹腔内にしこりができることがあります。\n特にミニチュアダックスフンドで多く見られ、再手術が必要になる場合もあります。",
+     "red": []
+    },
+    {
+     "id": "17L-s05",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "＊{{b:17L-q01.1}}の喪失",
+     "red": [
+      "繁殖能力の喪失"
+     ]
+    },
+    {
+     "id": "17L-s06",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "手術により卵巣や子宮を摘出するため、生涯にわたって繁殖させることができなくなります。",
+     "red": []
+    },
+    {
+     "id": "17L-s07",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "＊感染症や出血のリスク",
+     "red": []
+    },
+    {
+     "id": "17L-s08",
+     "head": null,
+     "src": "print",
+     "ink": "black",
+     "text": "手術部位に感染症を起こしたり、血管をしっかり結ばなかった場合に手術中の出血が起こる可能性もゼロではありません。",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "17L-q01",
+     "sent": "17L-s05",
+     "groups": [],
+     "unsure": "「繁殖能力の喪失」がピンクの印刷の字。全部を空欄にすると文の全体が空欄になるので「繁殖能力」だけを空欄にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "繁殖能力",
+       "also": [
+        "はんしょくのうりょく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [],
+   "no_answer": []
+  },
+  "R": {
+   "sents": [
+    {
+     "id": "17R-s01",
+     "head": "繁殖学とは・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "繁殖学とは・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s02",
+     "head": "繁殖学とは・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌネコの繁殖学とは、犬や猫の{{b:17R-q01.1}}、{{b:17R-q01.2}}、{{b:17R-q01.3}}、妊娠、出産、育児について科学的に学ぶ学問。",
+     "red": [
+      "生殖生理",
+      "発情周期",
+      "交配",
+      "妊娠",
+      "出産",
+      "育児"
+     ]
+    },
+    {
+     "id": "17R-s03",
+     "head": "繁殖学とは・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "ペットの健全な繁殖を実現するために、{{b:17R-q02.1}}・{{b:17R-q02.2}}・{{b:17R-q02.3}}・管理学など幅広い知識が必要。",
+     "red": [
+      "生理学",
+      "行動学",
+      "遺伝学",
+      "管理学など"
+     ]
+    },
+    {
+     "id": "17R-s04",
+     "head": "なぜオスとメスがあるの？？",
+     "src": "print",
+     "ink": "black",
+     "text": "なぜオスとメスがあるの？？",
+     "red": []
+    },
+    {
+     "id": "17R-s05",
+     "head": "なぜオスとメスがあるの？？",
+     "src": "print",
+     "ink": "black",
+     "text": "遺伝的に多様性を持たせ、（{{b:17R-q03.1}}）と言われている。",
+     "red": []
+    },
+    {
+     "id": "17R-s06",
+     "head": "なぜオスとメスがあるの？？",
+     "src": "print",
+     "ink": "black",
+     "text": "哺乳類の性の決定は3段階！",
+     "red": []
+    },
+    {
+     "id": "17R-s07",
+     "head": "なぜオスとメスがあるの？？",
+     "src": "print",
+     "ink": "black",
+     "text": "1. 卵子と精子が合体し、発生し始める時。",
+     "red": []
+    },
+    {
+     "id": "17R-s08",
+     "head": "なぜオスとメスがあるの？？",
+     "src": "print",
+     "ink": "black",
+     "text": "2. 遺伝子の型によって、精巣または卵子が形成される時。",
+     "red": []
+    },
+    {
+     "id": "17R-s09",
+     "head": "なぜオスとメスがあるの？？",
+     "src": "print",
+     "ink": "black",
+     "text": "3. 性ホルモンの働きによって、脳を含む体の各部位でオス、メスの違いが出来る時。",
+     "red": []
+    },
+    {
+     "id": "17R-s10",
+     "head": "オスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "オスの生殖器の構造・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s11",
+     "head": "オスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "1. 精巣・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s12",
+     "head": "1. 精巣・・・",
+     "src": "hand",
+     "ink": "black",
+     "text": "{{b:17R-q04.1}}",
+     "red": []
+    },
+    {
+     "id": "17R-s13",
+     "head": "オスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "（{{b:17R-q05.1}}）と雄性ホルモンをつくる。",
+     "red": []
+    },
+    {
+     "id": "17R-s14",
+     "head": "オスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "生後すぐは腹腔内にあるが、ネコで（{{b:17R-q06.1}}）日、イヌでは（{{b:17R-q06.2}}）ヵ月かけて徐々に移動し、陰嚢内に収まる。（：精巣下降）",
+     "red": []
+    },
+    {
+     "id": "17R-s15",
+     "head": "オスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "陰嚢は（{{b:17R-q07.1}}）が発達し、内部を体温より（{{b:17R-q07.2}}）状態に保つ。",
+     "red": []
+    },
+    {
+     "id": "17R-s16",
+     "head": "2. 副生殖腺・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "2. 副生殖腺・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s17",
+     "head": "2. 副生殖腺・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "精液の一部をつくる。\n動物により、大きさや種類が異なる。",
+     "red": []
+    },
+    {
+     "id": "17R-s18",
+     "head": "2. 副生殖腺・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・イヌ：（{{b:17R-q08.1}}）のみ",
+     "red": []
+    },
+    {
+     "id": "17R-s19",
+     "head": "2. 副生殖腺・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・ネコ：（{{b:17R-q09.1}}）＋（{{b:17R-q09.2}}）",
+     "red": []
+    },
+    {
+     "id": "17R-s20",
+     "head": "2. 副生殖腺・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・牛、馬、豚：前立腺＋尿道球腺＋精嚢腺",
+     "red": []
+    },
+    {
+     "id": "17R-s21",
+     "head": "3. 陰茎・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "3. 陰茎・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s22",
+     "head": "3. 陰茎・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "尿道の開口部、交尾を行う器官。\n尿道と海綿体でできている。",
+     "red": []
+    },
+    {
+     "id": "17R-s23",
+     "head": "3. 陰茎・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "イヌは、（{{b:17R-q10.1}}）が発達している。",
+     "red": []
+    },
+    {
+     "id": "17R-s24",
+     "head": "3. 陰茎・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "ネコは尖端近くに（{{b:17R-q11.1}}）がある。",
+     "red": []
+    },
+    {
+     "id": "17R-s25",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "メスの生殖器の構造・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s26",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "1. 卵巣・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s27",
+     "head": "1. 卵巣・・・",
+     "src": "hand",
+     "ink": "black",
+     "text": "{{b:17R-q12.1}}　{{b:17R-q12.2}}",
+     "red": []
+    },
+    {
+     "id": "17R-s28",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "卵子の成熟と排卵の場。雌性ホルモンの分泌を行う。",
+     "red": []
+    },
+    {
+     "id": "17R-s29",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "2. 卵管・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s30",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "卵子を（{{b:17R-q13.1}}）に運ぶ通路。ここで受精が行われる。",
+     "red": []
+    },
+    {
+     "id": "17R-s31",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "3. 子宮・・・",
+     "red": []
+    },
+    {
+     "id": "17R-s32",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "着床、妊娠の維持。動物によってさまざまな形態がある。",
+     "red": []
+    },
+    {
+     "id": "17R-s33",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・ウサギ：重複子宮",
+     "red": []
+    },
+    {
+     "id": "17R-s34",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・ウシ：両分子宮",
+     "red": []
+    },
+    {
+     "id": "17R-s35",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・イヌ、ネコ、ウマ、ブタ：双角子宮",
+     "red": []
+    },
+    {
+     "id": "17R-s36",
+     "head": "メスの生殖器の構造・・・",
+     "src": "print",
+     "ink": "black",
+     "text": "・ヒト：単一子宮",
+     "red": []
+    }
+   ],
+   "questions": [
+    {
+     "kind": "fill",
+     "id": "17R-q01",
+     "sent": "17R-s02",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     "unsure": "6 語がピンクの印刷の字（手書きではない）。1 文に 3 つまでなので前の 3 語を空欄にし、並びに意味がないので順不同の組にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "生殖生理",
+       "also": [
+        "せいしょくせいり"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "発情周期",
+       "also": [
+        "はつじょうしゅうき"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "交配",
+       "also": [
+        "こうはい"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q02",
+     "sent": "17R-s03",
+     "groups": [
+      [
+       1,
+       2,
+       3
+      ]
+     ],
+     "unsure": "「生理学・行動学・遺伝学・管理学など」がピンクの印刷の字。1 文に 3 つまでなので前の 3 語を空欄にし、順不同の組にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "生理学",
+       "also": [
+        "せいりがく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "行動学",
+       "also": [
+        "こうどうがく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      },
+      {
+       "k": 3,
+       "answer": "遺伝学",
+       "also": [
+        "いでんがく"
+       ],
+       "unit": null,
+       "src": "red",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q03",
+     "sent": "17R-s05",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "一つの病原体でその種が絶滅することが無いようにしている",
+       "also": [
+        "ひとつのびょうげんたいでそのしゅがぜつめつすることがないようにしている"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": "赤の手書きが括弧からはみ出して 2 行に書かれている（「…絶滅すること」の後、行頭に「が無いようにしている」）。続けて 1 つの答えとした。「種」は「しゅ」と読んだ"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q04",
+     "sent": "17R-s12",
+     "groups": [],
+     "unsure": "「1. 精巣・・・」の右上に黒の手書き、緑の吹き出しで囲み、尾は下の「雄性ホルモン」の行の方を向く。印刷の語の横の手書きの列挙（1 語）として、横の印刷の行を head にした",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "テストステロン",
+       "also": [],
+       "unit": null,
+       "src": "hand",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q05",
+     "sent": "17R-s13",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "精子",
+       "also": [
+        "せいし"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q06",
+     "sent": "17R-s14",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "2〜3",
+       "also": [],
+       "unit": "日",
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "1",
+       "also": [],
+       "unit": "ヵ月",
+       "src": "paren",
+       "unsure": "縦の 1 本線だけ。「1」と読んだ（ほかの字には見えない）"
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q07",
+     "sent": "17R-s15",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "汗腺",
+       "also": [
+        "かんせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "低い",
+       "also": [
+        "ひくい"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q08",
+     "sent": "17R-s18",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "前立腺",
+       "also": [
+        "ぜんりつせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q09",
+     "sent": "17R-s19",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "前立腺",
+       "also": [
+        "ぜんりつせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "尿道球腺",
+       "also": [
+        "にょうどうきゅうせん"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q10",
+     "sent": "17R-s23",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "陰茎骨",
+       "also": [
+        "いんけいこつ"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q11",
+     "sent": "17R-s24",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "トゲ",
+       "also": [],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q12",
+     "sent": "17R-s27",
+     "groups": [
+      [
+       1,
+       2
+      ]
+     ],
+     "unsure": "「1. 卵巣・・・」の右に黒の手書き 2 語を赤で丸く囲み、矢印で「雌性ホルモン」を指す。印刷の語の横の手書きの列挙として横の印刷の行を head にした。2 語目の「プ」の半濁点ははっきりしないが「プロゲステロン」と読んだ",
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "エストロゲン",
+       "also": [],
+       "unit": null,
+       "src": "hand",
+       "unsure": null
+      },
+      {
+       "k": 2,
+       "answer": "プロゲステロン",
+       "also": [],
+       "unit": null,
+       "src": "hand",
+       "unsure": null
+      }
+     ]
+    },
+    {
+     "kind": "fill",
+     "id": "17R-q13",
+     "sent": "17R-s30",
+     "groups": [],
+     "unsure": null,
+     "blanks": [
+      {
+       "k": 1,
+       "answer": "子宮",
+       "also": [
+        "しきゅう"
+       ],
+       "unit": null,
+       "src": "paren",
+       "unsure": null
+      }
+     ]
+    }
+   ],
+   "hand_skipped": [
+    {
+     "near": "17R-s35",
+     "text": "（「双角子宮」の下の赤の下線）",
+     "why": "赤ペンの下線で、字の書き込みは無い。印刷の語に引いた印"
+    }
+   ],
+   "no_answer": []
+  }
+ }
+}

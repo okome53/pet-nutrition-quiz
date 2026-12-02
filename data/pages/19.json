@@ -1,0 +1,492 @@
+{
+  "page": 19,
+  "halves": {
+    "R": {
+      "sents": [
+        {
+          "id": "19R-s01",
+          "head": "疾患別栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "疾患別栄養管理",
+          "red": []
+        },
+        {
+          "id": "19R-s02",
+          "head": "疾患別栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "皮膚疾患",
+          "red": []
+        },
+        {
+          "id": "19R-s03",
+          "head": "犬猫の皮膚疾患と栄養管理",
+          "src": "print",
+          "ink": "black",
+          "text": "犬猫の皮膚疾患と栄養管理",
+          "red": []
+        },
+        {
+          "id": "19R-s04",
+          "head": "1.皮膚疾患の病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "1.皮膚疾患の病態生理",
+          "red": []
+        },
+        {
+          "id": "19R-s05",
+          "head": "1.皮膚疾患の病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "皮膚は「最大の臓器」であり、（{{b:19R-q01.1}}）\n疾患では主に以下の異常が関与：",
+          "red": [
+            "外的防御バリア＋免疫バランスの場"
+          ]
+        },
+        {
+          "id": "19R-s06",
+          "head": "1.皮膚疾患の病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:19R-q02.1}}）\n・角質細胞間脂質（セラミドなど）の減少 → 水分保持低下・アレルゲン侵入",
+          "red": [
+            "皮膚バリア異常"
+          ]
+        },
+        {
+          "id": "19R-s07",
+          "head": "1.皮膚疾患の病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:19R-q03.1}}）\n・Th2優位の免疫反応 → IL-4、IL-13などのサイトカイン → IgE産生 ↑",
+          "red": [
+            "免疫反応異常"
+          ]
+        },
+        {
+          "id": "19R-s08",
+          "head": "1.皮膚疾患の病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:19R-q04.1}}）\n・ヒスタミン、プロスタグランジン、ロイコトリエンなどによるかゆみ・発赤",
+          "red": [
+            "炎症の特徴"
+          ]
+        },
+        {
+          "id": "19R-s09",
+          "head": "1.皮膚疾患の病態生理",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:19R-q05.1}}）\n・バリア破壊によりブドウ球菌・マラセチアの過剰増殖",
+          "red": [
+            "二次感染"
+          ]
+        },
+        {
+          "id": "19R-s10",
+          "head": "2. 栄養学的アプローチの意義",
+          "src": "print",
+          "ink": "black",
+          "text": "2. 栄養学的アプローチの意義",
+          "red": []
+        },
+        {
+          "id": "19R-s11",
+          "head": "2. 栄養学的アプローチの意義",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:19R-q06.1}}（ステロイド・JAK阻害薬・シクロスポリンなど）に比べ「副作用が少なく、長期管理に有効」",
+          "red": [
+            "投薬"
+          ]
+        },
+        {
+          "id": "19R-s12",
+          "head": "2. 栄養学的アプローチの意義",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:19R-q07.1}}・{{b:19R-q07.2}}・{{b:19R-q07.3}}）を目的とする",
+          "red": [
+            "体質改善・バリア強化・炎症抑制"
+          ]
+        },
+        {
+          "id": "19R-s13",
+          "head": "3. 栄養素ごとの役割",
+          "src": "print",
+          "ink": "black",
+          "text": "3. 栄養素ごとの役割",
+          "red": []
+        },
+        {
+          "id": "19R-s14",
+          "head": "脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "脂肪酸",
+          "red": []
+        },
+        {
+          "id": "19R-s15",
+          "head": "脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・オメガ6系（リノール酸、γ-リノレン酸）\n・角質細胞間脂質の合成に必須\n・不足すると「乾燥、脱毛、フケ」",
+          "red": []
+        },
+        {
+          "id": "19R-s16",
+          "head": "脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・オメガ3系（EPA、DHA）\n・アラキドン酸由来の炎症性エイコサノイドを抑制\n・抗炎症・抗かゆみ作用",
+          "red": []
+        },
+        {
+          "id": "19R-s17",
+          "head": "脂肪酸",
+          "src": "print",
+          "ink": "black",
+          "text": "・比率の重要性\n・推奨：オメガ6：オメガ3 ≒ 5〜10：1",
+          "red": []
+        },
+        {
+          "id": "19R-s18",
+          "head": "タンパク質",
+          "src": "print",
+          "ink": "black",
+          "text": "タンパク質",
+          "red": []
+        },
+        {
+          "id": "19R-s19",
+          "head": "タンパク質",
+          "src": "print",
+          "ink": "black",
+          "text": "・（{{b:19R-q08.1}}・{{b:19R-q08.2}}）の材料 → 被毛の強度と光沢維持",
+          "red": [
+            "ケラチン・コラーゲン"
+          ]
+        },
+        {
+          "id": "19R-s20",
+          "head": "タンパク質",
+          "src": "print",
+          "ink": "black",
+          "text": "・{{b:19R-q09.1}}（鶏、魚、卵、加水分解タンパク質）が推奨",
+          "red": [
+            "高消化性タンパク質"
+          ]
+        },
+        {
+          "id": "19R-s21",
+          "head": "タンパク質",
+          "src": "print",
+          "ink": "black",
+          "text": "・不十分な摂取 → （{{b:19R-q10.1}}）",
+          "red": [
+            "毛がもろく切れやすい"
+          ]
+        },
+        {
+          "id": "19R-s22",
+          "head": "ビタミン",
+          "src": "print",
+          "ink": "black",
+          "text": "ビタミン",
+          "red": []
+        },
+        {
+          "id": "19R-s23",
+          "head": "ビタミン",
+          "src": "print",
+          "ink": "black",
+          "text": "・ビタミン（{{b:19R-q11.1}}）\n・上皮の分化を正常化\n・不足：角化異常、多発性膿疱",
+          "red": [
+            "ビタミン",
+            "A"
+          ]
+        },
+        {
+          "id": "19R-s24",
+          "head": "ビタミン",
+          "src": "print",
+          "ink": "black",
+          "text": "・ビタミン（{{b:19R-q12.1}}）\n・脂質過酸化を抑制する抗酸化ビタミン\n・炎症を軽減",
+          "red": [
+            "ビタミン",
+            "E"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "19R-q01",
+          "sent": "19R-s05",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "外的防御バリア＋免疫バランスの場",
+              "also": [
+                "がいてきぼうぎょばりあ+めんえきばらんすのば"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「外的」の「的」が「白」と「勺」に離れて「外白明」のようにも見える。続く「防御」と合わせて「外的防御」と読んだ"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q02",
+          "sent": "19R-s06",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "皮膚バリア異常",
+              "also": [
+                "ひふばりあいじょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q03",
+          "sent": "19R-s07",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "免疫反応異常",
+              "also": [
+                "めんえきはんのういじょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q04",
+          "sent": "19R-s08",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "炎症の特徴",
+              "also": [
+                "えんしょうのとくちょう"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "1 字目が「炎」か「美」で迷った。崩れた字だが、下の印刷の文（かゆみ・発赤）とスライド 4 の「炎症」から「炎症」と読んだ"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q05",
+          "sent": "19R-s09",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "二次感染",
+              "also": [
+                "にじかんせん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q06",
+          "sent": "19R-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "投薬",
+              "also": [
+                "とうやく"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q07",
+          "sent": "19R-s12",
+          "groups": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "unsure": "（1 つの括弧に区切って書かれた語を、語ごとの空欄・順不同にした）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "体質改善",
+              "also": [
+                "たいしつかいぜん"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「改」が崩れて「ex」のように、「炎」が「美」のように見える。「改善」「炎症」と読んだ（スライド 4 と 20R に印刷の「炎症」「改善」がある）"
+            },
+            {
+              "k": 2,
+              "answer": "バリア強化",
+              "also": [
+                "ばりあきょうか"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "炎症抑制",
+              "also": [
+                "えんしょうよくせい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q08",
+          "sent": "19R-s19",
+          "groups": [
+            [
+              1,
+              2
+            ]
+          ],
+          "unsure": "（1 つの括弧に区切って書かれた語を、語ごとの空欄・順不同にした）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ケラチン",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "コラーゲン",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q09",
+          "sent": "19R-s20",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "高消化性タンパク質",
+              "also": [
+                "こうしょうかせいたんぱくしつ"
+              ],
+              "unit": null,
+              "src": "red",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q10",
+          "sent": "19R-s21",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "毛がもろく切れやすい",
+              "also": [
+                "けがもろくきれやすい"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": "「切」が「七」と「刀」に離れて「tD」のように見える。続く「れやすい」から「切れやすい」と読んだ"
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q11",
+          "sent": "19R-s23",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "A",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "19R-q12",
+          "sent": "19R-s24",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "E",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    }
+  }
+}

@@ -1,0 +1,772 @@
+{
+  "page": 16,
+  "halves": {
+    "L": {
+      "sents": [
+        {
+          "id": "16L-s01",
+          "head": "Q6. 聴覚",
+          "src": "print",
+          "ink": "black",
+          "text": "Q6. 聴覚",
+          "red": []
+        },
+        {
+          "id": "16L-s02",
+          "head": "Q6. 聴覚",
+          "src": "print",
+          "ink": "black",
+          "text": "聞き取れる周波数の上限は？：{{b:16L-q01.1}}",
+          "red": []
+        },
+        {
+          "id": "16L-s03",
+          "head": "Q6. 聴覚",
+          "src": "hand",
+          "ink": "black",
+          "text": "・ヒト→約{{b:16L-q02.1}}Hz\n・犬→約{{b:16L-q02.2}}Hz\n・猫→約{{b:16L-q02.3}}Hz（超音波きこえる）",
+          "red": []
+        },
+        {
+          "id": "16L-s04",
+          "head": "Q7. 心拍数",
+          "src": "print",
+          "ink": "black",
+          "text": "Q7. 心拍数",
+          "red": []
+        },
+        {
+          "id": "16L-s05",
+          "head": "Q7. 心拍数",
+          "src": "print",
+          "ink": "black",
+          "text": "安静時の心拍数が多いのは？：{{b:16L-q03.1}}",
+          "red": []
+        },
+        {
+          "id": "16L-s06",
+          "head": "Q7. 心拍数",
+          "src": "hand",
+          "ink": "black",
+          "text": "・ヒト：約{{b:16L-q04.1}}/分\n・犬：{{b:16L-q04.2}}/分（小型はもっと速い）\n・猫：{{b:16L-q04.3}}/分",
+          "red": []
+        },
+        {
+          "id": "16L-s07",
+          "head": "Q8. 体温",
+          "src": "print",
+          "ink": "black",
+          "text": "Q8. 体温",
+          "red": []
+        },
+        {
+          "id": "16L-s08",
+          "head": "Q8. 体温",
+          "src": "print",
+          "ink": "black",
+          "text": "平熱が高いのは？：{{b:16L-q05.1}}",
+          "red": []
+        },
+        {
+          "id": "16L-s09",
+          "head": "Q8. 体温",
+          "src": "hand",
+          "ink": "black",
+          "text": "・ヒト：{{b:16L-q06.1}}℃\n・犬猫：{{b:16L-q06.2}}℃",
+          "red": []
+        },
+        {
+          "id": "16L-s10",
+          "head": "Q9. 肺活量",
+          "src": "print",
+          "ink": "black",
+          "text": "Q9. 肺活量",
+          "red": []
+        },
+        {
+          "id": "16L-s11",
+          "head": "Q9. 肺活量",
+          "src": "print",
+          "ink": "black",
+          "text": "体重あたりの肺活量が大きいのは？：{{b:16L-q07.1}}",
+          "red": []
+        },
+        {
+          "id": "16L-s12",
+          "head": "Q9. 肺活量",
+          "src": "hand",
+          "ink": "black",
+          "text": "（長時間の発生や持続的な\n{{b:16L-q08.1}}に必要）",
+          "red": []
+        },
+        {
+          "id": "16L-s13",
+          "head": "Q10. 老化",
+          "src": "print",
+          "ink": "black",
+          "text": "Q10. 老化",
+          "red": []
+        },
+        {
+          "id": "16L-s14",
+          "head": "Q10. 老化",
+          "src": "print",
+          "ink": "black",
+          "text": "白髪が出やすい部位は？：{{b:16L-q09.1}}",
+          "red": []
+        },
+        {
+          "id": "16L-s15",
+          "head": "Q10. 老化",
+          "src": "hand",
+          "ink": "black",
+          "text": "ヒト：{{b:16L-q10.1}}\n犬猫：{{b:16L-q10.2}}や顔の毛（とくに{{b:16L-q10.3}}）",
+          "red": []
+        },
+        {
+          "id": "16L-s16",
+          "head": "犬と猫の雑学",
+          "src": "print",
+          "ink": "black",
+          "text": "犬と猫の雑学",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "fill",
+          "id": "16L-q01",
+          "sent": "16L-s02",
+          "groups": [],
+          "unsure": "選択肢の印刷が無い問なので、「A.」と書いた答えを答えの欄とみて「：」と空欄を置いた",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "猫",
+              "also": [
+                "ねこ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q02",
+          "sent": "16L-s03",
+          "groups": [],
+          "unsure": "単位は「H z」と離れて書かれている。「Hz」と写した",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "20000",
+              "also": [],
+              "unit": "Hz",
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "40000",
+              "also": [],
+              "unit": "Hz",
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "60000",
+              "also": [],
+              "unit": "Hz",
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q03",
+          "sent": "16L-s05",
+          "groups": [],
+          "unsure": "選択肢の印刷が無い問なので、「A.」と書いた答えを答えの欄とみて「：」と空欄を置いた。答えは「犬,猫」のように点で区切って書かれている。「犬猫」は同じ資料の Q3・Q10 の答えの書き方",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "犬、猫",
+              "also": [
+                "犬猫",
+                "いぬねこ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q04",
+          "sent": "16L-s06",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "60〜80",
+              "also": [],
+              "unit": "/分",
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "70〜120",
+              "also": [],
+              "unit": "/分",
+              "src": "hand",
+              "unsure": "犬の最初の数字は「70」か「90」。上が閉じた丸でなく左に返しの付いた横線なので 70"
+            },
+            {
+              "k": 3,
+              "answer": "120〜160",
+              "also": [],
+              "unit": "/分",
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q05",
+          "sent": "16L-s08",
+          "groups": [],
+          "unsure": "選択肢の印刷が無い問なので、「A.」と書いた答えを答えの欄とみて「：」と空欄を置いた。「犬猫」は同じ資料の Q3・Q10 の答えの書き方",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "犬、猫",
+              "also": [
+                "犬猫",
+                "いぬねこ"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q06",
+          "sent": "16L-s09",
+          "groups": [],
+          "unsure": "1 行目の行頭の印は「・」でなく短い横線に見える。ほかの行に合わせ「・」と写した",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "36.5〜37.5",
+              "also": [],
+              "unit": "℃",
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "38〜39",
+              "also": [],
+              "unit": "℃",
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q07",
+          "sent": "16L-s11",
+          "groups": [],
+          "unsure": "選択肢の印刷が無い問なので、「A.」と書いた答えを答えの欄とみて「：」と空欄を置いた",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "ヒト",
+              "also": [],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q08",
+          "sent": "16L-s12",
+          "groups": [],
+          "unsure": "「発生」は「発声」の誤字と思われるが、書かれたとおり「発生」と写した。誤字の語は空欄にしなかった",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "酸素供給",
+              "also": [
+                "さんそきょうきゅう"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q09",
+          "sent": "16L-s14",
+          "groups": [],
+          "unsure": "選択肢の印刷が無い問なので、「A.」と書いた答えを答えの欄とみて「：」と空欄を置いた。問は「部位は？」だが答えは「A.犬猫」と書かれており、そのまま写した（部位は下の手書きの文）",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "犬猫",
+              "also": [
+                "いぬねこ",
+                "犬、猫"
+              ],
+              "unit": null,
+              "src": "paren",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "fill",
+          "id": "16L-q10",
+          "sent": "16L-s15",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "頭髪",
+              "also": [
+                "とうはつ"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "口まわり",
+              "also": [
+                "くちまわり"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 3,
+              "answer": "マズル",
+              "also": [],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        }
+      ],
+      "hand_skipped": [],
+      "no_answer": []
+    },
+    "R": {
+      "sents": [
+        {
+          "id": "16R-s01",
+          "head": "第1問",
+          "src": "print",
+          "ink": "black",
+          "text": "第1問",
+          "red": []
+        },
+        {
+          "id": "16R-s02",
+          "head": "第1問",
+          "src": "print",
+          "ink": "black",
+          "text": "犬の「しっぽを右に振る」ときの心理状態として、一般的に多いのはどんなとき？",
+          "red": []
+        },
+        {
+          "id": "16R-s03",
+          "head": "第1問",
+          "src": "hand",
+          "ink": "black",
+          "text": "（ポジティブ→{{b:16R-q02.1}}\nネガティブ→{{b:16R-q02.2}}）",
+          "red": []
+        },
+        {
+          "id": "16R-s04",
+          "head": "第2問",
+          "src": "print",
+          "ink": "black",
+          "text": "第2問",
+          "red": []
+        },
+        {
+          "id": "16R-s05",
+          "head": "第2問",
+          "src": "print",
+          "ink": "black",
+          "text": "猫が「ゴロゴロ」と喉を鳴らすのは、うれしいとき以外にどんなとき？",
+          "red": []
+        },
+        {
+          "id": "16R-s06",
+          "head": "第2問",
+          "src": "hand",
+          "ink": "black",
+          "text": "（落ちつかせる\n{{b:16R-q04.1}}を促すため）",
+          "red": []
+        },
+        {
+          "id": "16R-s07",
+          "head": "第3問",
+          "src": "print",
+          "ink": "black",
+          "text": "第3問",
+          "red": []
+        },
+        {
+          "id": "16R-s08",
+          "head": "第3問",
+          "src": "print",
+          "ink": "black",
+          "text": "犬がヒトの「指差し」を理解できる動物は、哺乳類の中でも非常に珍しい。\nでは、他に同様の理解を示すことが確認されている動物は？",
+          "red": []
+        },
+        {
+          "id": "16R-s09",
+          "head": "第4問",
+          "src": "print",
+          "ink": "black",
+          "text": "第4問",
+          "red": []
+        },
+        {
+          "id": "16R-s10",
+          "head": "第4問",
+          "src": "print",
+          "ink": "black",
+          "text": "猫のヒゲは、狭い場所を通れるかどうかを判断するセンサーですが、抜けたヒゲを無理に引っ張るとどうなる？",
+          "red": []
+        },
+        {
+          "id": "16R-s11",
+          "head": "第4問",
+          "src": "hand",
+          "ink": "black",
+          "text": "根元に{{b:16R-q07.1}}が集中しており\n{{b:16R-q07.2}}として敏感。",
+          "red": []
+        },
+        {
+          "id": "16R-s12",
+          "head": "第5問",
+          "src": "print",
+          "ink": "black",
+          "text": "第5問",
+          "red": []
+        },
+        {
+          "id": "16R-s13",
+          "head": "第5問",
+          "src": "print",
+          "ink": "black",
+          "text": "犬の鼻が濡れている理由として、最も適切なのはどれ？",
+          "red": []
+        },
+        {
+          "id": "16R-s14",
+          "head": "第5問",
+          "src": "hand",
+          "ink": "black",
+          "text": "（湿ってることで\n{{b:16R-q09.1}}に取りこみやすくなる）",
+          "red": []
+        },
+        {
+          "id": "16R-s15",
+          "head": "第6問",
+          "src": "print",
+          "ink": "black",
+          "text": "第6問",
+          "red": []
+        },
+        {
+          "id": "16R-s16",
+          "head": "第6問",
+          "src": "print",
+          "ink": "black",
+          "text": "犬が「片方の耳だけを動かす」行動には、どんな意味があることが多い？",
+          "red": []
+        }
+      ],
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "16R-q01",
+          "sent": "16R-s02",
+          "choices": [
+            {
+              "k": "A",
+              "t": "怒っている"
+            },
+            {
+              "k": "B",
+              "t": "不安を感じている"
+            },
+            {
+              "k": "C",
+              "t": "うれしい・安心している"
+            },
+            {
+              "k": "D",
+              "t": "警戒している"
+            }
+          ],
+          "answer": "C",
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "16R-q02",
+          "sent": "16R-s03",
+          "groups": [],
+          "unsure": "「寄」は崩れて「守」にも見える。しっぽの振り方の向きの話なので「寄り」と読んだ",
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "右寄り",
+              "also": [
+                "みぎより"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "左寄り",
+              "also": [
+                "ひだりより"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "16R-q03",
+          "sent": "16R-s05",
+          "choices": [
+            {
+              "k": "A",
+              "t": "寝ているときだけ"
+            },
+            {
+              "k": "B",
+              "t": "痛みや不安を感じているときにも"
+            },
+            {
+              "k": "C",
+              "t": "発情期のときだけ"
+            },
+            {
+              "k": "D",
+              "t": "飼い主の姿を見失ったとき"
+            }
+          ],
+          "answer": "B",
+          "unsure": "A と C の選択肢に手書きの消し線が引かれている（消去法の印）。印刷の字は読めるのでそのまま写した"
+        },
+        {
+          "kind": "fill",
+          "id": "16R-q04",
+          "sent": "16R-s06",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "治癒",
+              "also": [
+                "ちゆ"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "16R-q05",
+          "sent": "16R-s08",
+          "choices": [
+            {
+              "k": "A",
+              "t": "ネコ"
+            },
+            {
+              "k": "B",
+              "t": "イルカ"
+            },
+            {
+              "k": "C",
+              "t": "ゴリラ"
+            },
+            {
+              "k": "D",
+              "t": "ウマ"
+            }
+          ],
+          "answer": "B",
+          "unsure": null
+        },
+        {
+          "kind": "choice",
+          "id": "16R-q06",
+          "sent": "16R-s10",
+          "choices": [
+            {
+              "k": "A",
+              "t": "痛みを感じない"
+            },
+            {
+              "k": "B",
+              "t": "強い痛みを感じる"
+            },
+            {
+              "k": "C",
+              "t": "何も感じないが血が出る"
+            },
+            {
+              "k": "D",
+              "t": "毛と同じで感覚はない"
+            }
+          ],
+          "answer": "B",
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "16R-q07",
+          "sent": "16R-s11",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "神経",
+              "also": [
+                "しんけい"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            },
+            {
+              "k": 2,
+              "answer": "感覚器官",
+              "also": [
+                "かんかくきかん"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "16R-q08",
+          "sent": "16R-s13",
+          "choices": [
+            {
+              "k": "A",
+              "t": "ニオイの分子を溶かしやすくするため"
+            },
+            {
+              "k": "B",
+              "t": "乾燥を防ぐため"
+            },
+            {
+              "k": "C",
+              "t": "飼い主に触られて喜ぶから"
+            },
+            {
+              "k": "D",
+              "t": "涙腺の働きの副産物"
+            }
+          ],
+          "answer": "A",
+          "unsure": null
+        },
+        {
+          "kind": "fill",
+          "id": "16R-q09",
+          "sent": "16R-s14",
+          "groups": [],
+          "unsure": null,
+          "blanks": [
+            {
+              "k": 1,
+              "answer": "粘液",
+              "also": [
+                "ねんえき"
+              ],
+              "unit": null,
+              "src": "hand",
+              "unsure": null
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "16R-q10",
+          "sent": "16R-s16",
+          "choices": [
+            {
+              "k": "A",
+              "t": "音の方向を正確にとらえようとしている"
+            },
+            {
+              "k": "B",
+              "t": "疲れている"
+            },
+            {
+              "k": "C",
+              "t": "威嚇している"
+            },
+            {
+              "k": "D",
+              "t": "耳の筋肉のリラックス運動"
+            }
+          ],
+          "answer": "A",
+          "unsure": null
+        }
+      ],
+      "hand_skipped": [
+        {
+          "near": "16R-s08",
+          "text": "一部の子しか理解できないことが多い",
+          "why": "選択肢の右に括弧と「＞」でまとめて添えた補足。専門用語・数値が無く、空欄に選べる語が無い"
+        }
+      ],
+      "no_answer": []
+    }
+  }
+}
