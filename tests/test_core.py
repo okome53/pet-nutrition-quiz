@@ -167,6 +167,12 @@ def test_context_parts_fill_other_blanks_and_hide_the_current_answers(tmp_path: 
     assert got[1] == [] and got[2] == []
 
 
+def test_screen_forms_keep_visible_words(tmp_path: Path) -> None:
+    """ほかの問の答えでも、見出しか問の文に見えている語は伏せない。今の問の答えは見えていても伏せる"""
+    got = run_core(tmp_path, "screenForms(['びたみん', '保存', '溶けにくく'], ['溶けにくく'], ['＊ビタミンについて', '溶けにくく、…を持つ'])")
+    assert got == ['保存', '溶けにくく']
+
+
 def test_inflect_forms(tmp_path: Path) -> None:
     """活用だけが違う形を足すのは、漢字を含み形容詞の活用で終わる語だけ"""
     got = run_core(tmp_path, "['溶けにくく', '溶けやすい', '少ない', 'はい', '総合栄養食', 'B群'].map(inflectForms)")

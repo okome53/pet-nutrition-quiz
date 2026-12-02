@@ -155,6 +155,14 @@ function testForms(questions) {
   return Array.from(new Set(questions.flatMap(answerForms)));
 }
 
+/* 解く画面の前後の文で伏せる語。同じテストの答え（all）のうち、同じ画面の見出しか問の文（shown）にそのまま見えている語は伏せない。
+   今の問の答え（own）は、見えていても必ず伏せる */
+function screenForms(all, own, shown) {
+  const seen = shown.map(normalize).join('\u0000');
+  const keep = new Set(own);
+  return all.filter(f => keep.has(f) || !seen.includes(f));
+}
+
 /* 形容詞の終わりの活用。長いものから当てる */
 const ADJ_ENDINGS = ['くなかった', 'くなく', 'くない', 'かった', 'ければ', 'くて', 'さ', 'い', 'く'];
 
@@ -368,7 +376,7 @@ function isCommitEnter(ev) {
 if (typeof module !== 'undefined') {
   module.exports = {
     TEST_SIZES, FILTERS, shuffle, circled, normalize, segments, fillParts, whereLabel, acceptedOf, answerLabel,
-    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, testForms, inflectForms, maskAnswers, contextParts,
+    emptyAnswer, isAnswered, matchGroup, gradeFill, extrasOf, groupNotes, answerForms, testForms, screenForms, inflectForms, maskAnswers, contextParts,
     gradeQuestion, gradeTest, isQuestionOk, acceptBlank, isRecordOk, splitRecords, isWrong, recordAnswer, overrideRecord,
     withRecord, stats, chapterStats, testPool, buildTest, normalizeSettings, isCommitEnter,
   };
